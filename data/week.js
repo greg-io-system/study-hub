@@ -23,7 +23,8 @@
    Tone rule: forward-looking help only. No "missing"/"late" items ever --
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
-  updated: "2026-11-20",
+  updated: "2026-11-26",
+  /* 2026-11-26 Thu (Thanksgiving): window rolled to Nov 23-27 / Nov 30-Dec 4; English break work for Mon 11/30 (Dave Barry "Turkeys in the Kitchen" + a timed Q3); WH presentations Tue + OPEN-NOTE QUIZ Fri move from ahead into next week; Anatomy labs from the Unit 5 Calendar; Psych Week 15 Development study materials (posted 11/24); ask list adds the Psych test date + the Baby Book */
   /* 2026-11-20 Fri midday: WH presentations continue Tue 12/1 (Kelly's group presents then), review activity Mon 11/30, OPEN-NOTE QUIZ ~Dec 4 on the presentations; Anatomy Candy Neuron is a Classroom item due today; ask list narrows the Empires question to which empire */
   /* 2026-11-19 Thu after school: English Friday essay row adds the hand-in (REPLY with its own Google Doc; read aloud to your Constitution) and Thursday's notes; ask list drops the essay question (answered by the email) */
   /* 2026-11-18 Wed night: Psych test scope from Greg -- 2.2 through 2.8, all multiple choice; row says which prep-page sections; scope question dropped from the ask list */
@@ -57,131 +58,70 @@ window.STUDY_WEEK = {
   /* 2026-10-29 Thu after school: Psych "Depth Perception Scavenger Hunt" (15 pts, Fri); English For Friday "The Creativity Crisis" */
   /* 2026-10-28 Wed after school: WH "Religions Research" (100 pts, Fri 11:59 PM) + Blooket review link */
   /* 2026-10-28 Wed: WH Unit 2 study guide posted (test details); Anatomy Unit 4 Exam Review + Chicken Limb Dissection (Thu); French Halloween vocab to study */
-  label: "Nov 16 – Nov 20",
+  label: "Nov 23 – Nov 27",
   items: [
-    {
-      day: "Mon", date: "2026-11-16",
-      subject: "ap-english", subjectName: "AP English",
-      what: "Before class: read Susan Sontag's \"A Woman's Beauty--A Put Down or Power Source\" (1975, linked in the email) through two lenses: (1) her rhetorical situation, found IN the text; (2) her argument of definition: her formal definition, the conditions it holds under (operational), and the examples linking her O to her F. Then write a SERIES of paragraphs that enter a conversation with her about beauty. Not \"I agree / I disagree\", not a summary: since 1975, has our definition of beauty changed (has it?), and where does yours collide with or differ from hers? Let your own exigence, audience, purpose and F/O/E show through the writing. Use evidence plus explanation and the precis sentences. REPLY to \"For Monday (11/16)\" before class.",
-      help: "Method guide: from the reading to your paragraphs",
-      helpFile: "lessons/sontag-beauty-method-guide.html"
-    },
-    {
-      day: "Mon", date: "2026-11-16",
-      subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "MUSCULAR SYSTEM EXAM: multiple choice plus 2 of the 6 FRQs on the Unit 4 Exam Review, picked at random (prepare all six). No labeling. Lab 13 due. To study, Mrs. Kalec's \"Exam Study Helper\" app (posted Monday, link in Classroom) has a practice quiz, all six FRQs with her scoring points, flashcards and a tissue-types matrix. Her FRQ rule: \"The more details, the better!\"",
-      help: "Exam prep: the 6 FRQs + practice quiz",
-      helpFile: "lessons/hap-unit-4-muscular-exam-prep.html"
-    },
-    {
-      day: "Mon", date: "2026-11-16",
-      subject: "algebra-2", subjectName: "Algebra 2",
-      what: "UNIT 3 TEST (moved to today; 100 pts). Mrs. Howard's \"A2: Unit 3 Review\" in Classroom is the study sheet: solving by factoring, completing the square and the quadratic formula; graphing a parabola and its key features; standard, intercept and vertex forms; projectile word problems; complex numbers and powers of i; square roots of negatives. Also on the item: the \"Converting Forms of Quadratics\" worksheet and five practice PDFs.",
-      help: "Review sheet, problem by problem",
-      helpFile: "lessons/algebra-2-unit-3-review-problem-by-problem.html"
-    },
-    {
-      day: "Mon", date: "2026-11-16",
-      subject: "ap-psychology", subjectName: "AP Psychology",
-      what: "DUE: \"AMSCo Pages 361-381\" (Cognition), with the companion workbook in Classroom. In class: \"The Miseducation of Larry P\" -- listen to the podcast and fill in the paper worksheet (on the front table under the board)."
-    },
-    {
-      day: "Mon", date: "2026-11-16",
-      subject: "ap-french", subjectName: "French",
-      what: "Mr. Keirns is out most of this week (his baby came early). Do the work in his order: (1) TONIGHT 11:59 PM: \"Edpuzzle - La Terrible Sorcière\"; (2) the pronunciation practice (Tue); (3) a presentation -- instructions and an example post Tuesday morning. If you finish early Wednesday, quietly read and do \"Lecture Indépendante\"."
-    },
-    {
-      day: "Tue", date: "2026-11-17",
-      subject: "ap-english", subjectName: "AP English",
-      what: "Before class: read and annotate Nancy Mairs, \"On Being a Cripple\" (your copy of 50 Essays) -- read the two questions first. Then write TWO academic paragraphs, each bringing Mairs and Sontag into the room with YOUR voice as the third: (1) what Mairs means by a \"gap between word and reality\" (paragraph 3), and would Sontag find a similar gap in her word? (2) Sontag's and Mairs's reflections on \"the ideal\" (Mairs, paragraphs 20-21). Evidence and commentary from BOTH essays in each paragraph; introduce each with the first sentence of a rhetorical precis. You may reuse your Sontag writing from Monday. Mr. Evans's \"They Say / I Say\" templates doc helps join two voices. REPLY to \"For Tuesday (11/17)\" with both paragraphs."
-    },
-    {
-      day: "Tue", date: "2026-11-17",
-      subject: "ap-french", subjectName: "French",
-      what: "DUE: \"Terrible Sorcière Pronunciation Practice\" (10 pts). Turn on Voice Typing (Tools > Voice Typing, language Français), read the story lines aloud and note what the microphone heard; then write your own ending to the story, at least seven more sentences, and read those aloud too."
-    },
-    {
-      day: "Tue", date: "2026-11-17",
-      subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "Unit 5 Nervous System starts: Mrs. Kalec's \"Unit 5 Calendar\" and \"Nervous System Notes\" slides are in Classroom. Ambient Temperature Lab due (Unit 4 Calendar date; Classroom shows 11/11)."
-    },
-    {
-      day: "Tue", date: "2026-11-17",
-      subject: "ap-psychology", subjectName: "AP Psychology",
-      what: "\"3.1 and 3.2 Quiz\" (Google Form in Classroom, due today)."
-    },
-    {
-      day: "Wed", date: "2026-11-18",
-      subject: "ap-psychology", subjectName: "AP Psychology",
-      what: "BEFORE 1:30 PM: the AP Classroom Unit 2 Progress Check. Mrs. Aschwanden gives 3 points back on the test (extra credit) for finishing it in time. Unlimited attempts, so use them to get the answers right."
-    },
-    {
-      day: "Wed", date: "2026-11-18",
-      subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "Neurotransmission notes; Lab 17 and Lab 18 start (both due Dec 1)."
-    },
-    {
-      day: "Wed", date: "2026-11-18",
-      subject: "ap-french", subjectName: "French",
-      what: "Mr. Keirns: finish what his instructions earlier this week list by the end of class today. He is at school Thursday for DA and back Friday for class, if you want to meet him or retake an assignment. Also do the Padlet about what you did when you were young (\"Souvenirs d'enfance\")."
-    },
-    {
-      day: "Thu", date: "2026-11-19",
-      subject: "ap-english", subjectName: "AP English",
-      what: "Before class: \"What is funny?\" -- three layers of notes that blend your sources (your notes ARE Thursday's graded conversation). (1) What humor, or a \"sense of humor\", can do in writing and talk (Mairs opens with humor; see her paragraph 7), then explore Mary Hirsch's line \"Humor is a rubber sword\" from many angles. (2) Jon Stewart on CNN's Crossfire, the first 8:45 only; pause for notes at 3:00, 3:40, 4:16, 5:05, 6:00, 6:20, 7:17 and 7:55 -- posture, stance, wit, and the serious message under the humor. (3) Michael Jr.'s TED talk \"More than funny\": he uses humor in order to ___, and his act as a metaphor in order to ___ -- toward defining \"humorist\". REPLY to \"For Thursday (11/19)\" with your notes. Mr. Evans plans some class time Thursday for Friday's essay."
-    },
-    {
-      day: "Thu", date: "2026-11-19",
-      subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "DUE: \"Neuron Diagram\" (Google Drawing in Classroom): label all the parts of a nerve cell with text boxes. The \"Nervous System Notes\" slides on neurons and the myelin sheath have the parts."
-    },
-    {
-      day: "Thu", date: "2026-11-19",
-      subject: "ap-french", subjectName: "French",
-      what: "DUE 2:30 PM: \"Passé composé vs. Imparfait practice\" (100 pts), the Wayground game in Classroom (moved from Wed 11/11)."
-    },
-    {
-      day: "Thu", date: "2026-11-19",
-      subject: "ap-psychology", subjectName: "AP Psychology",
-      what: "PSYCH TEST (Cognition) -- moved up to TODAY from Friday. Topics 2.2 through 2.8, ALL MULTIPLE CHOICE. On the prep page that is sections 2-6 plus the quiz (Perception, topic 2.1, is last priority; section 7's AAQ write-up isn't needed, but know what SD, r and percentile mean). Start with the prep page below, then Mrs. Aschwanden's \"Cognition Study Materials\" in Classroom (study guide, practice test, multiple-choice practice). Wednesday's Progress Check earns 3 points back on this test.",
-      help: "Cognition test prep: every study-guide term + practice quiz",
-      helpFile: "lessons/cognition-test-prep.html"
-    },
-    {
-      day: "Fri", date: "2026-11-20",
-      subject: "ap-english", subjectName: "AP English",
-      what: "DUE BEFORE CLASS: the topical writing \"Define ___\", your own argument-of-definition ESSAY. Pick ONE term you know well: fun, risk, wealth, pleasure, intelligence, athletic, work, fear or guilt. Your position is your F; your O's are the conditions where your F holds (and where it doesn't); your E's are examples of your F under those O's. Mr. Evans's challenge: use a trap door, so the essay slowly reveals rather than merely defines. Models: Chau, Pitts Jr., Staples, Haile, \"What is a City\", Zadeh, Gold, Bronson and Merryman, Sontag. From Thursday's emails: \"Just WRITE\" -- the F, O and E will take care of themselves; it is a personal essay, not fiction, so the examples must be YOUR OWN. HAND IN: REPLY to \"For Friday (11/20)\" with the essay in ITS OWN Google Doc before class. In class you read it to and with your Constitution.",
-      help: "Terms: the three kinds of definition, trap door",
-      helpFile: "lessons/ap-lang-terms-library.html"
-    },
-    {
-      day: "Fri", date: "2026-11-20",
-      subject: "world-history", subjectName: "World History",
-      what: "DUE: \"Empires Presentation Project\" (25 pts; your group works on it in class), a group slideshow of about 8 slides on one Third-Wave empire: title; historical context and rise; the five SPICE themes (social, political, interactions, cultural, economic); the fall and conclusion; and 5+ reliable sources in Chicago style. Short bullets and visuals on the slides, the detail in the speaker notes. Check the \"Must Haves\" doc for your empire's required points and use the research guide, guided questions and rubric in Classroom. AI only to help find sources. Your group also fills in the \"Empires Project Check-In\" form in Classroom: members, empire, and who owns each part. UPDATE (Mr. Angelopulos, Friday): not every group presented today -- yours is one of the groups presenting TUESDAY DEC 1, after the break."
-    },
-    {
-      day: "Fri", date: "2026-11-20",
-      subject: "ap-french", subjectName: "French",
-      what: "DUE: \"La fin de l'histoire - video project\" (40 pts). Turn the ending you wrote for Mr. Keirns's story into your own video presentation, like his example video in Classroom. Google Slides, Canva, TikTok or any video or screen-recording app is fine. Alone or in a group of 2 at most."
-    },
-    {
-      day: "Fri", date: "2026-11-20",
-      subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "DUE TODAY: \"Candy Neuron\" (team activity, in Classroom): plan with 16 candy tokens, build a neuron on paper and label it, then judge the other teams' models in a gallery walk. Fill in the requisition sheet for the axon, dendrites, axon terminal, cell body, nucleus, Schwann cell / myelin and nodes of Ranvier: which candy, and why it fits. Also in class: the Action Potential video."
-    }
-  ],
-  nextLabel: "Nov 23 – Nov 27",
-  next: [
     {
       day: "Mon", date: "2026-11-23",
       subject: null, subjectName: "School",
       what: "Thanksgiving Break: no school all week, Nov 23–27."
+    },
+    {
+      day: "Mon", date: "2026-11-23",
+      subject: "ap-english", subjectName: "AP English",
+      what: "Over the break, spread out Mr. Evans's \"For Monday (11/30) - Turkeys in the Kitchen\" work (it is due Monday, see next week). He asks you to read the whole email and document first, so you know how and when to spend your time: Part 1 in ONE sitting, Part 2 in ONE 50-minute sitting, Part 3 ongoing."
+    },
+    {
+      day: "Tue", date: "2026-11-24",
+      subject: "ap-psychology", subjectName: "AP Psychology",
+      what: "Posted Tuesday: \"Development and Learning Study Materials\" (Week 15: Development) in Classroom -- the study guide, a vocab checklist, the lecture slides, a practice AAQ, two sets of multiple-choice practice, Gimkit, Quizlet and review videos. No test date posted yet."
+    }
+  ],
+  nextLabel: "Nov 30 – Dec 4",
+  next: [
+    {
+      day: "Mon", date: "2026-11-30",
+      subject: "ap-english", subjectName: "AP English",
+      what: "DUE BEFORE CLASS, both as a REPLY to \"For Monday (11/30)\". PART 1 (one sitting): make your own copy of the \"Turkeys in the Kitchen\" document; read Dave Barry's essay; take the 6-question multiple-choice quiz in 10 minutes; then write THREE fully developed academic paragraphs joining Barry with George Meredith (who is the butt of the joke?) and Henri Bergson twice (\"an animal which laughs\" or \"is laughed at\"; comedy as a \"momentary anesthesia of the heart\"). Precis first sentence, direct evidence from each voice, the Rogerian move, your own voice; analysis, not summary. Optional extra credit: your own satirical \"In the Kitchen\" piece. Reply with your document LINK. PART 2 (one 50-minute sitting): 10 minutes reviewing his skills list (precis, argument continuum, Rogerian, They Say / I Say, accurate verbs, evidence + explanation, line of reasoning), then a 40-minute timed Q3 on Alain de Botton's claim that humorists serve a vital role by saying what is dangerous to say directly -- defend, challenge or qualify. Typed in a Google Doc. No personal experience as evidence, no outside research, no direct quotes needed: at least three class voices around yours. PART 3: keep your reading chart / library up to date."
+    },
+    {
+      day: "Mon", date: "2026-11-30",
+      subject: "world-history", subjectName: "World History",
+      what: "Review activity in class, so everyone remembers the presentations before the rest are given Tuesday."
+    },
+    {
+      day: "Mon", date: "2026-11-30",
+      subject: "human-anatomy", subjectName: "Human Anatomy",
+      what: "Lab 17 due (Unit 5 Calendar)."
+    },
+    {
+      day: "Tue", date: "2026-12-01",
+      subject: "world-history", subjectName: "World History",
+      what: "Empires presentations continue: YOUR GROUP presents today. Mr. Angelopulos will post all the decks once every group has presented -- take notes on the ones you missed for Friday's open-note quiz."
+    },
+    {
+      day: "Tue", date: "2026-12-01",
+      subject: "human-anatomy", subjectName: "Human Anatomy",
+      what: "Lab 18 due (Unit 5 Calendar)."
+    },
+    {
+      day: "Wed", date: "2026-12-02",
+      subject: "human-anatomy", subjectName: "Human Anatomy",
+      what: "Brain Diagram due (Unit 5 Calendar, Wednesday block)."
+    },
+    {
+      day: "Fri", date: "2026-12-04",
+      subject: "world-history", subjectName: "World History",
+      what: "OPEN-NOTE QUIZ on the Empires presentations (\"roughly around December 4\" -- the date may move). It comes from the information on the presentations, so bring notes on every group's slides."
+    },
+    {
+      day: "Fri", date: "2026-12-04",
+      subject: "human-anatomy", subjectName: "Human Anatomy",
+      what: "Lab 19 due (Unit 5 Calendar)."
     }
   ],
   ahead: [
-    { date: "2026-12-01", subject: "world-history", subjectName: "World History", what: "Your group's Empires presentation (presentations continue Tue Dec 1); Mon Nov 30 is a review activity" },
-    { date: "2026-12-04", subject: "world-history", subjectName: "World History", what: "OPEN-NOTE QUIZ on the Empires presentations (\"roughly around December 4\"); take notes on every group's slides" },
-    { date: "2026-12-11", subject: "human-anatomy", subjectName: "Human Anatomy", what: "NERVOUS SYSTEM EXAM (Unit 5 Calendar); labs 17-19 due Nov 30-Dec 4 before it" },
+    { date: "2026-12-07", subject: "human-anatomy", subjectName: "Human Anatomy", what: "Concussion TED Talk due (Unit 5 Calendar)" },
+    { date: "2026-12-11", subject: "human-anatomy", subjectName: "Human Anatomy", what: "NERVOUS SYSTEM EXAM (Unit 5 Calendar); Hyperdoc + Brain Dissection due the same day" },
     { date: "2026-12-16", subject: "human-anatomy", subjectName: "Human Anatomy", what: "Anatomy FINAL EXAM (Wednesday block, Unit 5 Calendar)" },
     { date: "~2026-12-16", subjectName: "School", what: "Semester finals week (Dec 14–18); winter break starts Dec 21" },
     { date: "2027-04-14", subjectName: "SAT + AP", what: "School-day SAT ~Apr 14; AP World May 6, English Lang May 12, Psych May 14" }
@@ -190,5 +130,8 @@ window.STUDY_WEEK = {
     { q: "\"Trade Routes Compare and Contrast\": which of the 8 groups are you answering, and when is it due?", subject: "world-history", subjectName: "World History" },
     { q: "The \"State of the World 820\" question sheet (5 regions) is in Classroom. When is it due, and is it for a grade?", subject: "world-history", subjectName: "World History" },
     { q: "Empires Presentation: which empire is your group presenting on Tue Dec 1?", subject: "world-history", subjectName: "World History" },
-    { q: "Mrs. Aschwanden posted meeting times for the field trip to the jail. Are you going, and what day is it?", subject: "ap-psychology", subjectName: "AP Psychology" }  ]
+    { q: "Mrs. Aschwanden posted meeting times for the field trip to the jail. Are you going, and what day is it?", subject: "ap-psychology", subjectName: "AP Psychology" },
+    { q: "Mrs. Aschwanden posted \"Development and Learning Study Materials\". When is the Development (and Learning) test, and is it multiple choice, an AAQ, or both?", subject: "ap-psychology", subjectName: "AP Psychology" },
+    { q: "Psych lecture slides mention a \"Baby Book\" / Baby Project. Is that yours to do, and when is it due?", subject: "ap-psychology", subjectName: "AP Psychology" }
+  ]
 };
