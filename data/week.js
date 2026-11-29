@@ -23,7 +23,8 @@
    Tone rule: forward-looking help only. No "missing"/"late" items ever --
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
-  updated: "2026-11-26",
+  updated: "2026-11-29",
+  /* 2026-11-29 Sun: nothing new in any source; window rolled to Nov 30-Dec 4 / Dec 7-11 (the Anatomy Dec 7-11 items, the Nervous System Exam among them, move from ahead into next week; Psych AMSCO 3.5-3.6 due 12/8 from the lecture agenda slide); ask list unchanged (no answers) */
   /* 2026-11-26 Thu (Thanksgiving): window rolled to Nov 23-27 / Nov 30-Dec 4; English break work for Mon 11/30 (Dave Barry "Turkeys in the Kitchen" + a timed Q3); WH presentations Tue + OPEN-NOTE QUIZ Fri move from ahead into next week; Anatomy labs from the Unit 5 Calendar; Psych Week 15 Development study materials (posted 11/24); ask list adds the Psych test date + the Baby Book */
   /* 2026-11-20 Fri midday: WH presentations continue Tue 12/1 (Kelly's group presents then), review activity Mon 11/30, OPEN-NOTE QUIZ ~Dec 4 on the presentations; Anatomy Candy Neuron is a Classroom item due today; ask list narrows the Empires question to which empire */
   /* 2026-11-19 Thu after school: English Friday essay row adds the hand-in (REPLY with its own Google Doc; read aloud to your Constitution) and Thursday's notes; ask list drops the essay question (answered by the email) */
@@ -58,26 +59,8 @@ window.STUDY_WEEK = {
   /* 2026-10-29 Thu after school: Psych "Depth Perception Scavenger Hunt" (15 pts, Fri); English For Friday "The Creativity Crisis" */
   /* 2026-10-28 Wed after school: WH "Religions Research" (100 pts, Fri 11:59 PM) + Blooket review link */
   /* 2026-10-28 Wed: WH Unit 2 study guide posted (test details); Anatomy Unit 4 Exam Review + Chicken Limb Dissection (Thu); French Halloween vocab to study */
-  label: "Nov 23 – Nov 27",
+  label: "Nov 30 – Dec 4",
   items: [
-    {
-      day: "Mon", date: "2026-11-23",
-      subject: null, subjectName: "School",
-      what: "Thanksgiving Break: no school all week, Nov 23–27."
-    },
-    {
-      day: "Mon", date: "2026-11-23",
-      subject: "ap-english", subjectName: "AP English",
-      what: "Over the break, spread out Mr. Evans's \"For Monday (11/30) - Turkeys in the Kitchen\" work (it is due Monday, see next week). He asks you to read the whole email and document first, so you know how and when to spend your time: Part 1 in ONE sitting, Part 2 in ONE 50-minute sitting, Part 3 ongoing."
-    },
-    {
-      day: "Tue", date: "2026-11-24",
-      subject: "ap-psychology", subjectName: "AP Psychology",
-      what: "Posted Tuesday: \"Development and Learning Study Materials\" (Week 15: Development) in Classroom -- the study guide, a vocab checklist, the lecture slides, a practice AAQ, two sets of multiple-choice practice, Gimkit, Quizlet and review videos. No test date posted yet."
-    }
-  ],
-  nextLabel: "Nov 30 – Dec 4",
-  next: [
     {
       day: "Mon", date: "2026-11-30",
       subject: "ap-english", subjectName: "AP English",
@@ -119,9 +102,35 @@ window.STUDY_WEEK = {
       what: "Lab 19 due (Unit 5 Calendar)."
     }
   ],
+  nextLabel: "Dec 7 – Dec 11",
+  next: [
+    {
+      day: "Mon", date: "2026-12-07",
+      subject: "human-anatomy", subjectName: "Human Anatomy",
+      what: "Concussion TED Talk due (Unit 5 Calendar). Lab 21 starts (due Mon 12/14)."
+    },
+    {
+      day: "Tue", date: "2026-12-08",
+      subject: "ap-psychology", subjectName: "AP Psychology",
+      what: "AMSCO 3.5 and 3.6 due 12/8, and all late work due 12/8 -- from Mrs. Aschwanden's Development lecture agenda slides, not yet a Classroom item."
+    },
+    {
+      day: "Tue", date: "2026-12-08",
+      subject: "human-anatomy", subjectName: "Human Anatomy",
+      what: "Disorders notes; Peripheral Nervous System Hyperdoc starts (due Fri 12/11)."
+    },
+    {
+      day: "Wed", date: "2026-12-09",
+      subject: "human-anatomy", subjectName: "Human Anatomy",
+      what: "Brain Dissection (Wednesday block; due Fri 12/11)."
+    },
+    {
+      day: "Fri", date: "2026-12-11",
+      subject: "human-anatomy", subjectName: "Human Anatomy",
+      what: "NERVOUS SYSTEM EXAM (Unit 5 Calendar). Hyperdoc and Brain Dissection due the same day."
+    }
+  ],
   ahead: [
-    { date: "2026-12-07", subject: "human-anatomy", subjectName: "Human Anatomy", what: "Concussion TED Talk due (Unit 5 Calendar)" },
-    { date: "2026-12-11", subject: "human-anatomy", subjectName: "Human Anatomy", what: "NERVOUS SYSTEM EXAM (Unit 5 Calendar); Hyperdoc + Brain Dissection due the same day" },
     { date: "2026-12-16", subject: "human-anatomy", subjectName: "Human Anatomy", what: "Anatomy FINAL EXAM (Wednesday block, Unit 5 Calendar)" },
     { date: "~2026-12-16", subjectName: "School", what: "Semester finals week (Dec 14–18); winter break starts Dec 21" },
     { date: "2027-04-14", subjectName: "SAT + AP", what: "School-day SAT ~Apr 14; AP World May 6, English Lang May 12, Psych May 14" }
