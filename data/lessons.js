@@ -168,6 +168,20 @@ window.STUDY_HUB = {
       blurb: "The story behind the chapters — causes, people, and why it mattered, not just dates to memorize.",
       weeks: [
         {
+          range: "Nov 30 – Dec 4",
+          theme: "Empires presentations · open-note quiz",
+          lessons: [
+            {
+              title: "Empires Open-Note Quiz Prep",
+              topic: "For the open-note quiz around Dec 4, built from the posted presentation decks",
+              file: "lessons/empires-open-note-quiz-prep.html",
+              date: "2026-11-29",
+              summary: "For Mr. Angelopulos's open-note quiz on the Empires presentations (\"roughly around December 4\"): a plan for open-note notes, the three decks posted so far (Byzantine, Islamic Caliphates, Mongol) by SPICE theme, a side-by-side table, what to listen for in Tuesday's talks (the other five empires' must-haves, with a notes template), and 18 practice questions. The remaining decks get added after every group has presented.",
+              tags: ["quiz prep", "empires", "SPICE"]
+            }
+          ]
+        },
+        {
           range: "Oct 19 – Oct 26",
           theme: "Unit 2 Exam review · Han China & Rome",
           lessons: [

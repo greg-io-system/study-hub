@@ -24,6 +24,7 @@
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
   updated: "2026-11-29",
+  /* 2026-11-29 Sun evening: Fri 12/4 WH open-note quiz row gets its help chip (Empires quiz prep page, traced 11/29; GH-22) */
   /* 2026-11-29 Sun: nothing new in any source; window rolled to Nov 30-Dec 4 / Dec 7-11 (the Anatomy Dec 7-11 items, the Nervous System Exam among them, move from ahead into next week; Psych AMSCO 3.5-3.6 due 12/8 from the lecture agenda slide); ask list unchanged (no answers) */
   /* 2026-11-26 Thu (Thanksgiving): window rolled to Nov 23-27 / Nov 30-Dec 4; English break work for Mon 11/30 (Dave Barry "Turkeys in the Kitchen" + a timed Q3); WH presentations Tue + OPEN-NOTE QUIZ Fri move from ahead into next week; Anatomy labs from the Unit 5 Calendar; Psych Week 15 Development study materials (posted 11/24); ask list adds the Psych test date + the Baby Book */
   /* 2026-11-20 Fri midday: WH presentations continue Tue 12/1 (Kelly's group presents then), review activity Mon 11/30, OPEN-NOTE QUIZ ~Dec 4 on the presentations; Anatomy Candy Neuron is a Classroom item due today; ask list narrows the Empires question to which empire */
@@ -94,7 +95,9 @@ window.STUDY_WEEK = {
     {
       day: "Fri", date: "2026-12-04",
       subject: "world-history", subjectName: "World History",
-      what: "OPEN-NOTE QUIZ on the Empires presentations (\"roughly around December 4\" -- the date may move). It comes from the information on the presentations, so bring notes on every group's slides."
+      what: "OPEN-NOTE QUIZ on the Empires presentations (\"roughly around December 4\" -- the date may move). It comes from the information on the presentations, so bring notes on every group's slides.",
+      help: "Quiz prep: the posted decks + a notes plan + practice quiz",
+      helpFile: "lessons/empires-open-note-quiz-prep.html"
     },
     {
       day: "Fri", date: "2026-12-04",
