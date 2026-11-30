@@ -24,6 +24,7 @@
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
   updated: "2026-11-29",
+  /* 2026-11-29 Sun night: ask list adds the Anatomy exam review + format question (GH-20 Pass 2 waits on the review) */
   /* 2026-11-29 Sun evening: Fri 12/4 WH open-note quiz row gets its help chip (Empires quiz prep page, traced 11/29; GH-22) */
   /* 2026-11-29 Sun: nothing new in any source; window rolled to Nov 30-Dec 4 / Dec 7-11 (the Anatomy Dec 7-11 items, the Nervous System Exam among them, move from ahead into next week; Psych AMSCO 3.5-3.6 due 12/8 from the lecture agenda slide); ask list unchanged (no answers) */
   /* 2026-11-26 Thu (Thanksgiving): window rolled to Nov 23-27 / Nov 30-Dec 4; English break work for Mon 11/30 (Dave Barry "Turkeys in the Kitchen" + a timed Q3); WH presentations Tue + OPEN-NOTE QUIZ Fri move from ahead into next week; Anatomy labs from the Unit 5 Calendar; Psych Week 15 Development study materials (posted 11/24); ask list adds the Psych test date + the Baby Book */
@@ -144,6 +145,7 @@ window.STUDY_WEEK = {
     { q: "Empires Presentation: which empire is your group presenting on Tue Dec 1?", subject: "world-history", subjectName: "World History" },
     { q: "Mrs. Aschwanden posted meeting times for the field trip to the jail. Are you going, and what day is it?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "Mrs. Aschwanden posted \"Development and Learning Study Materials\". When is the Development (and Learning) test, and is it multiple choice, an AAQ, or both?", subject: "ap-psychology", subjectName: "AP Psychology" },
-    { q: "Psych lecture slides mention a \"Baby Book\" / Baby Project. Is that yours to do, and when is it due?", subject: "ap-psychology", subjectName: "AP Psychology" }
+    { q: "Psych lecture slides mention a \"Baby Book\" / Baby Project. Is that yours to do, and when is it due?", subject: "ap-psychology", subjectName: "AP Psychology" },
+    { q: "Nervous System Exam (Fri Dec 11): is Mrs. Kalec posting a Unit 5 Exam Review? Is the exam multiple choice, labeling, FRQs, or a mix?", subject: "human-anatomy", subjectName: "Human Anatomy" }
   ]
 };
