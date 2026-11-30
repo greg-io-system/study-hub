@@ -23,7 +23,8 @@
    Tone rule: forward-looking help only. No "missing"/"late" items ever --
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
-  updated: "2026-11-29",
+  updated: "2026-11-30",
+  /* 2026-11-30 Mon: WH schedule post (Aztec DBQ in class Wed 12/2, quiz Fri 12/4 confirmed, open-note reading assessment + Unit 2 recovery Fri 12/11, UNIT 3 EXAM Dec 16/17 all MC no notes); Algebra QUIZ Wed 12/2 block + UNIT TEST Tue 12/8; Anatomy calendar edited (Mouse Party Tue, Brain Diagram due Fri 12/4); English last day for any work Mon 12/7 before class; ask list refreshed */
   /* 2026-11-29 Sun late (2): finals days are Wed 12/16 + Thu 12/17 (Greg); ahead line + finals questions say so */
   /* 2026-11-29 Sun late: ask list adds one finals question per class (finals week Dec 14-18; Greg: finals swept daily) */
   /* 2026-11-29 Sun night: ask list adds the Anatomy exam review + format question (GH-20 Pass 2 waits on the review) */
@@ -88,32 +89,52 @@ window.STUDY_WEEK = {
     {
       day: "Tue", date: "2026-12-01",
       subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "Lab 18 due (Unit 5 Calendar)."
+      what: "Lab 18 due. In class: finish Lab 19, Mouse Party (Unit 5 Calendar)."
+    },
+    {
+      day: "Wed", date: "2026-12-02",
+      subject: "world-history", subjectName: "World History",
+      what: "Aztec DBQ, written in class (Mr. Angelopulos: \"December 2/3. Must be completed in class\")."
+    },
+    {
+      day: "Wed", date: "2026-12-02",
+      subject: "algebra-2", subjectName: "Algebra 2",
+      what: "ALGEBRA QUIZ on the block day (Mrs. Howard: \"Block Day, December 2nd or 3rd\" -- Algebra meets Wednesday)."
     },
     {
       day: "Wed", date: "2026-12-02",
       subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "Brain Diagram due (Unit 5 Calendar, Wednesday block)."
+      what: "Brain notes, Brain Hat; Brain Diagram starts (now due Fri 12/4) (Unit 5 Calendar, Wednesday block)."
     },
     {
       day: "Fri", date: "2026-12-04",
       subject: "world-history", subjectName: "World History",
-      what: "OPEN-NOTE QUIZ on the Empires presentations (\"roughly around December 4\" -- the date may move). It comes from the information on the presentations, so bring notes on every group's slides.",
+      what: "OPEN-NOTE QUIZ on the Empires presentations, multiple choice (date confirmed in Mr. Angelopulos's 11/30 post). It comes from the information on the presentations, so bring notes on every group's slides.",
       help: "Quiz prep: the posted decks + a notes plan + practice quiz",
       helpFile: "lessons/empires-open-note-quiz-prep.html"
     },
     {
       day: "Fri", date: "2026-12-04",
       subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "Lab 19 due (Unit 5 Calendar)."
+      what: "Lab 19 and the Brain Diagram due. In class: Glial Cell notes and diagram; Concussion TED Talk (due Mon 12/7) (Unit 5 Calendar)."
     }
   ],
   nextLabel: "Dec 7 – Dec 11",
   next: [
     {
       day: "Mon", date: "2026-12-07",
+      subject: "ap-english", subjectName: "AP English",
+      what: "LAST DAY to turn in any English work: before class today (Mr. Evans, 11/30: \"No Zero December\")."
+    },
+    {
+      day: "Mon", date: "2026-12-07",
       subject: "human-anatomy", subjectName: "Human Anatomy",
       what: "Concussion TED Talk due (Unit 5 Calendar). Lab 21 starts (due Mon 12/14)."
+    },
+    {
+      day: "Tue", date: "2026-12-08",
+      subject: "algebra-2", subjectName: "Algebra 2",
+      what: "ALGEBRA UNIT TEST (Mrs. Howard's 11/30 post)."
     },
     {
       day: "Tue", date: "2026-12-08",
@@ -134,9 +155,15 @@ window.STUDY_WEEK = {
       day: "Fri", date: "2026-12-11",
       subject: "human-anatomy", subjectName: "Human Anatomy",
       what: "NERVOUS SYSTEM EXAM (Unit 5 Calendar). Hyperdoc and Brain Dissection due the same day."
+    },
+    {
+      day: "Fri", date: "2026-12-11",
+      subject: "world-history", subjectName: "World History",
+      what: "COMMON ASSESSMENT (reading comprehension), open note, from the one reading Mr. Angelopulos handed out -- don't lose it. Also at the start of class: the Unit 2 Test recovery assignment (he explains it in class this week)."
     }
   ],
   ahead: [
+    { date: "2026-12-16", subject: "world-history", subjectName: "World History", what: "World History UNIT 3 EXAM, Dec 16 or 17: all multiple choice, no notes" },
     { date: "2026-12-16", subject: "human-anatomy", subjectName: "Human Anatomy", what: "Anatomy FINAL EXAM (Wednesday block, Unit 5 Calendar)" },
     { date: "2026-12-16", subjectName: "School", what: "FINALS: Wed Dec 16 and Thu Dec 17; winter break starts Dec 21" },
     { date: "2027-04-14", subjectName: "SAT + AP", what: "School-day SAT ~Apr 14; AP World May 6, English Lang May 12, Psych May 14" }
@@ -150,7 +177,9 @@ window.STUDY_WEEK = {
     { q: "Psych lecture slides mention a \"Baby Book\" / Baby Project. Is that yours to do, and when is it due?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "Nervous System Exam (Fri Dec 11): is Mrs. Kalec posting a Unit 5 Exam Review? Is the exam multiple choice, labeling, FRQs, or a mix?", subject: "human-anatomy", subjectName: "Human Anatomy" },
     { q: "Anatomy final (Wed Dec 16): what does it cover -- the whole semester or mostly Unit 5 -- and is there a review sheet?", subject: "human-anatomy", subjectName: "Human Anatomy" },
-    { q: "World History final: Wed Dec 16 or Thu Dec 17, and what does it cover?", subject: "world-history", subjectName: "World History" },
+    { q: "World History Unit 3 Exam (all MC, no notes): Wed Dec 16 or Thu Dec 17, and which chapters or topics does it cover? Is there a study guide?", subject: "world-history", subjectName: "World History" },
+    { q: "World History Common Assessment (Fri Dec 11): what is the one reading he handed out? Could you photograph it?", subject: "world-history", subjectName: "World History" },
+    { q: "Algebra: is the quiz Wed Dec 2, and what's on it? Which unit is the test on Tue Dec 8, and is there a review sheet?", subject: "algebra-2", subjectName: "Algebra 2" },
     { q: "Algebra 2 final: Wed Dec 16 or Thu Dec 17, what units, and is there a review packet?", subject: "algebra-2", subjectName: "Algebra 2" },
     { q: "AP Psych: when is the Development test? And the final -- Wed Dec 16 or Thu Dec 17, and what does it cover?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "AP English: is there a final or final essay -- Wed Dec 16 or Thu Dec 17, and what kind?", subject: "ap-english", subjectName: "AP English" },
