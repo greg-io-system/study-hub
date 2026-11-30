@@ -24,6 +24,7 @@
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
   updated: "2026-11-29",
+  /* 2026-11-29 Sun late (2): finals days are Wed 12/16 + Thu 12/17 (Greg); ahead line + finals questions say so */
   /* 2026-11-29 Sun late: ask list adds one finals question per class (finals week Dec 14-18; Greg: finals swept daily) */
   /* 2026-11-29 Sun night: ask list adds the Anatomy exam review + format question (GH-20 Pass 2 waits on the review) */
   /* 2026-11-29 Sun evening: Fri 12/4 WH open-note quiz row gets its help chip (Empires quiz prep page, traced 11/29; GH-22) */
@@ -137,7 +138,7 @@ window.STUDY_WEEK = {
   ],
   ahead: [
     { date: "2026-12-16", subject: "human-anatomy", subjectName: "Human Anatomy", what: "Anatomy FINAL EXAM (Wednesday block, Unit 5 Calendar)" },
-    { date: "~2026-12-16", subjectName: "School", what: "Semester finals week (Dec 14–18); winter break starts Dec 21" },
+    { date: "2026-12-16", subjectName: "School", what: "FINALS: Wed Dec 16 and Thu Dec 17; winter break starts Dec 21" },
     { date: "2027-04-14", subjectName: "SAT + AP", what: "School-day SAT ~Apr 14; AP World May 6, English Lang May 12, Psych May 14" }
   ],
   ask: [
@@ -149,10 +150,10 @@ window.STUDY_WEEK = {
     { q: "Psych lecture slides mention a \"Baby Book\" / Baby Project. Is that yours to do, and when is it due?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "Nervous System Exam (Fri Dec 11): is Mrs. Kalec posting a Unit 5 Exam Review? Is the exam multiple choice, labeling, FRQs, or a mix?", subject: "human-anatomy", subjectName: "Human Anatomy" },
     { q: "Anatomy final (Wed Dec 16): what does it cover -- the whole semester or mostly Unit 5 -- and is there a review sheet?", subject: "human-anatomy", subjectName: "Human Anatomy" },
-    { q: "World History final: which day of finals week, and what does it cover?", subject: "world-history", subjectName: "World History" },
-    { q: "Algebra 2 final: which day, what units, and is there a review packet?", subject: "algebra-2", subjectName: "Algebra 2" },
-    { q: "AP Psych: when are the Development test and the semester final, and what does the final cover?", subject: "ap-psychology", subjectName: "AP Psychology" },
-    { q: "AP English: is there a semester final or final essay? Which day, and what kind?", subject: "ap-english", subjectName: "AP English" },
-    { q: "French final: which day, and is it written, oral, or both?", subject: "ap-french", subjectName: "Français" }
+    { q: "World History final: Wed Dec 16 or Thu Dec 17, and what does it cover?", subject: "world-history", subjectName: "World History" },
+    { q: "Algebra 2 final: Wed Dec 16 or Thu Dec 17, what units, and is there a review packet?", subject: "algebra-2", subjectName: "Algebra 2" },
+    { q: "AP Psych: when is the Development test? And the final -- Wed Dec 16 or Thu Dec 17, and what does it cover?", subject: "ap-psychology", subjectName: "AP Psychology" },
+    { q: "AP English: is there a final or final essay -- Wed Dec 16 or Thu Dec 17, and what kind?", subject: "ap-english", subjectName: "AP English" },
+    { q: "French final: Wed Dec 16 or Thu Dec 17, and is it written, oral, or both?", subject: "ap-french", subjectName: "Français" }
   ]
 };
