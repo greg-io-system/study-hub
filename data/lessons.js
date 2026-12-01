@@ -756,6 +756,20 @@ window.STUDY_HUB = {
       blurb: "Grammar that actually sticks — build the conjugations, watch the endings agree, and get a feel for which tense to use when.",
       weeks: [
         {
+          range: "Nov 30 – Dec 4",
+          theme: "Le cinéma · Chapitre 9 vocabulaire",
+          lessons: [
+            {
+              title: "Le cinéma — vocab quiz prep",
+              topic: "M. Keirns's \"Notes - cinéma\" sheet as flashcards and practice, for the Friday 12/4 quiz",
+              file: "lessons/cinema-vocab-quiz-prep.html",
+              date: "2026-11-30",
+              summary: "Every word and phrase on the Chapitre 9 Vocabulaire 1 notes sheet: kinds of films and books, opinions (good, so-so, bad), and how to ask and say what a movie is about. Flashcards both ways (French → English and English → French) with a review-only drill, then 16 say-it-in-French practice items with hidden answers.",
+              tags: ["vocabulaire", "cinéma", "quiz prep", "flashcards"]
+            }
+          ]
+        },
+        {
           range: "Sep 21 – Sep 25",
           theme: "L'imparfait",
           lessons: [

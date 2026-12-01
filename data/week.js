@@ -134,7 +134,9 @@ window.STUDY_WEEK = {
     {
       day: "Fri", date: "2026-12-04",
       subject: "ap-french", subjectName: "Français",
-      what: "FRENCH QUIZ on the cinema vocabulary -- \"Notes - cinéma\" (Chapitre 9, Vocabulaire 1: film and book types, opinions, asking what a movie is about). Study the notes sheet M. Keirns handed out today (also in Classroom)."
+      what: "FRENCH QUIZ on the cinema vocabulary -- \"Notes - cinéma\" (Chapitre 9, Vocabulaire 1: film and book types, opinions, asking what a movie is about). Study the notes sheet M. Keirns handed out today (also in Classroom).",
+      help: "Cinéma vocab: flashcards + practice",
+      helpFile: "lessons/cinema-vocab-quiz-prep.html"
     }
   ],
   nextLabel: "Dec 7 – Dec 11",

@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le cinéma · Vocab quiz prep · Français</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f4f8f7; --paper2:#fdfefe; --ink:#1f3036; --soft:#57707a;
+    --line:#d5e4e1; --accent:#0d8f86; --accent-soft:#dff2ef;
+    --good:#178a68; --good-soft:#d8efe6; --warn:#d98324; --warn-soft:#f8ecd6;
+    --shadow:0 10px 30px rgba(20,60,55,.10);
+    --disp:'Fraunces',Georgia,serif; --body:'Nunito','Segoe UI',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);line-height:1.6}
+  .wrap{max-width:780px;margin:0 auto;padding:26px 18px 60px}
+  .eyebrow{font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+  h1{font-family:var(--disp);font-weight:700;font-size:30px;margin:.15em 0 .1em}
+  h2{font-family:var(--disp);font-weight:700;font-size:22px;margin:30px 0 6px}
+  .tagline{color:var(--soft);margin:.2em 0 0}
+  .box{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 18px;margin:14px 0}
+  .box b{color:var(--accent)}
+  .box ol,.box ul{margin:.3em 0 .4em;padding-left:22px}
+  .box li{margin:.25em 0}
+  .aid{border-left:4px solid var(--warn);background:var(--warn-soft);border-radius:10px;padding:10px 14px;margin:12px 0;font-size:15px}
+  .aid .lab{font-weight:800;color:#8a5210;font-size:12px;letter-spacing:.06em;text-transform:uppercase;display:block}
+  .toggle{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 4px}
+  .groups{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0 6px}
+  .gchip{font-weight:800;font-size:13px;border:2px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:6px 13px;cursor:pointer;transition:.15s}
+  .gchip:hover{border-color:var(--accent)}
+  .gchip.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .meta{display:flex;justify-content:space-between;align-items:center;color:var(--soft);font-size:13.5px;font-weight:700;margin:10px 2px 6px}
+  .tallies span{margin-left:12px}
+  .tallies .g{color:var(--good)} .tallies .r{color:var(--warn)}
+  .card{position:relative;background:var(--paper2);border:1.5px solid var(--line);border-radius:18px;
+    box-shadow:var(--shadow);min-height:210px;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;padding:30px 26px;cursor:pointer;user-select:none;transition:border-color .15s}
+  .card:hover{border-color:var(--accent)}
+  .side-label{position:absolute;top:12px;left:16px;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+  .cat-label{position:absolute;top:12px;right:16px;font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--soft)}
+  .front-txt{font-family:var(--disp);font-weight:600;font-size:25px;line-height:1.25}
+  .back-txt{font-size:21px;font-weight:700}
+  .back-txt .hint{display:block;font-size:14.5px;font-weight:600;color:var(--soft);margin-top:10px}
+  .tap{position:absolute;bottom:12px;left:0;right:0;text-align:center;font-size:12.5px;font-weight:700;color:var(--soft)}
+  .row{display:flex;gap:9px;margin-top:14px;flex-wrap:wrap;justify-content:center}
+  button.act{font-family:var(--body);font-weight:800;font-size:15px;border:none;border-radius:12px;padding:11px 18px;cursor:pointer;transition:.12s;flex:1;min-width:120px}
+  .b-flip{background:var(--accent);color:#fff}
+  .b-got{background:var(--good-soft);color:#0d5c42}
+  .b-rev{background:var(--warn-soft);color:#8a5210}
+  button.act:active{transform:translateY(1px)}
+  .nav{display:flex;gap:9px;margin-top:9px;justify-content:center;flex-wrap:wrap}
+  button.small{font-family:var(--body);font-weight:800;font-size:13.5px;border:2px solid var(--line);background:#fff;color:var(--soft);border-radius:10px;padding:8px 14px;cursor:pointer}
+  button.small:hover{border-color:var(--accent);color:var(--ink)}
+  button.small.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+  button.small:disabled{opacity:.4;cursor:default}
+  .done{text-align:center;padding:30px 18px}
+  .done h2{margin:.2em 0}
+  .note{color:var(--soft);font-size:13px;text-align:center;margin-top:14px}
+  .q{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;margin:9px 0}
+  .q .n{font-weight:800;color:var(--accent);margin-right:6px}
+  .q button{font-family:var(--body);font-weight:800;font-size:13px;border:none;background:var(--accent-soft);color:#09625c;border-radius:8px;padding:5px 11px;cursor:pointer;margin-top:6px}
+  .q .ans{display:none;margin-top:6px;font-weight:700;color:var(--good)}
+  .q.open .ans{display:block}
+  table{border-collapse:collapse;width:100%;font-size:14.5px;margin:6px 0}
+  td,th{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+  th{background:var(--accent-soft)}
+  .footer{margin-top:34px;color:var(--soft);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<!-- SOURCES
+kind: class
+- ap-french/reference/chapitre-09-cinema-vocab-capture.md
+fact-trace: 2026-11-30 additions+coverage
+-->
+<div class="wrap">
+  <div class="eyebrow">Français · Quiz Friday 12/4</div>
+  <h1>Le cinéma: vocab quiz prep</h1>
+  <p class="tagline">Everything on M. Keirns's "Notes - cinéma" sheet (Chapitre 9, Vocabulaire 1), as flashcards and practice. Progress saves on this device.</p>
+
+  <div class="box">
+    <b>Your plan before Friday</b>
+    <ol>
+      <li><b>Tue 12/1:</b> play M. Keirns's "Gimkit to Practice" (it's in Classroom).</li>
+      <li><b>Tonight / Wed:</b> go through every card French → English. Mark ✓ or ↺ honestly.</li>
+      <li><b>Wed / Thu:</b> switch to <b>English → French</b> and run <b>Drill review only</b> until nothing is left.</li>
+      <li><b>Thu:</b> do the practice below without peeking, then fill in the drawing boxes on page 2 of your sheet.</li>
+    </ol>
+    The quiz format isn't known yet, so learn both directions.
+  </div>
+
+  <h2>Flashcards</h2>
+  <div class="toggle">
+    <button class="small on" id="dirFE">French → English</button>
+    <button class="small" id="dirEF">English → French</button>
+  </div>
+  <div class="groups" id="groups"></div>
+  <div class="meta">
+    <span id="counter">–</span>
+    <span class="tallies"><span class="g" id="tg">✓ 0</span><span class="r" id="tr">↺ 0</span></span>
+  </div>
+
+  <div id="stage">
+   <div id="play">
+    <div class="card" id="card">
+      <span class="side-label" id="side">Prompt</span>
+      <span class="cat-label" id="cat"></span>
+      <div id="face" class="front-txt"></div>
+      <div class="tap" id="tap">tap to flip · or press Space</div>
+    </div>
+    <div class="row">
+      <button class="act b-flip" id="flip">Flip</button>
+      <button class="act b-got" id="got">✓ Got it</button>
+      <button class="act b-rev" id="rev">↺ Review</button>
+    </div>
+    <div class="nav">
+      <button class="small" id="prev">← Prev</button>
+      <button class="small" id="shuffle">Shuffle</button>
+      <button class="small" id="drill">Drill review only</button>
+      <button class="small" id="restart">Reset</button>
+      <button class="small" id="next">Next →</button>
+    </div>
+   </div>
+   <div class="done" id="done" hidden></div>
+  </div>
+  <p class="note">Keyboard: <b>Space</b> flip · <b>→ / ←</b> move · <b>G</b> got it · <b>R</b> review</p>
+
+  <div class="aid"><span class="lab">Memory trick</span>
+    Two words for "director" on your sheet: <b>le réalisateur</b> is the film one (think <i>real</i>-life footage on a screen), <b>le metteur en scène</b> is often the theatre one (<i>scène</i> looks like English "scene": picture a stage).</div>
+  <div class="aid"><span class="lab">Picture this</span>
+    <b>Il y a plein de rebondissements</b>: a ball that keeps <i>re-bounding</i> in a new direction. That's a story full of twists.</div>
+  <div class="aid"><span class="lab">Watch out</span>
+    Three ways to ask "What's it about?" are all on your sheet: <b>De quoi ça parle ?</b> · <b>Qu'est-ce que ça raconte ?</b> · <b>Il s'agit de quoi ? / De quoi s'agit-il ?</b> And to answer: <b>Ça parle de…</b>, <b>Il s'agit de…</b>, <b>C'est l'histoire de…</b>, <b>C'est basé sur…</b></div>
+
+  <h2>Practice: say it in French</h2>
+  <p class="tagline">Answer out loud or on paper first, then tap to check. Every answer uses words from your sheet.</p>
+  <div id="practice"></div>
+
+  <h2>Sort them: good, so-so, bad</h2>
+  <p class="tagline">How would you use each opinion phrase? Cover the right column and say what each means.</p>
+  <table>
+    <tr><th>Phrase (from your sheet)</th><th>Meaning (from your sheet)</th></tr>
+    <tr><td colspan="2"><b>Liked it</b></td></tr>
+    <tr><td>C'est drôle. / C'est amusant.</td><td>It's funny. / It's amusing.</td></tr>
+    <tr><td>C'est une histoire passionnante.</td><td>It's an exciting story.</td></tr>
+    <tr><td>Il y a beaucoup de suspense.</td><td>There's a lot of suspense.</td></tr>
+    <tr><td>Il y a plein de rebondissements.</td><td>It's full of twists.</td></tr>
+    <tr><td colspan="2"><b>So-so</b></td></tr>
+    <tr><td>Ce n'est pas mal, sans plus.</td><td>It's not bad, that's all.</td></tr>
+    <tr><td colspan="2"><b>Didn't like it</b></td></tr>
+    <tr><td>Ce n'est pas génial.</td><td>It's not great.</td></tr>
+    <tr><td>C'est trop long / ennuyeux / déprimant.</td><td>It's too long / boring / depressing.</td></tr>
+    <tr><td>Il n'y a pas d'histoire.</td><td>There's no story.</td></tr>
+    <tr><td colspan="2"><b>Describing</b></td></tr>
+    <tr><td>C'est une… adaptation de…</td><td>It's a… adaptation of…</td></tr>
+    <tr><td>Ça n'a rien à voir avec…</td><td>It has nothing to do with…</td></tr>
+  </table>
+
+  <div class="box">
+    <b>On your worksheet with no English given</b> — the drawing page adds two phrases the summary page doesn't translate: <b>Une intrigue captivante / fascinante</b> and <b>Qu'est-ce qu'on joue… ?</b> It also writes <b>Qu'est-ce que tu as lu d'intéressant… ?</b> where the summary page has <b>vu</b>. Check your class notes or ask M. Keirns what he wants for these.
+  </div>
+
+  <div class="footer">Built from M. Keirns's "Notes - cinéma" sheet (chapitre_09_word_vocab_1), in our own words.</div>
+</div>
+
+<script>
+"use strict";
+/* ---- The deck (flashcard component from human-anatomy Unit 1; CARDS swapped) ---- */
+var CARDS = [
+  // Films & books
+  {c:"Films & books", f:"un acteur / une actrice", b:"actor / actress"},
+  {c:"Films & books", f:"une (auto)biographie", b:"(auto)biography"},
+  {c:"Films & books", f:"un dessin animé", b:"cartoon (film)"},
+  {c:"Films & books", f:"un drame", b:"drama"},
+  {c:"Films & books", f:"un film classique", b:"classic movie"},
+  {c:"Films & books", f:"un film comique / une comédie", b:"a comedy"},
+  {c:"Films & books", f:"un film d'action / d'aventures", b:"action / adventure movie"},
+  {c:"Films & books", f:"un film d'espionnage", b:"spy movie"},
+  {c:"Films & books", f:"un film d'horreur", b:"horror movie"},
+  {c:"Films & books", f:"un film de guerre", b:"war movie"},
+  {c:"Films & books", f:"un film d'étranger", b:"foreign film", h:"as written on your sheet"},
+  {c:"Films & books", f:"un film de science-fiction", b:"science-fiction movie"},
+  {c:"Films & books", f:"le héros / l'héroïne", b:"hero / heroine"},
+  {c:"Films & books", f:"le metteur en scène", b:"director (often theatre)"},
+  {c:"Films & books", f:"le réalisateur", b:"director (more for film)"},
+  {c:"Films & books", f:"le personnage principal → les personnages principaux", b:"main character → main characters"},
+  {c:"Films & books", f:"une pièce de théâtre", b:"play"},
+  {c:"Films & books", f:"un recueil de poésie", b:"poetry collection"},
+  {c:"Films & books", f:"un roman classique", b:"classic novel"},
+  {c:"Films & books", f:"un roman d'amour", b:"romance novel"},
+  {c:"Films & books", f:"un roman fantastique", b:"fantasy novel"},
+  {c:"Films & books", f:"un roman policier", b:"mystery novel"},
+  {c:"Films & books", f:"les sous-titres (m.)", b:"subtitles"},
+  {c:"Films & books", f:"en version original (V.O)", b:"in the original version (with subtitles)", h:"as written on your sheet"},
+  {c:"Films & books", f:"doublé", b:"dubbed"},
+  // Opinions
+  {c:"Opinions", f:"C'est drôle.", b:"It's funny."},
+  {c:"Opinions", f:"C'est amusant.", b:"It's amusing."},
+  {c:"Opinions", f:"C'est une… adaptation de…", b:"It's a… adaptation of…"},
+  {c:"Opinions", f:"C'est une histoire passionnante.", b:"It's an exciting story."},
+  {c:"Opinions", f:"Il y a beaucoup de suspense.", b:"There's a lot of suspense."},
+  {c:"Opinions", f:"Il y a plein de rebondissements.", b:"It's full of twists."},
+  {c:"Opinions", f:"Ça n'a rien à voir avec…", b:"It has nothing to do with…"},
+  {c:"Opinions", f:"Ce n'est pas génial.", b:"It's not great."},
+  {c:"Opinions", f:"Ce n'est pas mal, sans plus.", b:"It's not bad, that's all."},
+  {c:"Opinions", f:"C'est trop long / ennuyeux / déprimant.", b:"It's too long / boring / depressing."},
+  {c:"Opinions", f:"Il n'y a pas d'histoire.", b:"There's no story."},
+  // From the Quizizz
+  {c:"From the Quizizz", f:"une affiche de film", b:"a movie poster"},
+  {c:"From the Quizizz", f:"les effets spéciaux", b:"special effects"},
+  {c:"From the Quizizz", f:"un / une cinéphile", b:"someone who loves movies (cinephile)"},
+  {c:"From the Quizizz", f:"un scénario", b:"a script"},
+  {c:"From the Quizizz", f:"tourner", b:"to shoot (record a movie)"},
+  // Asking & telling
+  {c:"Asking & telling", f:"Ça commence à quelle heure ?", b:"At what time does it begin?"},
+  {c:"Asking & telling", f:"Ça se passe où ?", b:"Where is it playing?", h:"your worksheet page writes it \"Ça passe où ?\""},
+  {c:"Asking & telling", f:"C'est avec qui ?", b:"Who's in it?"},
+  {c:"Asking & telling", f:"De quoi ça parle ?", b:"What's it about?"},
+  {c:"Asking & telling", f:"Ça parle de… / C'est basé sur…", b:"It's about… / It's based on…"},
+  {c:"Asking & telling", f:"Qu'est-ce que tu as vu d'intéressant… ?", b:"What have you seen… that's interesting?"},
+  {c:"Asking & telling", f:"Qu'est-ce que ça raconte ?", b:"What's it about?"},
+  {c:"Asking & telling", f:"Il s'agit de quoi ? / De quoi s'agit-il ?", b:"What's it about?"},
+  {c:"Asking & telling", f:"il s'agit de…", b:"it's about…"},
+  {c:"Asking & telling", f:"agir", b:"to act / behave"},
+  {c:"Asking & telling", f:"réagir", b:"to react"},
+  {c:"Asking & telling", f:"Ça passe au… / C'est avec…", b:"It's playing at… / It's with…"},
+  {c:"Asking & telling", f:"C'est l'histoire de…", b:"It's the story of…"},
+  {c:"Asking & telling", f:"La séance est à…", b:"The showing is at…"},
+  {c:"Asking & telling", f:"… le dernier…", b:"… the latest…"}
+];
+
+/* ---- Practice: English prompt -> French answer, sheet words only ---- */
+var PRACTICE = [
+  ["Ask your friend: What's it about? (any one of the three ways)", "De quoi ça parle ? / Qu'est-ce que ça raconte ? / Il s'agit de quoi ?"],
+  ["Ask: At what time does it begin?", "Ça commence à quelle heure ?"],
+  ["Ask: Who's in it?", "C'est avec qui ?"],
+  ["Say: It's a horror movie, and there's a lot of suspense.", "C'est un film d'horreur, et il y a beaucoup de suspense."],
+  ["Say: It's a comedy. It's funny!", "C'est une comédie (un film comique). C'est drôle !"],
+  ["Say: It's a classic novel, but it's too long.", "C'est un roman classique, mais c'est trop long."],
+  ["Say: It's not bad, that's all.", "Ce n'est pas mal, sans plus."],
+  ["Say: There's no story. It's boring.", "Il n'y a pas d'histoire. C'est ennuyeux."],
+  ["Say: It's full of twists!", "Il y a plein de rebondissements !"],
+  ["Say: It's a spy movie in the original version, with subtitles.", "C'est un film d'espionnage en version original (V.O), avec les sous-titres."],
+  ["Say: The showing is at 8 o'clock.", "La séance est à 8 heures."],
+  ["Say: The main character is a hero.", "Le personnage principal est un héros."],
+  ["Say: It's a cartoon, and it's dubbed.", "C'est un dessin animé, et il est doublé."],
+  ["Say: It's the story of a director.", "C'est l'histoire d'un réalisateur (film) / d'un metteur en scène (theatre)."],
+  ["Name the person who loves movies, and the thing on the wall advertising a film.", "un / une cinéphile · une affiche de film"],
+  ["Which verb means \"to shoot a movie\"? Which two mean \"to act / behave\" and \"to react\"?", "tourner · agir · réagir"]
+];
+
+/* ---- Component ---- */
+var STORAGE_KEY = "flashcards:french-ch9-cinema:v1";
+var cats = ["All"].concat(CARDS.map(function(c){return c.c;}).filter(function(v,i,a){return a.indexOf(v)===i;}));
+var filter="All", deck=[], pos=0, flipped=false, cardStatus={}, reviewOnly=false, dirEF=false;
+var $=function(id){return document.getElementById(id);};
+
+function loadStatus(){ try{ var s=localStorage.getItem(STORAGE_KEY); if(s) cardStatus=JSON.parse(s)||{}; }catch(e){} }
+function saveStatus(){ try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(cardStatus)); }catch(e){} }
+function key(i){ return (dirEF?"ef:":"fe:")+i; }
+
+function baseIndices(){
+  var arr=[];
+  CARDS.forEach(function(c,i){ if(filter==="All"||c.c===filter){ if(!reviewOnly||cardStatus[key(i)]==="review") arr.push(i); }});
+  return arr;
+}
+function baseIndicesAll(){ var arr=[]; CARDS.forEach(function(c,i){ if(filter==="All"||c.c===filter) arr.push(i); }); return arr; }
+function buildGroups(){
+  var g=$("groups"); g.innerHTML="";
+  cats.forEach(function(cat){
+    var b=document.createElement("button");
+    b.className="gchip"+(cat===filter?" on":""); b.textContent=cat;
+    b.onclick=function(){ filter=cat; reviewOnly=false; rebuild(); };
+    g.appendChild(b);
+  });
+}
+function shuffle(a){ for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i];a[i]=a[j];a[j]=t; } return a; }
+function rebuild(){ deck=baseIndices(); pos=0; flipped=false; buildGroups(); render(); }
+function tallies(){
+  var g=0,r=0;
+  baseIndicesAll().forEach(function(i){ var s=cardStatus[key(i)]; if(s==="got")g++; else if(s==="review")r++; });
+  $("tg").textContent="✓ "+g; $("tr").textContent="↺ "+r;
+}
+function render(){
+  tallies();
+  if(deck.length===0){
+    $("play").hidden=true;
+    var d=$("done"); d.hidden=false;
+    d.innerHTML='<h2>'+(reviewOnly?"Nothing left to review — bravo !":"No cards in this set.")+'</h2>'
+      +'<p class="note">'+(reviewOnly?"Every card here is marked ✓ in this direction. Try the other direction, or hit Reset.":"")+'</p>';
+    $("counter").textContent="0 / 0";
+    return;
+  }
+  $("done").hidden=true; $("play").hidden=false;
+  var card=CARDS[deck[pos]];
+  var front=dirEF?card.b:card.f, back=dirEF?card.f:card.b;
+  $("counter").textContent=(pos+1)+" / "+deck.length;
+  $("cat").textContent=card.c;
+  $("side").textContent=flipped?(dirEF?"Français":"English"):(dirEF?"English":"Français");
+  $("face").className=flipped?"back-txt":"front-txt";
+  $("face").innerHTML=flipped ? (back + (card.h?'<span class="hint">'+card.h+'</span>':'')) : front;
+  $("tap").textContent=flipped?"tap to flip back":"tap to flip · or press Space";
+  $("prev").disabled=(pos===0); $("next").disabled=(pos===deck.length-1);
+}
+function flip(){ flipped=!flipped; render(); }
+function mark(s){
+  cardStatus[key(deck[pos])]=s; saveStatus();
+  if(reviewOnly && s==="got"){
+    deck=baseIndices();
+    if(pos>=deck.length) pos=Math.max(0,deck.length-1);
+    flipped=false; render(); return;
+  }
+  if(pos<deck.length-1){pos++;} flipped=false; render();
+}
+function move(d){ var n=pos+d; if(n>=0&&n<deck.length){pos=n;flipped=false;render();} }
+function setDir(ef){ dirEF=ef; $("dirEF").className="small"+(ef?" on":""); $("dirFE").className="small"+(ef?"":" on"); reviewOnly=false; rebuild(); }
+
+$("card").onclick=flip;
+$("flip").onclick=flip;
+$("got").onclick=function(){mark("got");};
+$("rev").onclick=function(){mark("review");};
+$("prev").onclick=function(){move(-1);};
+$("next").onclick=function(){move(1);};
+$("shuffle").onclick=function(){shuffle(deck);pos=0;flipped=false;render();};
+$("restart").onclick=function(){cardStatus={};saveStatus();reviewOnly=false;rebuild();};
+$("drill").onclick=function(){reviewOnly=true;rebuild();};
+$("dirFE").onclick=function(){setDir(false);};
+$("dirEF").onclick=function(){setDir(true);};
+document.addEventListener("keydown",function(e){
+  if(e.target&&e.target.tagName==="BUTTON"&&e.code==="Space") return;
+  if(e.code==="Space"){e.preventDefault();flip();}
+  else if(e.key==="ArrowRight"){move(1);}
+  else if(e.key==="ArrowLeft"){move(-1);}
+  else if(e.key==="g"||e.key==="G"){mark("got");}
+  else if(e.key==="r"||e.key==="R"){mark("review");}
+});
+
+(function(){
+  var box=$("practice");
+  PRACTICE.forEach(function(p,i){
+    var d=document.createElement("div"); d.className="q";
+    d.innerHTML='<span class="n">'+(i+1)+'.</span>'+p[0]+'<br><button>Show answer</button><div class="ans">'+p[1]+'</div>';
+    d.querySelector("button").onclick=function(){ d.classList.toggle("open"); this.textContent=d.classList.contains("open")?"Hide":"Show answer"; };
+    box.appendChild(d);
+  });
+})();
+
+loadStatus();
+rebuild();
+</script>
+
+<script>
+/* Guarded hub back-link (renders only with ?back=<classId>). */
+(function(){
+  try{
+    var id=new URLSearchParams(location.search).get('back');
+    if(!id) return;
+    var a=document.createElement('a');
+    a.href='../index.html#'+encodeURIComponent(id);
+    a.textContent='← Back to Study Hub';
+    a.style.cssText='display:inline-block;margin:0 0 14px;font:800 13.5px Nunito,"Segoe UI",system-ui,sans-serif;color:#57707a;text-decoration:none';
+    var wrap=document.querySelector('.wrap')||document.body; wrap.insertBefore(a,wrap.firstChild);
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
