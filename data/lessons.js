@@ -40,6 +40,20 @@ window.STUDY_HUB = {
       blurb: "Concept-first lessons you can poke at. Drag the graphs — they show how the math actually works.",
       weeks: [
         {
+          range: "Since Nov 17",
+          theme: "Unit 4 · Polynomials",
+          lessons: [
+            {
+              title: "Unit 4 Polynomials — Quiz & Test Prep",
+              topic: "Everything from Mrs. Howard's Unit 4 notes so far: end behavior, zeros and multiplicity, reading a graph, solving, dividing with the box",
+              file: "lessons/algebra-2-unit-4-polynomials-prep.html",
+              date: "2026-11-30",
+              summary: "For the Wed 12/2 quiz and the Tue 12/8 unit test. Vocabulary, end behavior (odd → opposite, even → same), zeros from factored form with bounce or cross, turning points, increasing/decreasing and positive/negative intervals off a graph, solving by factoring, and multiplying and dividing with the box (remainders too). Worked examples on new numbers, then 12 practice problems with hidden answers.",
+              tags: ["polynomials", "end behavior", "multiplicity", "test prep"]
+            }
+          ]
+        },
+        {
           range: "Since Oct 22",
           theme: "Unit 3 · Quadratics & Complex Numbers",
           lessons: [

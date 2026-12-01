@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 4 Polynomials · Quiz &amp; Test Prep · Algebra 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#fbf6f2; --paper2:#fffdfb; --ink:#2a2f3d; --soft:#5f6676;
+    --line:#ecdcd2; --accent:#e8623d; --accent-soft:#fde8e0;
+    --good:#178a68; --good-soft:#d8efe6; --warn:#d98324; --warn-soft:#f8ecd6; --blue:#2f6fa8;
+    --disp:'Fraunces',Georgia,serif; --body:'Nunito','Segoe UI',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);line-height:1.6}
+  .wrap{max-width:820px;margin:0 auto;padding:26px 18px 60px}
+  .eyebrow{font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+  h1{font-family:var(--disp);font-weight:700;font-size:30px;margin:.15em 0 .1em}
+  h2{font-family:var(--disp);font-weight:700;font-size:22px;margin:34px 0 6px;scroll-margin-top:12px}
+  h3{font-size:16px;margin:16px 0 4px}
+  .tagline{color:var(--soft);margin:.2em 0 0}
+  .toc{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0}
+  .toc a{font-weight:800;font-size:13px;border:2px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:5px 12px;text-decoration:none}
+  .toc a:hover{border-color:var(--accent)}
+  .box{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 18px;margin:14px 0}
+  .box b.t{color:var(--accent)}
+  .box ol,.box ul{margin:.3em 0 .4em;padding-left:22px}
+  .box li{margin:.25em 0}
+  .aid{border-left:4px solid var(--warn);background:var(--warn-soft);border-radius:10px;padding:10px 14px;margin:12px 0;font-size:15px}
+  .aid .lab{font-weight:800;color:#8a5210;font-size:12px;letter-spacing:.06em;text-transform:uppercase;display:block}
+  .note{border-left:4px solid var(--blue);background:#e6f0f8;border-radius:10px;padding:10px 14px;margin:12px 0;font-size:15px}
+  .note .lab{font-weight:800;color:var(--blue);font-size:12px;letter-spacing:.06em;text-transform:uppercase;display:block}
+  .m{font-family:'Cambria Math',Georgia,serif;font-size:1.05em;white-space:nowrap}
+  table{border-collapse:collapse;width:100%;font-size:14.5px;margin:8px 0}
+  td,th{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+  th{background:var(--accent-soft)}
+  .work{background:var(--paper2);border:1.5px dashed var(--line);border-radius:12px;padding:10px 16px;margin:10px 0;font-size:15px}
+  .work p{margin:.25em 0}
+  .grid4{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:10px 0}
+  .cell{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14.5px}
+  .cell b{display:block;color:var(--accent)}
+  svg.graph{display:block;margin:8px auto;background:#fff;border:1.5px solid var(--line);border-radius:12px;max-width:100%}
+  .q{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;margin:9px 0}
+  .q .n{font-weight:800;color:var(--accent);margin-right:6px}
+  .q button{font-family:var(--body);font-weight:800;font-size:13px;border:none;background:var(--accent-soft);color:#9a3a1d;border-radius:8px;padding:5px 11px;cursor:pointer;margin-top:6px}
+  .q .ans{display:none;margin-top:6px;color:#0d5c42;background:var(--good-soft);border-radius:8px;padding:8px 10px}
+  .q.open .ans{display:block}
+  .footer{margin-top:34px;color:var(--soft);font-size:13px;text-align:center}
+  @media (max-width:560px){.grid4{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<!-- SOURCES
+kind: class
+- algebra-2/reference/unit-4-notes-2026-11-17-characteristics-capture.md
+- algebra-2/reference/unit-4-notes-2026-11-18-end-behavior-multiplicity-capture.md
+- algebra-2/reference/unit-4-notes-2026-11-20-key-features-intervals-capture.md
+- algebra-2/reference/unit-4-notes-2026-11-30-dividing-polynomials-capture.md
+fact-trace: 2026-11-30 additions+coverage
+-->
+<div class="wrap">
+  <div class="eyebrow">Algebra 2 · Unit 4 Polynomials</div>
+  <h1>Quiz (Wed 12/2) &amp; Unit Test (Tue 12/8) prep</h1>
+  <p class="tagline">Everything from Mrs. Howard's Unit 4 class notes so far (11/17, 11/18, 11/20, 11/30), taught on new examples, then practice with hidden answers.</p>
+
+  <div class="box">
+    <b class="t">Your plan</b>
+    <ol>
+      <li><b>Tonight / Tue:</b> sections 1-5 (the graph features), then practice 1-4 and 12.</li>
+      <li><b>Before Wednesday's quiz:</b> section 6 (solving by factoring) + practice 5-6. Mrs. Howard hasn't said what the quiz covers, so if you know, focus there.</li>
+      <li><b>Before the 12/8 test:</b> section 7 (multiply and divide with the box) + practice 7-11, then redo anything you missed.</li>
+    </ol>
+    Your class notes PDFs are in the Classroom stream under <b>Unit 4 Class Notes</b> -- use them alongside this page.
+  </div>
+
+  <div class="toc">
+    <a href="#vocab">1 Vocabulary</a><a href="#end">2 End behavior</a><a href="#zeros">3 Zeros &amp; multiplicity</a>
+    <a href="#turn">4 Turning points</a><a href="#features">5 Reading a graph</a><a href="#solve">6 Solving by factoring</a>
+    <a href="#divide">7 Multiply &amp; divide</a><a href="#practice">Practice</a>
+  </div>
+
+  <h2 id="vocab">1. The vocabulary</h2>
+  <p>A <b>polynomial</b> is a monomial or a sum of monomials (numbers, variables, or products of them, with whole-number exponents). Write it in <b>standard form</b>: terms in order of exponent, biggest first.</p>
+  <div class="work">
+    <p><b>Example:</b> <span class="m">4 &minus; 6x<sup>3</sup> + 2x<sup>5</sup> &minus; x</span></p>
+    <p>How many terms? <b>4</b> &nbsp;·&nbsp; Standard form: <span class="m">2x<sup>5</sup> &minus; 6x<sup>3</sup> &minus; x + 4</span></p>
+    <p>Leading term: <span class="m">2x<sup>5</sup></span> &nbsp;·&nbsp; Leading coefficient: <b>2</b> &nbsp;·&nbsp; Degree: <b>5, quintic</b></p>
+    <p>Constant term: <b>4</b> &nbsp;·&nbsp; y-intercept: <b>(0, 4)</b> (put x = 0: every x-term disappears)</p>
+  </div>
+  <table>
+    <tr><th>Degree</th><th>Name</th></tr>
+    <tr><td>0</td><td>Constant</td></tr><tr><td>1</td><td>Linear</td></tr><tr><td>2</td><td>Quadratic</td></tr>
+    <tr><td>3</td><td>Cubic</td></tr><tr><td>4</td><td>Quartic</td></tr><tr><td>5</td><td>Quintic</td></tr>
+  </table>
+  <div class="aid"><span class="lab">Memory trick</span>"Quad" sounds like 4, but a <i>quadratic</i> is degree 2 -- don't fall for it. <b>Quartic</b> is the 4. <b>Quintic</b> = 5, like quintuplets.</div>
+
+  <h2 id="end">2. End behavior</h2>
+  <p>Only two things decide where the ends of the graph go: is the <b>degree even or odd</b>, and is the <b>leading coefficient positive or negative</b>?</p>
+  <div class="grid4">
+    <div class="cell"><b>Even, positive</b>Left end UP, right end UP (like <span class="m">y = x<sup>2</sup></span>)<br>as x &rarr; &minus;&infin;, y &rarr; &infin; · as x &rarr; &infin;, y &rarr; &infin;</div>
+    <div class="cell"><b>Odd, positive</b>Left end DOWN, right end UP (like <span class="m">y = x</span>)<br>as x &rarr; &minus;&infin;, y &rarr; &minus;&infin; · as x &rarr; &infin;, y &rarr; &infin;</div>
+    <div class="cell"><b>Even, negative</b>Left end DOWN, right end DOWN (like <span class="m">y = &minus;x<sup>2</sup></span>)<br>as x &rarr; &minus;&infin;, y &rarr; &minus;&infin; · as x &rarr; &infin;, y &rarr; &minus;&infin;</div>
+    <div class="cell"><b>Odd, negative</b>Left end UP, right end DOWN (like <span class="m">y = &minus;x</span>)<br>as x &rarr; &minus;&infin;, y &rarr; &infin; · as x &rarr; &infin;, y &rarr; &minus;&infin;</div>
+  </div>
+  <div class="aid"><span class="lab">Memory trick</span>Mrs. Howard's version: <b>ODD &rarr; Opposite</b> ends, <b>EVEN &rarr; SAME</b> ends. Then the sign tells you the <b>right</b> end: <b>positive &rarr; ends up</b>, <b>negative &rarr; ends down</b>.</div>
+  <p>Mrs. Howard also writes the symbols with <b>lim</b>: <span class="m">lim<sub>x&rarr;&minus;&infin;</sub> f(x) = &minus;&infin;</span> means the same as "as x &rarr; &minus;&infin;, f(x) &rarr; &minus;&infin;".</p>
+  <div class="work">
+    <p><b>Example:</b> <span class="m">f(x) = 7x<sup>2</sup> &minus; 3x<sup>6</sup> + x &minus; 2</span></p>
+    <p>Standard form: <span class="m">&minus;3x<sup>6</sup> + 7x<sup>2</sup> + x &minus; 2</span> → degree 6 (even), leading coefficient &minus;3 (negative) → same ends, right end down → <b>both ends down</b>.</p>
+    <p>Words: as x goes left, y goes down; as x goes right, y goes down. Symbols: as x &rarr; &minus;&infin;, f(x) &rarr; &minus;&infin;; as x &rarr; &infin;, f(x) &rarr; &minus;&infin;.</p>
+  </div>
+  <div class="note"><span class="lab">Careful</span>Find the degree and leading coefficient <b>after</b> putting it in standard form -- the leading term is the one with the biggest exponent, not the one written first.</div>
+
+  <h2 id="zeros">3. Zeros from factored form, and multiplicity</h2>
+  <p><b>Factored form gives you the roots.</b> Set each factor equal to 0. Root, zero, solution and x-intercept all name the same point on the x-axis.</p>
+  <p>The exponent on a factor is that zero's <b>multiplicity</b>:</p>
+  <ul>
+    <li><b>Odd multiplicity</b> (1, 3, ...) &rarr; the graph <b>crosses</b> through the x-axis.</li>
+    <li><b>Even multiplicity</b> (2, 4, ...) &rarr; the graph <b>bounces</b> off the x-axis.</li>
+  </ul>
+  <p>The <b>degree</b> is the sum of the multiplicities (product of powers: <span class="m">a<sup>m</sup> · a<sup>n</sup> = a<sup>m+n</sup></span>).</p>
+  <p>The <b>number out front</b> gives the leading coefficient's sign: <span class="m">3(x &minus; 1)<sup>2</sup>(x + 2)</span> is positive; a minus alone, as in <span class="m">&minus;(x + 1)(x &minus; 2)</span>, means the leading coefficient is <b>&minus;1</b>.</p>
+  <div class="work">
+    <p><b>Example:</b> <span class="m">y = &minus;(x + 4)(x &minus; 2)<sup>2</sup>(x &minus; 6)</span></p>
+    <table>
+      <tr><th>Zero</th><th>Multiplicity</th><th>Bounce or cross</th></tr>
+      <tr><td>&minus;4</td><td>1 (odd)</td><td>cross</td></tr>
+      <tr><td>2</td><td>2 (even)</td><td>bounce</td></tr>
+      <tr><td>6</td><td>1 (odd)</td><td>cross</td></tr>
+    </table>
+    <p>Degree: 1 + 2 + 1 = <b>4</b> (even). Leading coefficient: <b>negative</b> (the minus out front) → both ends down.</p>
+    <p>y-intercept: <span class="m">y = &minus;(0 + 4)(0 &minus; 2)<sup>2</sup>(0 &minus; 6) = &minus;(4)(4)(&minus;6) = 96</span> → <b>(0, 96)</b></p>
+    <p>Sketch: start low on the left, cross at &minus;4, come down to touch at 2 and turn back, cross at 6, end low.</p>
+  </div>
+  <div class="aid"><span class="lab">Picture this</span>Even multiplicity = a ball that hits the floor and bounces back up the same side. Odd = it goes straight through the floor.</div>
+  <div class="note"><span class="lab">Watch the sign</span>The factor <span class="m">(x + 5)</span> gives the zero <b>x = &minus;5</b>: set x + 5 = 0. The sign flips.</div>
+
+  <h2 id="turn">4. Turning points</h2>
+  <p>A turning point is where the graph changes from going up to going down (or the reverse). <b>A polynomial with degree n has at most n &minus; 1 turning points.</b></p>
+  <div class="work"><p>Degree 5 → at most 4 turning points. Degree 4 → at most 3. A line (degree 1) → none.</p></div>
+
+  <h2 id="features">5. Reading the key features off a graph</h2>
+  <p>Example: the graph of <span class="m">f(x) = x<sup>3</sup> &minus; 3x</span> (the zeros are rounded to two decimals, as the class wrote them).</p>
+  <svg class="graph" id="g1" width="420" height="300" viewBox="0 0 420 300" role="img" aria-label="graph of f(x) = x cubed minus 3x"></svg>
+  <table>
+    <tr><th>Feature</th><th>For f(x) = x<sup>3</sup> &minus; 3x</th></tr>
+    <tr><td>Zeros</td><td>(&minus;1.73, 0), (0, 0), (1.73, 0)</td></tr>
+    <tr><td>Turning points</td><td>(&minus;1, 2) and (1, &minus;2)</td></tr>
+    <tr><td>Increasing intervals</td><td>(&minus;&infin;, &minus;1) U (1, &infin;)</td></tr>
+    <tr><td>Decreasing intervals</td><td>(&minus;1, 1)</td></tr>
+    <tr><td>Positive intervals (above the x-axis)</td><td>(&minus;1.73, 0) U (1.73, &infin;)</td></tr>
+    <tr><td>Negative intervals (below the x-axis)</td><td>(&minus;&infin;, &minus;1.73) U (0, 1.73)</td></tr>
+    <tr><td>Relative max / relative min</td><td>relative max (&minus;1, 2) · relative min (1, &minus;2)</td></tr>
+  </table>
+  <div class="note"><span class="lab">From class</span>Mrs. Howard's rule: <b>use x-values for intervals.</b> Read left to right like a sentence. Increasing / decreasing intervals start and end at the <b>turning points</b>; positive / negative intervals start and end at the <b>zeros</b> (at a bounce the sign stays the same).</div>
+  <div class="note"><span class="lab">From class</span>In her 11/20 example (an even-degree graph with both ends down) the highest turning point was also the <b>absolute max</b> -- the highest point on the whole graph. Check that one against your notes.</div>
+
+  <h2 id="solve">6. Solving a polynomial by factoring</h2>
+  <p>Goal from class: <i>I can solve polynomials algebraically.</i> Factor completely, set each factor to 0.</p>
+  <div class="work">
+    <p><b>Example A:</b> <span class="m">x<sup>3</sup> &minus; 5x<sup>2</sup> &minus; 6x = 0</span></p>
+    <p>Pull out the GCF: <span class="m">x(x<sup>2</sup> &minus; 5x &minus; 6) = 0</span> → factor the quadratic (two numbers that multiply to &minus;6 and add to &minus;5): <span class="m">x(x &minus; 6)(x + 1) = 0</span></p>
+    <p>x = 0, x &minus; 6 = 0, x + 1 = 0 → <b>x = 0, 6, &minus;1</b>. Every multiplicity is 1, so the graph crosses at each one.</p>
+  </div>
+  <div class="work">
+    <p><b>Example B (looks like a quadratic):</b> <span class="m">2x<sup>4</sup> &minus; 20x<sup>2</sup> + 18 = 0</span></p>
+    <p>GCF 2: <span class="m">2(x<sup>4</sup> &minus; 10x<sup>2</sup> + 9)</span>. Treat <span class="m">x<sup>2</sup></span> like one thing: two numbers that multiply to 9 and add to &minus;10 are &minus;1 and &minus;9: <span class="m">2(x<sup>2</sup> &minus; 1)(x<sup>2</sup> &minus; 9)</span></p>
+    <p>Each splits the way x<sup>2</sup> &minus; 4 did in class, into (x + 2)(x &minus; 2): <span class="m">2(x + 1)(x &minus; 1)(x + 3)(x &minus; 3) = 0</span> → <b>x = &minus;1, 1, &minus;3, 3</b> (the 2 can't be 0).</p>
+    <p>y-intercept: put x = 0 in the original → <b>(0, 18)</b>. Degree 4, leading coefficient positive → both ends up.</p>
+  </div>
+
+  <h2 id="divide">7. Multiplying and dividing with the box</h2>
+  <h3>Multiply</h3>
+  <div class="work">
+    <p><span class="m">(3x &minus; 1)(2x + 5)</span>: box with 3x and &minus;1 down the side, 2x and +5 across the top.</p>
+    <table style="width:auto">
+      <tr><th></th><th>2x</th><th>+5</th></tr>
+      <tr><th>3x</th><td>6x<sup>2</sup></td><td>+15x</td></tr>
+      <tr><th>&minus;1</th><td>&minus;2x</td><td>&minus;5</td></tr>
+    </table>
+    <p>Add the diagonal (like terms): 15x &minus; 2x = 13x → <b>6x<sup>2</sup> + 13x &minus; 5</b></p>
+  </div>
+  <div class="aid"><span class="lab">Picture this</span>Mrs. Howard's link, on new numbers: 5 × 6 = 30, so 30 ÷ 5 = 6 and 30 ÷ 6 = 5. A product divided by one factor gives the other factor -- the same is true for polynomials. So <b>dividing is the box backward.</b></div>
+  <h3>Divide -- use a box backward</h3>
+  <div class="work">
+    <p><span class="m">(6x<sup>3</sup> + x<sup>2</sup> &minus; 10x + 4) ÷ (2x &minus; 1)</span></p>
+    <p>1. Put the divisor down the side: 2x and &minus;1.</p>
+    <p>2. First cell = the leading term, 6x<sup>3</sup>. What times 2x gives 6x<sup>3</sup>? → <b>3x<sup>2</sup></b> on top. Fill its column: &minus;1 · 3x<sup>2</sup> = &minus;3x<sup>2</sup>.</p>
+    <p>3. The diagonal must add to +x<sup>2</sup>: &minus;3x<sup>2</sup> + ? = x<sup>2</sup> → next cell is 4x<sup>2</sup> → top is <b>2x</b>. Fill: &minus;1 · 2x = &minus;2x.</p>
+    <p>4. Next diagonal must add to &minus;10x: &minus;2x + ? = &minus;10x → &minus;8x → top is <b>&minus;4</b>. Fill: &minus;1 · &minus;4 = +4.</p>
+    <table style="width:auto">
+      <tr><th></th><th>3x<sup>2</sup></th><th>+2x</th><th>&minus;4</th></tr>
+      <tr><th>2x</th><td>6x<sup>3</sup></td><td>4x<sup>2</sup></td><td>&minus;8x</td></tr>
+      <tr><th>&minus;1</th><td>&minus;3x<sup>2</sup></td><td>&minus;2x</td><td>+4</td></tr>
+    </table>
+    <p>5. The last cell (+4) matches the constant → no remainder. Answer: <b>3x<sup>2</sup> + 2x &minus; 4</b></p>
+  </div>
+  <div class="work">
+    <p><b>With a remainder:</b> <span class="m">(x<sup>3</sup> + 3x<sup>2</sup> &minus; 4x + 9) ÷ (x + 4)</span></p>
+    <p>The box gives top <span class="m">x<sup>2</sup> &minus; x + 0</span>, and its cells make <span class="m">x<sup>3</sup> + 3x<sup>2</sup> &minus; 4x + 0</span>. The constants <b>do not match</b>: 9 &minus; 0 = <b>9 left over</b>.</p>
+    <p>Answer: <span class="m">x<sup>2</sup> &minus; x</span> R 9, written <b>x<sup>2</sup> &minus; x + <sup>9</sup>&frasl;<sub>x + 4</sub></b> (just like 29 ÷ 4 = 7 R 1 = 7 <sup>1</sup>&frasl;<sub>4</sub>).</p>
+    <p>A remainder means <b>x + 4 is NOT a factor</b>, and <b>x = &minus;4 is NOT a solution</b>.</p>
+  </div>
+
+  <h2 id="practice">Practice (new numbers -- answers hidden)</h2>
+  <div id="practice"></div>
+  <p class="tagline">For practice 12, use this graph of <span class="m">p(x) = &minus;x<sup>3</sup> + 3x<sup>2</sup></span>:</p>
+  <svg class="graph" id="g2" width="420" height="300" viewBox="0 0 420 300" role="img" aria-label="graph of p(x) = negative x cubed plus 3 x squared"></svg>
+
+  <div class="note"><span class="lab">Also in your 11/30 notes</span>Two factoring problems where the x<sup>2</sup> term has a number in front (not worked in class -- a Unit 3 skill). If those come up, review your Unit 3 notes.</div>
+
+  <div class="box"><b class="t">Not on this page yet</b> -- anything Mrs. Howard teaches between 12/1 and the 12/8 test, and the format of the quiz and test. Check your class notes and ask her if there's a review sheet.</div>
+
+  <div class="footer">Built from Mrs. Howard's Unit 4 class notes (11/17, 11/18, 11/20, 11/30), in our own words, on new examples.</div>
+</div>
+
+<script>
+"use strict";
+var PRACTICE = [
+  ["For <span class='m'>f(x) = 5x<sup>2</sup> &minus; 2x<sup>4</sup> + x &minus; 7</span>: standard form, degree and name, leading coefficient, constant term, y-intercept, end behavior.",
+   "Standard form &minus;2x<sup>4</sup> + 5x<sup>2</sup> + x &minus; 7 · degree 4, quartic · leading coefficient &minus;2 · constant &minus;7 · y-intercept (0, &minus;7) · even + negative → both ends down: as x &rarr; &minus;&infin;, f(x) &rarr; &minus;&infin;; as x &rarr; &infin;, f(x) &rarr; &minus;&infin;."],
+  ["End behavior of <span class='m'>g(x) = 3x<sup>5</sup> &minus; x<sup>2</sup> + 4</span>, in words and symbols. What's the most turning points it can have?",
+   "Odd + positive → left down, right up. As x &rarr; &minus;&infin;, g(x) &rarr; &minus;&infin;; as x &rarr; &infin;, g(x) &rarr; &infin;. At most 5 &minus; 1 = 4 turning points."],
+  ["For <span class='m'>h(x) = &minus;(x &minus; 4)(x + 1)<sup>2</sup>(x + 5)</span>: each zero with its multiplicity and bounce/cross, the degree, end behavior, y-intercept.",
+   "4: mult 1, cross · &minus;1: mult 2, bounce · &minus;5: mult 1, cross. Degree 1 + 2 + 1 = 4 (even), leading coefficient negative → both ends down. y-intercept: &minus;(0 &minus; 4)(0 + 1)<sup>2</sup>(0 + 5) = &minus;(&minus;4)(1)(5) = 20 → (0, 20)."],
+  ["For <span class='m'>y = 2(x + 2)<sup>3</sup>(x &minus; 3)<sup>2</sup></span>: degree, end behavior, what happens at each zero, y-intercept.",
+   "Degree 3 + 2 = 5 (odd), leading coefficient positive (the 2 out front) → left down, right up. &minus;2: mult 3 (odd) → crosses. 3: mult 2 (even) → bounces. y-intercept: 2(2)<sup>3</sup>(&minus;3)<sup>2</sup> = 2 · 8 · 9 = 144 → (0, 144)."],
+  ["Solve by factoring: <span class='m'>x<sup>3</sup> + 2x<sup>2</sup> &minus; 15x = 0</span>",
+   "x(x<sup>2</sup> + 2x &minus; 15) = x(x + 5)(x &minus; 3) = 0 → x = 0, &minus;5, 3."],
+  ["Solve by factoring: <span class='m'>x<sup>4</sup> &minus; 17x<sup>2</sup> + 16 = 0</span>",
+   "(x<sup>2</sup> &minus; 1)(x<sup>2</sup> &minus; 16) = (x + 1)(x &minus; 1)(x + 4)(x &minus; 4) = 0 → x = &minus;1, 1, &minus;4, 4."],
+  ["Multiply with a box: <span class='m'>(3x + 2)(x &minus; 5)</span>",
+   "3x<sup>2</sup> &minus; 15x + 2x &minus; 10 = 3x<sup>2</sup> &minus; 13x &minus; 10."],
+  ["Multiply with a box: <span class='m'>(2x + 1)(x<sup>2</sup> &minus; 3x + 4)</span>",
+   "Cells: 2x<sup>3</sup>, &minus;6x<sup>2</sup>, 8x / x<sup>2</sup>, &minus;3x, 4 → 2x<sup>3</sup> &minus; 5x<sup>2</sup> + 5x + 4."],
+  ["Divide with the box backward: <span class='m'>(2x<sup>3</sup> &minus; 5x<sup>2</sup> + 5x + 4) ÷ (2x + 1)</span>",
+   "x<sup>2</sup> &minus; 3x + 4 (it's practice 8 run backward -- no remainder)."],
+  ["Divide: <span class='m'>(x<sup>3</sup> + 4x<sup>2</sup> &minus; 7x &minus; 10) ÷ (x + 5)</span>. Is x + 5 a factor?",
+   "x<sup>2</sup> &minus; x &minus; 2, remainder 0 → yes, x + 5 is a factor (and x = &minus;5 is a solution)."],
+  ["Divide: <span class='m'>(x<sup>3</sup> &minus; 2x<sup>2</sup> &minus; 9x + 14) ÷ (x &minus; 3)</span>. Is x &minus; 3 a factor?",
+   "The box makes x<sup>3</sup> &minus; 2x<sup>2</sup> &minus; 9x + 18 from top x<sup>2</sup> + x &minus; 6, so 14 &minus; 18 = &minus;4 is left: x<sup>2</sup> + x &minus; 6 &minus; <sup>4</sup>&frasl;<sub>x &minus; 3</sub> (a negative remainder is written with a minus). A remainder → x &minus; 3 is NOT a factor, x = 3 is NOT a solution."],
+  ["From the graph of <span class='m'>p(x) = &minus;x<sup>3</sup> + 3x<sup>2</sup></span> below: the zeros (bounce or cross?), the turning points, increasing and decreasing intervals, positive and negative intervals, relative max and min.",
+   "Zeros: 0 (bounces -- p(x) = &minus;x<sup>2</sup>(x &minus; 3), mult 2) and 3 (crosses). Turning points (0, 0) and (2, 4). Increasing (0, 2) · decreasing (&minus;&infin;, 0) U (2, &infin;). Positive (&minus;&infin;, 0) U (0, 3) · negative (3, &infin;). Relative min (0, 0) · relative max (2, 4)."]
+];
+(function(){
+  var box=document.getElementById("practice");
+  PRACTICE.forEach(function(p,i){
+    var d=document.createElement("div"); d.className="q";
+    d.innerHTML='<span class="n">'+(i+1)+'.</span>'+p[0]+'<br><button>Show answer</button><div class="ans">'+p[1]+'</div>';
+    d.querySelector("button").onclick=function(){ d.classList.toggle("open"); this.textContent=d.classList.contains("open")?"Hide":"Show answer"; };
+    box.appendChild(d);
+  });
+})();
+
+/* Plot a function into an SVG (x from xmin..xmax, y from ymin..ymax) with labeled points. */
+function plot(id, f, xmin, xmax, ymin, ymax, pts){
+  var svg=document.getElementById(id), W=420, H=300, ns="http://www.w3.org/2000/svg";
+  function X(x){return (x-xmin)/(xmax-xmin)*W;} function Y(y){return H-(y-ymin)/(ymax-ymin)*H;}
+  function el(t,a){var e=document.createElementNS(ns,t);for(var k in a)e.setAttribute(k,a[k]);svg.appendChild(e);return e;}
+  for(var gx=Math.ceil(xmin);gx<=xmax;gx++) el("line",{x1:X(gx),y1:0,x2:X(gx),y2:H,stroke:"#f0e6df","stroke-width":1});
+  for(var gy=Math.ceil(ymin);gy<=ymax;gy++) el("line",{x1:0,y1:Y(gy),x2:W,y2:Y(gy),stroke:"#f0e6df","stroke-width":1});
+  el("line",{x1:0,y1:Y(0),x2:W,y2:Y(0),stroke:"#5f6676","stroke-width":1.5});
+  el("line",{x1:X(0),y1:0,x2:X(0),y2:H,stroke:"#5f6676","stroke-width":1.5});
+  var d="",first=true;
+  for(var i=0;i<=400;i++){var x=xmin+(xmax-xmin)*i/400,y=f(x); if(y<ymin-2||y>ymax+2){first=true;continue;} d+=(first?"M":"L")+X(x).toFixed(1)+" "+Y(y).toFixed(1)+" "; first=false;}
+  el("path",{d:d,fill:"none",stroke:"#e8623d","stroke-width":3});
+  pts.forEach(function(p){
+    el("circle",{cx:X(p[0]),cy:Y(p[1]),r:4.5,fill:"#2f6fa8"});
+    var t=el("text",{x:X(p[0])+(p[3]||6),y:Y(p[1])+(p[4]||-8),"font-size":"12","font-family":"Nunito,sans-serif","font-weight":"700",fill:"#2a2f3d"}); t.textContent=p[2];
+  });
+}
+plot("g1", function(x){return x*x*x-3*x;}, -3, 3, -4, 4,
+  [[-1.73,0,"(-1.73, 0)",-58,16],[0,0,"(0, 0)",6,16],[1.73,0,"(1.73, 0)",4,-8],[-1,2,"(-1, 2)",-20,-10],[1,-2,"(1, -2)",-20,20]]);
+plot("g2", function(x){return -x*x*x+3*x*x;}, -2, 4, -3, 6,
+  [[0,0,"",0,0],[3,0,"",0,0],[2,4,"",0,0]]);
+</script>
+
+<script>
+/* Guarded hub back-link (renders only with ?back=<classId>). */
+(function(){
+  try{
+    var id=new URLSearchParams(location.search).get('back');
+    if(!id) return;
+    var a=document.createElement('a');
+    a.href='../index.html#'+encodeURIComponent(id);
+    a.textContent='← Back to Study Hub';
+    a.style.cssText='display:inline-block;margin:0 0 14px;font:800 13.5px Nunito,"Segoe UI",system-ui,sans-serif;color:#5f6676;text-decoration:none';
+    var wrap=document.querySelector('.wrap')||document.body; wrap.insertBefore(a,wrap.firstChild);
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

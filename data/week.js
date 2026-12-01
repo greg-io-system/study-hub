@@ -110,7 +110,9 @@ window.STUDY_WEEK = {
     {
       day: "Wed", date: "2026-12-02",
       subject: "algebra-2", subjectName: "Algebra 2",
-      what: "ALGEBRA QUIZ on the block day (Mrs. Howard: \"Block Day, December 2nd or 3rd\" -- Algebra meets Wednesday). Unit 4 Polynomials -- your class notes are in the stream under \"Unit 4 Class Notes\"."
+      what: "ALGEBRA QUIZ on the block day (Mrs. Howard: \"Block Day, December 2nd or 3rd\" -- Algebra meets Wednesday). Unit 4 Polynomials -- your class notes are in the stream under \"Unit 4 Class Notes\".",
+      help: "Unit 4 prep: notes, worked examples, practice",
+      helpFile: "lessons/algebra-2-unit-4-polynomials-prep.html"
     },
     {
       day: "Wed", date: "2026-12-02",
@@ -150,7 +152,9 @@ window.STUDY_WEEK = {
     {
       day: "Tue", date: "2026-12-08",
       subject: "algebra-2", subjectName: "Algebra 2",
-      what: "ALGEBRA UNIT TEST -- Unit 4 Polynomials (Mrs. Howard's 11/30 post; class notes in the stream under \"Unit 4 Class Notes\")."
+      what: "ALGEBRA UNIT TEST -- Unit 4 Polynomials (Mrs. Howard's 11/30 post; class notes in the stream under \"Unit 4 Class Notes\"). The prep page covers the notes through 11/30; anything new this week gets added.",
+      help: "Unit 4 prep: notes, worked examples, practice",
+      helpFile: "lessons/algebra-2-unit-4-polynomials-prep.html"
     },
     {
       day: "Tue", date: "2026-12-08",
