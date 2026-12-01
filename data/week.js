@@ -110,7 +110,7 @@ window.STUDY_WEEK = {
     {
       day: "Wed", date: "2026-12-02",
       subject: "algebra-2", subjectName: "Algebra 2",
-      what: "ALGEBRA QUIZ on the block day (Mrs. Howard: \"Block Day, December 2nd or 3rd\" -- Algebra meets Wednesday)."
+      what: "ALGEBRA QUIZ on the block day (Mrs. Howard: \"Block Day, December 2nd or 3rd\" -- Algebra meets Wednesday). Unit 4 Polynomials -- your class notes are in the stream under \"Unit 4 Class Notes\"."
     },
     {
       day: "Wed", date: "2026-12-02",
@@ -150,7 +150,7 @@ window.STUDY_WEEK = {
     {
       day: "Tue", date: "2026-12-08",
       subject: "algebra-2", subjectName: "Algebra 2",
-      what: "ALGEBRA UNIT TEST (Mrs. Howard's 11/30 post)."
+      what: "ALGEBRA UNIT TEST -- Unit 4 Polynomials (Mrs. Howard's 11/30 post; class notes in the stream under \"Unit 4 Class Notes\")."
     },
     {
       day: "Tue", date: "2026-12-08",
@@ -201,7 +201,7 @@ window.STUDY_WEEK = {
     { q: "Anatomy final (Wed Dec 16): what does it cover -- the whole semester or mostly Unit 5 -- and is there a review sheet?", subject: "human-anatomy", subjectName: "Human Anatomy" },
     { q: "World History Unit 3 Exam (all MC, no notes): Wed Dec 16 or Thu Dec 17, and which chapters or topics does it cover? Is there a study guide?", subject: "world-history", subjectName: "World History" },
     { q: "World History Common Assessment (Fri Dec 11): what is the one reading he handed out? Could you photograph it?", subject: "world-history", subjectName: "World History" },
-    { q: "Algebra: is the quiz Wed Dec 2, and what's on it? Which unit is the test on Tue Dec 8, and is there a review sheet?", subject: "algebra-2", subjectName: "Algebra 2" },
+    { q: "Algebra Unit 4 Polynomials: is the quiz Wed Dec 2, and which parts of the unit does it cover? Is there a review sheet for the Tue Dec 8 test?", subject: "algebra-2", subjectName: "Algebra 2" },
     { q: "Algebra 2 final: Wed Dec 16 or Thu Dec 17, what units, and is there a review packet?", subject: "algebra-2", subjectName: "Algebra 2" },
     { q: "AP Psych: when is the Development test? And the final -- Wed Dec 16 or Thu Dec 17, and what does it cover?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "AP English: is there a final or final essay -- Wed Dec 16 or Thu Dec 17, and what kind?", subject: "ap-english", subjectName: "AP English" },
