@@ -23,7 +23,8 @@
    Tone rule: forward-looking help only. No "missing"/"late" items ever --
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
-  updated: "2026-11-30",
+  updated: "2026-12-01",
+  /* 2026-12-01 Tue after school: Algebra homework worksheet graded at the start of class Wed + today's long-division notes; Anatomy Mouse Party (25 pts) due Wed; WH all seven Empires decks posted, Unit 2 recovery assignment details (handwritten, due start of class Fri 12/11), OpenStax 12.3 before the Unit 3 exam; French Edpuzzle on superlatives; finals blocks from the school calendar (periods 1-4 Wed 12/16, 5-7 Thu 12/17); ask list drops the "which empire" question and the which-day finals questions */
   /* 2026-11-30 Mon after school: French QUIZ Fri 12/4 on the cinema vocab notes (Chapitre 9) + Gimkit practice Tue; English tropes chart on the Diana eulogy for Thu block day; Psych Sock Baby Project (35 pts, due Fri 12/11); ask list swaps the Baby Book question for the sock-baby start date */
   /* 2026-11-30 Mon: WH schedule post (Aztec DBQ in class Wed 12/2, quiz Fri 12/4 confirmed, open-note reading assessment + Unit 2 recovery Fri 12/11, UNIT 3 EXAM Dec 16/17 all MC no notes); Algebra QUIZ Wed 12/2 block + UNIT TEST Tue 12/8; Anatomy calendar edited (Mouse Party Tue, Brain Diagram due Fri 12/4); English last day for any work Mon 12/7 before class; ask list refreshed */
   /* 2026-11-29 Sun late (2): finals days are Wed 12/16 + Thu 12/17 (Greg); ahead line + finals questions say so */
@@ -100,19 +101,19 @@ window.STUDY_WEEK = {
     {
       day: "Wed", date: "2026-12-02",
       subject: "world-history", subjectName: "World History",
-      what: "Aztec DBQ, written in class (Mr. Angelopulos: \"December 2/3. Must be completed in class\")."
+      what: "Aztec DBQ, written in class (Mr. Angelopulos: \"December 2/3. Must be completed in class\"). Also posted Tuesday: the Unit 2 Test recovery assignment (due Fri Dec 11 -- see next week)."
     },
     {
       day: "Wed", date: "2026-12-02",
       subject: "algebra-2", subjectName: "Algebra 2",
-      what: "ALGEBRA QUIZ on the block day (Mrs. Howard: \"Block Day, December 2nd or 3rd\" -- Algebra meets Wednesday). Unit 4 Polynomials -- your class notes are in the stream under \"Unit 4 Class Notes\".",
+      what: "ALGEBRA QUIZ on the block day (Mrs. Howard: \"Block Day, December 2nd or 3rd\" -- Algebra meets Wednesday). Unit 4 Polynomials -- your class notes are in the stream under \"Unit 4 Class Notes\" (Tuesday's are there: dividing with a remainder, long division, and a full \"analyzing functions\" example). Also: finish Monday's worksheet for homework -- Mrs. Howard grades it at the BEGINNING of class.",
       help: "Unit 4 prep: notes, worked examples, practice",
       helpFile: "lessons/algebra-2-unit-4-polynomials-prep.html"
     },
     {
       day: "Wed", date: "2026-12-02",
       subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "Brain notes, Brain Hat; Brain Diagram starts (now due Fri 12/4) (Unit 5 Calendar, Wednesday block)."
+      what: "\"Mouse Party\" due (25 points, in Classroom): three drugs from the Mouse Party simulation, plus the two Analysis questions at the end (tolerance and withdrawal). In class: Brain notes, Brain Hat; Brain Diagram starts (now due Fri 12/4) (Unit 5 Calendar, Wednesday block)."
     },
     {
       day: "Thu", date: "2026-12-03",
@@ -122,7 +123,7 @@ window.STUDY_WEEK = {
     {
       day: "Fri", date: "2026-12-04",
       subject: "world-history", subjectName: "World History",
-      what: "OPEN-NOTE QUIZ on the Empires presentations, multiple choice (date confirmed in Mr. Angelopulos's 11/30 post). It comes from the information on the presentations, so bring notes on every group's slides.",
+      what: "OPEN-NOTE QUIZ on the Empires presentations, multiple choice (date confirmed in Mr. Angelopulos's 11/30 post). It comes from the information on the presentations, so bring notes on every group's slides. All seven decks are now in Classroom under \"Student Presentation Slides\": Byzantine, Islamic Caliphates, Mongol, West African Empire, Aztec (yours), Inca and Song China.",
       help: "Quiz prep: the posted decks + a notes plan + practice quiz",
       helpFile: "lessons/empires-open-note-quiz-prep.html"
     },
@@ -186,31 +187,30 @@ window.STUDY_WEEK = {
     {
       day: "Fri", date: "2026-12-11",
       subject: "world-history", subjectName: "World History",
-      what: "COMMON ASSESSMENT (reading comprehension), open note, from the one reading Mr. Angelopulos handed out -- don't lose it. Also at the start of class: the Unit 2 Test recovery assignment (he explains it in class this week)."
+      what: "COMMON ASSESSMENT (reading comprehension), open note, from the one reading Mr. Angelopulos handed out -- don't lose it. As you read it, highlight the main argument (at the beginning and the end), the significant details and the sources used as evidence; for the primary source, think about how it fits or pushes back on the secondary source. ALSO DUE at the start of class: the Unit 2 Test recovery assignment (\"Extra Credit/Recovery Assignment\" in Classroom) -- 10 questions, HANDWRITTEN in your own words, using only the reading linked in the document; synthesis, analysis and evidence from the text, not just recall. Worth up to 50% back on your Unit 2 test. No late work."
     }
   ],
   ahead: [
-    { date: "2026-12-16", subject: "world-history", subjectName: "World History", what: "World History UNIT 3 EXAM, Dec 16 or 17: all multiple choice, no notes" },
+    { date: "2026-12-16", subject: "world-history", subjectName: "World History", what: "World History UNIT 3 EXAM, Dec 16 or 17: all multiple choice, no notes. Read OpenStax 12.3 (Border States: Sogdiana, Korea, and Japan) before it" },
     { date: "2026-12-16", subject: "human-anatomy", subjectName: "Human Anatomy", what: "Anatomy FINAL EXAM (Wednesday block, Unit 5 Calendar)" },
-    { date: "2026-12-16", subjectName: "School", what: "FINALS: Wed Dec 16 and Thu Dec 17; winter break starts Dec 21" },
+    { date: "2026-12-16", subjectName: "School", what: "FINALS (school calendar): Wed Dec 16 = Blocks 1-4; Thu Dec 17 = Blocks 5-7, 8:15 AM to 1:45 PM; Fri Dec 18 = make-ups. Winter break starts Dec 21" },
     { date: "2027-04-14", subjectName: "SAT + AP", what: "School-day SAT ~Apr 14; AP World May 6, English Lang May 12, Psych May 14" }
   ],
   ask: [
     { q: "\"Trade Routes Compare and Contrast\": which of the 8 groups are you answering, and when is it due?", subject: "world-history", subjectName: "World History" },
     { q: "The \"State of the World 820\" question sheet (5 regions) is in Classroom. When is it due, and is it for a grade?", subject: "world-history", subjectName: "World History" },
-    { q: "Empires Presentation: which empire is your group presenting on Tue Dec 1?", subject: "world-history", subjectName: "World History" },
     { q: "Mrs. Aschwanden posted meeting times for the field trip to the jail. Are you going, and what day is it?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "Mrs. Aschwanden posted \"Development and Learning Study Materials\". When is the Development (and Learning) test, and is it multiple choice, an AAQ, or both?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "Sock Baby Project (due Fri Dec 11): when do you start carrying the baby -- and are the 7 \"days\" one per school day?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "French: what format is Friday's cinema vocab quiz -- matching, translating, or using the phrases in sentences?", subject: "ap-french", subjectName: "Français" },
     { q: "Nervous System Exam (Fri Dec 11): is Mrs. Kalec posting a Unit 5 Exam Review? Is the exam multiple choice, labeling, FRQs, or a mix?", subject: "human-anatomy", subjectName: "Human Anatomy" },
     { q: "Anatomy final (Wed Dec 16): what does it cover -- the whole semester or mostly Unit 5 -- and is there a review sheet?", subject: "human-anatomy", subjectName: "Human Anatomy" },
-    { q: "World History Unit 3 Exam (all MC, no notes): Wed Dec 16 or Thu Dec 17, and which chapters or topics does it cover? Is there a study guide?", subject: "world-history", subjectName: "World History" },
+    { q: "World History Unit 3 Exam (all MC, no notes): besides OpenStax 12.3, which chapters or topics does it cover? Is there a study guide?", subject: "world-history", subjectName: "World History" },
     { q: "World History Common Assessment (Fri Dec 11): what is the one reading he handed out? Could you photograph it?", subject: "world-history", subjectName: "World History" },
-    { q: "Algebra Unit 4 Polynomials: is the quiz Wed Dec 2, and which parts of the unit does it cover? Is there a review sheet for the Tue Dec 8 test?", subject: "algebra-2", subjectName: "Algebra 2" },
-    { q: "Algebra 2 final: Wed Dec 16 or Thu Dec 17, what units, and is there a review packet?", subject: "algebra-2", subjectName: "Algebra 2" },
-    { q: "AP Psych: when is the Development test? And the final -- Wed Dec 16 or Thu Dec 17, and what does it cover?", subject: "ap-psychology", subjectName: "AP Psychology" },
-    { q: "AP English: is there a final or final essay -- Wed Dec 16 or Thu Dec 17, and what kind?", subject: "ap-english", subjectName: "AP English" },
-    { q: "French final: Wed Dec 16 or Thu Dec 17, and is it written, oral, or both?", subject: "ap-french", subjectName: "Français" }
+    { q: "Algebra: Monday's dividing-polynomials worksheet (graded Wed) -- could you photograph it? And is there a review sheet for the Tue Dec 8 Unit 4 test?", subject: "algebra-2", subjectName: "Algebra 2" },
+    { q: "Algebra 2 final: what units does it cover, and is there a review packet?", subject: "algebra-2", subjectName: "Algebra 2" },
+    { q: "AP Psych: when is the Development test? And the final -- what does it cover?", subject: "ap-psychology", subjectName: "AP Psychology" },
+    { q: "AP English: Mr. Evans keeps pointing to an upcoming writing (\"keep this in mind\"). When is it, and is it the final?", subject: "ap-english", subjectName: "AP English" },
+    { q: "French: the superlatives Edpuzzle -- when is it due? And the final: written, oral, or both?", subject: "ap-french", subjectName: "Français" }
   ]
 };
