@@ -24,6 +24,7 @@
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
   updated: "2026-11-30",
+  /* 2026-11-30 Mon after school: French QUIZ Fri 12/4 on the cinema vocab notes (Chapitre 9) + Gimkit practice Tue; English tropes chart on the Diana eulogy for Thu block day; Psych Sock Baby Project (35 pts, due Fri 12/11); ask list swaps the Baby Book question for the sock-baby start date */
   /* 2026-11-30 Mon: WH schedule post (Aztec DBQ in class Wed 12/2, quiz Fri 12/4 confirmed, open-note reading assessment + Unit 2 recovery Fri 12/11, UNIT 3 EXAM Dec 16/17 all MC no notes); Algebra QUIZ Wed 12/2 block + UNIT TEST Tue 12/8; Anatomy calendar edited (Mouse Party Tue, Brain Diagram due Fri 12/4); English last day for any work Mon 12/7 before class; ask list refreshed */
   /* 2026-11-29 Sun late (2): finals days are Wed 12/16 + Thu 12/17 (Greg); ahead line + finals questions say so */
   /* 2026-11-29 Sun late: ask list adds one finals question per class (finals week Dec 14-18; Greg: finals swept daily) */
@@ -92,6 +93,16 @@ window.STUDY_WEEK = {
       what: "Lab 18 due. In class: finish Lab 19, Mouse Party (Unit 5 Calendar)."
     },
     {
+      day: "Tue", date: "2026-12-01",
+      subject: "ap-french", subjectName: "Français",
+      what: "Practice the \"Gimkit to Practice\" game in Classroom today (live if you can work out how) -- it's practice for Friday's cinema vocab quiz."
+    },
+    {
+      day: "Thu", date: "2026-12-03",
+      subject: "ap-english", subjectName: "AP English",
+      what: "DUE BEFORE CLASS (block day), as a REPLY to \"For Tuesday (12/1) - Obituary to Princess Diana\": your own copy of the tropes chart on Earl Spencer's eulogy for Princess Diana. For each trope: what it is (use your copy of his Figures of Speech handout), a DIRECT quote from the eulogy, and its effect \"in order to ___\" for this audience and occasion. 14 tropes: 6 developed = C, 8 = B, 10 = A, more = extra points. Watch the eulogy video (starts at 1:30) as you read the transcript, and check the effect/affect link."
+    },
+    {
       day: "Wed", date: "2026-12-02",
       subject: "world-history", subjectName: "World History",
       what: "Aztec DBQ, written in class (Mr. Angelopulos: \"December 2/3. Must be completed in class\")."
@@ -117,6 +128,11 @@ window.STUDY_WEEK = {
       day: "Fri", date: "2026-12-04",
       subject: "human-anatomy", subjectName: "Human Anatomy",
       what: "Lab 19 and the Brain Diagram due. In class: Glial Cell notes and diagram; Concussion TED Talk (due Mon 12/7) (Unit 5 Calendar)."
+    },
+    {
+      day: "Fri", date: "2026-12-04",
+      subject: "ap-french", subjectName: "Français",
+      what: "FRENCH QUIZ on the cinema vocabulary -- \"Notes - cinéma\" (Chapitre 9, Vocabulaire 1: film and book types, opinions, asking what a movie is about). Study the notes sheet M. Keirns handed out today (also in Classroom)."
     }
   ],
   nextLabel: "Dec 7 – Dec 11",
@@ -158,6 +174,11 @@ window.STUDY_WEEK = {
     },
     {
       day: "Fri", date: "2026-12-11",
+      subject: "ap-psychology", subjectName: "AP Psychology",
+      what: "Sock Baby Project due (35 points). Carry your sock baby everywhere (safe, open carrier; Mrs. Aschwanden checks daily; log any babysitting), and fill in your copy of the 47-slide Baby Project deck: reflexes, motor development, Piaget and Erikson stage by stage, toys, parenting styles and attachment -- each slide names its AMSCO pages."
+    },
+    {
+      day: "Fri", date: "2026-12-11",
       subject: "world-history", subjectName: "World History",
       what: "COMMON ASSESSMENT (reading comprehension), open note, from the one reading Mr. Angelopulos handed out -- don't lose it. Also at the start of class: the Unit 2 Test recovery assignment (he explains it in class this week)."
     }
@@ -174,7 +195,8 @@ window.STUDY_WEEK = {
     { q: "Empires Presentation: which empire is your group presenting on Tue Dec 1?", subject: "world-history", subjectName: "World History" },
     { q: "Mrs. Aschwanden posted meeting times for the field trip to the jail. Are you going, and what day is it?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "Mrs. Aschwanden posted \"Development and Learning Study Materials\". When is the Development (and Learning) test, and is it multiple choice, an AAQ, or both?", subject: "ap-psychology", subjectName: "AP Psychology" },
-    { q: "Psych lecture slides mention a \"Baby Book\" / Baby Project. Is that yours to do, and when is it due?", subject: "ap-psychology", subjectName: "AP Psychology" },
+    { q: "Sock Baby Project (due Fri Dec 11): when do you start carrying the baby -- and are the 7 \"days\" one per school day?", subject: "ap-psychology", subjectName: "AP Psychology" },
+    { q: "French: what format is Friday's cinema vocab quiz -- matching, translating, or using the phrases in sentences?", subject: "ap-french", subjectName: "Français" },
     { q: "Nervous System Exam (Fri Dec 11): is Mrs. Kalec posting a Unit 5 Exam Review? Is the exam multiple choice, labeling, FRQs, or a mix?", subject: "human-anatomy", subjectName: "Human Anatomy" },
     { q: "Anatomy final (Wed Dec 16): what does it cover -- the whole semester or mostly Unit 5 -- and is there a review sheet?", subject: "human-anatomy", subjectName: "Human Anatomy" },
     { q: "World History Unit 3 Exam (all MC, no notes): Wed Dec 16 or Thu Dec 17, and which chapters or topics does it cover? Is there a study guide?", subject: "world-history", subjectName: "World History" },
