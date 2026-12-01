@@ -127,8 +127,17 @@
 
     var now=Date.now();
     function live(it){ return !it.date || new Date(it.date+"T23:59:59").getTime() >= now; }
-    var thisItems=(wk.items||[]).filter(live);
-    var nextItems=(wk.next||[]).filter(live);
+    // date order, whatever order the rows were written in (stable: same-day
+    // rows keep their written order; an undated row keeps its place)
+    function byDate(arr){
+      return arr.map(function(it,i){ return {it:it,i:i}; }).sort(function(a,b){
+        var da=a.it.date||"", db=b.it.date||"";
+        if(da && db && da!==db) return da<db?-1:1;
+        return a.i-b.i;
+      }).map(function(x){ return x.it; });
+    }
+    var thisItems=byDate((wk.items||[]).filter(live));
+    var nextItems=byDate((wk.next||[]).filter(live));
     var ahead=(wk.ahead||[]).filter(function(a){ return !/^\d{4}-\d{2}-\d{2}$/.test(a.date||"") || live(a); });
     // elapsed guard: nothing left to show means the data is finished
     if(!thisItems.length && !nextItems.length) return;

@@ -98,11 +98,6 @@ window.STUDY_WEEK = {
       what: "Practice the \"Gimkit to Practice\" game in Classroom today (live if you can work out how) -- it's practice for Friday's cinema vocab quiz."
     },
     {
-      day: "Thu", date: "2026-12-03",
-      subject: "ap-english", subjectName: "AP English",
-      what: "DUE BEFORE CLASS (block day), as a REPLY to \"For Tuesday (12/1) - Obituary to Princess Diana\": your own copy of the tropes chart on Earl Spencer's eulogy for Princess Diana. For each trope: what it is (use your copy of his Figures of Speech handout), a DIRECT quote from the eulogy, and its effect \"in order to ___\" for this audience and occasion. 14 tropes: 6 developed = C, 8 = B, 10 = A, more = extra points. Watch the eulogy video (starts at 1:30) as you read the transcript, and check the effect/affect link."
-    },
-    {
       day: "Wed", date: "2026-12-02",
       subject: "world-history", subjectName: "World History",
       what: "Aztec DBQ, written in class (Mr. Angelopulos: \"December 2/3. Must be completed in class\")."
@@ -118,6 +113,11 @@ window.STUDY_WEEK = {
       day: "Wed", date: "2026-12-02",
       subject: "human-anatomy", subjectName: "Human Anatomy",
       what: "Brain notes, Brain Hat; Brain Diagram starts (now due Fri 12/4) (Unit 5 Calendar, Wednesday block)."
+    },
+    {
+      day: "Thu", date: "2026-12-03",
+      subject: "ap-english", subjectName: "AP English",
+      what: "DUE BEFORE CLASS (block day), as a REPLY to \"For Tuesday (12/1) - Obituary to Princess Diana\": your own copy of the tropes chart on Earl Spencer's eulogy for Princess Diana. For each trope: what it is (use your copy of his Figures of Speech handout), a DIRECT quote from the eulogy, and its effect \"in order to ___\" for this audience and occasion. 14 tropes: 6 developed = C, 8 = B, 10 = A, more = extra points. Watch the eulogy video (starts at 1:30) as you read the transcript, and check the effect/affect link."
     },
     {
       day: "Fri", date: "2026-12-04",
