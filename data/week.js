@@ -207,7 +207,7 @@ window.STUDY_WEEK = {
     { q: "Anatomy final (Wed Dec 16): what does it cover -- the whole semester or mostly Unit 5 -- and is there a review sheet?", subject: "human-anatomy", subjectName: "Human Anatomy" },
     { q: "World History Unit 3 Exam (all MC, no notes): besides OpenStax 12.3, which chapters or topics does it cover? Is there a study guide?", subject: "world-history", subjectName: "World History" },
     { q: "World History Common Assessment (Fri Dec 11): what is the one reading he handed out? Could you photograph it?", subject: "world-history", subjectName: "World History" },
-    { q: "Algebra: Monday's dividing-polynomials worksheet (graded Wed) -- could you photograph it? And is there a review sheet for the Tue Dec 8 Unit 4 test?", subject: "algebra-2", subjectName: "Algebra 2" },
+    { q: "Algebra: is there a review sheet for the Tue Dec 8 Unit 4 test?", subject: "algebra-2", subjectName: "Algebra 2" },
     { q: "Algebra 2 final: what units does it cover, and is there a review packet?", subject: "algebra-2", subjectName: "Algebra 2" },
     { q: "AP Psych: when is the Development test? And the final -- what does it cover?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "AP English: Mr. Evans keeps pointing to an upcoming writing (\"keep this in mind\"). When is it, and is it the final?", subject: "ap-english", subjectName: "AP English" },
