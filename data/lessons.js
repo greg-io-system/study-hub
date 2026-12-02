@@ -44,6 +44,14 @@ window.STUDY_HUB = {
           theme: "Unit 4 · Polynomials",
           lessons: [
             {
+              title: "Dividing Polynomials — Worksheet Help & Quiz Prep",
+              topic: "Mrs. Howard's box method and long division from the 11/30 and 12/1 notes, on new problems, for the WS3.6a worksheet and the quiz",
+              file: "lessons/algebra-2-dividing-polynomials-worksheet-help.html",
+              date: "2026-12-01",
+              summary: "For the \"WS3.6a dividing polys\" worksheet (graded at the start of class Wed 12/2) and the quiz. A click-through box example, remainders and what they mean, a divisor that starts with a number, long division, solving by factoring, how to check your own answers, and practice with hidden answers. Every example is a new problem; the worksheet stays yours.",
+              tags: ["polynomials", "dividing", "box method", "long division", "quiz prep"]
+            },
+            {
               title: "Unit 4 Polynomials — Quiz & Test Prep",
               topic: "Everything from Mrs. Howard's Unit 4 notes so far: end behavior, zeros and multiplicity, reading a graph, solving, dividing with the box",
               file: "lessons/algebra-2-unit-4-polynomials-prep.html",

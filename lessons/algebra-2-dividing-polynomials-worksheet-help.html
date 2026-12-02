@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dividing Polynomials · Worksheet Help &amp; Quiz Prep · Algebra 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#fbf6f2; --paper2:#fffdfb; --ink:#2a2f3d; --soft:#5f6676;
+    --line:#ecdcd2; --accent:#e8623d; --accent-soft:#fde8e0;
+    --good:#178a68; --good-soft:#d8efe6; --warn:#d98324; --warn-soft:#f8ecd6; --blue:#2f6fa8;
+    --disp:'Fraunces',Georgia,serif; --body:'Nunito','Segoe UI',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);line-height:1.6}
+  .wrap{max-width:820px;margin:0 auto;padding:26px 18px 60px}
+  .eyebrow{font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+  h1{font-family:var(--disp);font-weight:700;font-size:30px;margin:.15em 0 .1em}
+  h2{font-family:var(--disp);font-weight:700;font-size:22px;margin:34px 0 6px;scroll-margin-top:12px}
+  h3{font-size:16px;margin:16px 0 4px}
+  .tagline{color:var(--soft);margin:.2em 0 0}
+  .toc{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0}
+  .toc a{font-weight:800;font-size:13px;border:2px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:5px 12px;text-decoration:none}
+  .toc a:hover{border-color:var(--accent)}
+  .box{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 18px;margin:14px 0}
+  .box b.t{color:var(--accent)}
+  .box ol,.box ul{margin:.3em 0 .4em;padding-left:22px}
+  .box li{margin:.25em 0}
+  .aid{border-left:4px solid var(--warn);background:var(--warn-soft);border-radius:10px;padding:10px 14px;margin:12px 0;font-size:15px}
+  .aid .lab{font-weight:800;color:#8a5210;font-size:12px;letter-spacing:.06em;text-transform:uppercase;display:block}
+  .note{border-left:4px solid var(--blue);background:#e6f0f8;border-radius:10px;padding:10px 14px;margin:12px 0;font-size:15px}
+  .note .lab{font-weight:800;color:var(--blue);font-size:12px;letter-spacing:.06em;text-transform:uppercase;display:block}
+  .m{font-family:'Cambria Math',Georgia,serif;font-size:1.05em;white-space:nowrap}
+  .work{background:var(--paper2);border:1.5px dashed var(--line);border-radius:12px;padding:10px 16px;margin:10px 0;font-size:15px}
+  .work p{margin:.25em 0}
+  .scroll{overflow-x:auto}
+  table.bx{border-collapse:collapse;margin:10px 0;font-family:'Cambria Math',Georgia,serif;font-size:17px}
+  table.bx td,table.bx th{min-width:74px;height:44px;text-align:center;padding:4px 10px;white-space:nowrap}
+  table.bx th{font-weight:700;color:var(--blue)}
+  table.bx td{border:2px solid var(--ink);background:#fff}
+  table.bx th.side{color:var(--accent);text-align:right;padding-right:12px}
+  table.bx td.rem{border-style:dashed;background:var(--warn-soft)}
+  .hid{visibility:hidden}
+  .new{background:var(--good-soft)!important}
+  .stepper{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0}
+  button.go{font-family:var(--body);font-weight:800;font-size:14px;border:none;background:var(--accent);color:#fff;border-radius:9px;padding:8px 16px;cursor:pointer}
+  button.go.alt{background:var(--accent-soft);color:#9a3a1d}
+  #stepText{min-height:4.6em;background:var(--paper2);border:1.5px dashed var(--line);border-radius:12px;padding:10px 14px;font-size:15px}
+  pre.ld{font-family:Consolas,'Courier New',monospace;font-size:14.5px;line-height:1.5;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;overflow-x:auto;margin:10px 0}
+  .q{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;margin:9px 0}
+  .q .n{font-weight:800;color:var(--accent);margin-right:6px}
+  .q button{font-family:var(--body);font-weight:800;font-size:13px;border:none;background:var(--accent-soft);color:#9a3a1d;border-radius:8px;padding:5px 11px;cursor:pointer;margin-top:6px}
+  .q .ans{display:none;margin-top:6px;color:#0d5c42;background:var(--good-soft);border-radius:8px;padding:8px 10px}
+  .q.open .ans{display:block}
+  .footer{margin-top:34px;color:var(--soft);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<!-- SOURCES
+kind: class
+- algebra-2/reference/unit-4-notes-2026-11-30-dividing-polynomials-capture.md
+- algebra-2/reference/unit-4-notes-2026-12-01-dividing-polynomials-long-division-capture.md
+- algebra-2/reference/ws3-6a-dividing-polys-worksheet-capture.md
+- algebra-2/reference/unit-3-review-sheet-capture.md
+fact-trace: 2026-12-01 additions+coverage
+-->
+<div class="wrap">
+  <div class="eyebrow">Algebra 2 · Unit 4 Polynomials</div>
+  <h1>Dividing polynomials: worksheet help &amp; quiz prep</h1>
+  <p class="tagline">For the &ldquo;WS3.6a dividing polys&rdquo; worksheet (graded at the start of class Wed 12/2) and the quiz. Mrs. Howard's method from the 11/30 and 12/1 class notes, shown on <b>different problems</b> so the worksheet stays yours.</p>
+
+  <div class="box">
+    <b class="t">Your plan (about 25 minutes)</b>
+    <ol>
+      <li>Click through the box example in section 2. It is the same kind of problem as the first ones on the worksheet.</li>
+      <li>Stuck on one with a leftover at the end? Section 3. Stuck on the one whose divisor starts with a number? Section 4.</li>
+      <li>For the two &ldquo;solve by factoring&rdquo; problems at the bottom: section 6.</li>
+      <li>Then check every worksheet answer yourself with section 7, and try the practice.</li>
+    </ol>
+  </div>
+
+  <div class="toc">
+    <a href="#s1">1 The idea</a><a href="#s2">2 The box, step by step</a><a href="#s3">3 Remainders</a><a href="#s4">4 Divisor starts with a number</a><a href="#s5">5 Long division</a><a href="#s6">6 Solve by factoring</a><a href="#s7">7 Check your own answers</a><a href="#prac">Practice</a>
+  </div>
+
+  <h2 id="s1">1. The idea: dividing is multiplying backward</h2>
+  <p>With numbers: <span class="m">5 &times; 6 = 30</span>, so <span class="m">30 &divide; 6 = 5</span> and <span class="m">30 &divide; 5 = 6</span>. Factor times factor gives the product; the product divided by one factor gives the other.</p>
+  <p>Polynomials work the same way. When you multiply with a box, the two factors go on the outside and the product fills the inside. When you divide, you already know the product (the long polynomial) and one outside edge (the divisor). Your job is to find the other outside edge.</p>
+
+  <h2 id="s2">2. The box, step by step</h2>
+  <p>Divide <span class="m">(x<sup>3</sup> + 8x<sup>2</sup> + 9x &minus; 18) &divide; (x + 6)</span>. Press <b>Next step</b> and watch the box fill in.</p>
+
+  <div class="scroll">
+  <table class="bx" id="demo">
+    <tr><th></th><th><span data-s="2">x<sup>2</sup></span></th><th><span data-s="4">+2x</span></th><th><span data-s="6">&minus;3</span></th></tr>
+    <tr><th class="side">x</th><td><span data-s="1">x<sup>3</sup></span></td><td><span data-s="4">2x<sup>2</sup></span></td><td><span data-s="6">&minus;3x</span></td></tr>
+    <tr><th class="side">+6</th><td><span data-s="3">6x<sup>2</sup></span></td><td><span data-s="5">12x</span></td><td><span data-s="7">&minus;18</span></td></tr>
+  </table>
+  </div>
+  <div class="stepper">
+    <button class="go" id="next">Next step</button>
+    <button class="go alt" id="reset">Start over</button>
+    <span id="stepNo" style="font-weight:800;color:var(--soft)"></span>
+  </div>
+  <div id="stepText"></div>
+
+  <div class="aid"><span class="lab">Memory trick</span><b>Need minus have.</b> For each new column ask: how much of this power does the problem <i>need</i>, and how much do I already <i>have</i> in the box? Need minus have is what goes in the next top-row box. Then divide that by the divisor's first term to get the term on top.</div>
+
+  <div class="box">
+    <b class="t">The pattern, in order</b>
+    <ol>
+      <li>Divisor down the left side. The first term of the long polynomial goes in the top-left box.</li>
+      <li>Divide that box by the divisor's first term. Write the result on top.</li>
+      <li>Multiply down to fill the box underneath.</li>
+      <li>Look at the next power in the problem. The boxes on that diagonal must add up to it. Fill in the missing one, then repeat steps 2&ndash;3.</li>
+      <li>The very last box must match the last number in the problem. If it does, you are done and there is no remainder.</li>
+    </ol>
+  </div>
+
+  <h2 id="s3">3. When the last box does not match: remainders</h2>
+  <p>Divide <span class="m">(2x<sup>3</sup> + 3x<sup>2</sup> &minus; 8x + 5) &divide; (x + 3)</span>.</p>
+  <div class="scroll">
+  <table class="bx">
+    <tr><th></th><th>2x<sup>2</sup></th><th>&minus;3x</th><th>+1</th><th></th></tr>
+    <tr><th class="side">x</th><td>2x<sup>3</sup></td><td>&minus;3x<sup>2</sup></td><td>x</td><td class="rem">2</td></tr>
+    <tr><th class="side">+3</th><td>6x<sup>2</sup></td><td>&minus;9x</td><td>3</td><th></th></tr>
+  </table>
+  </div>
+  <div class="work">
+    <p>Everything goes the same way until the end: <span class="m">6x<sup>2</sup> &minus; 3x<sup>2</sup> = 3x<sup>2</sup></span> &#10003; and <span class="m">&minus;9x + x = &minus;8x</span> &#10003;.</p>
+    <p>The last box is <b>3</b>, but the problem ends in <b>+5</b>. They do not match.</p>
+    <p>Need minus have: <span class="m">5 &minus; 3 = 2</span>. That leftover <b>2</b> is the <b>remainder</b>. It goes in its own extra box.</p>
+    <p>Write the remainder over the divisor and add it on: <span class="m"><b>2x<sup>2</sup> &minus; 3x + 1 + <sup>2</sup>&frasl;<sub>(x + 3)</sub></b></span></p>
+  </div>
+  <div class="aid"><span class="lab">Picture this</span>It is the same as with numbers: <span class="m">17 &divide; 5 = 3</span> remainder <span class="m">2</span>, which you write as <span class="m">3 <sup>2</sup>&frasl;<sub>5</sub></span>. The remainder goes over what you divided by.</div>
+  <div class="note"><span class="lab">From class</span>A remainder tells you something: the divisor is <b>not a factor</b> of the polynomial, and the number that makes the divisor zero is <b>not a zero</b> of the polynomial. Here <span class="m">x + 3</span> is not a factor, and <span class="m">x = &minus;3</span> is not a zero. No remainder means it <i>is</i> a factor.</div>
+  <div class="aid"><span class="lab">Watch the sign</span>The remainder can be negative. If the problem ended in <span class="m">+1</span> instead, need minus have would be <span class="m">1 &minus; 3 = &minus;2</span>, and the answer would end <span class="m">+ <sup>&minus;2</sup>&frasl;<sub>(x + 3)</sub></span>. Mrs. Howard's notes also write that as <span class="m">&minus; <sup>2</sup>&frasl;<sub>(x + 3)</sub></span>. Both mean the same thing.</div>
+
+  <h2 id="s4">4. When the divisor starts with a number</h2>
+  <p>Divide <span class="m">(6x<sup>4</sup> + 7x<sup>3</sup> &minus; 13x<sup>2</sup> + 16x &minus; 6) &divide; (2x &minus; 1)</span>. Nothing new, but two places trip people up.</p>
+  <div class="scroll">
+  <table class="bx">
+    <tr><th></th><th>3x<sup>3</sup></th><th>+5x<sup>2</sup></th><th>&minus;4x</th><th>+6</th></tr>
+    <tr><th class="side">2x</th><td>6x<sup>4</sup></td><td>10x<sup>3</sup></td><td>&minus;8x<sup>2</sup></td><td>12x</td></tr>
+    <tr><th class="side">&minus;1</th><td>&minus;3x<sup>3</sup></td><td>&minus;5x<sup>2</sup></td><td>4x</td><td>&minus;6</td></tr>
+  </table>
+  </div>
+  <div class="work">
+    <p><b>Trip-up 1: divide by the whole first term, <span class="m">2x</span>, not just <span class="m">x</span>.</b> <span class="m">6x<sup>4</sup> &divide; 2x = 3x<sup>3</sup></span>. The number divides <i>and</i> one <span class="m">x</span> comes off. In the last column, <span class="m">12x &divide; 2x = 6</span>: the <span class="m">x</span> is gone completely, so the last term on top is a plain number.</p>
+    <p><b>Trip-up 2: a negative times a negative is positive.</b> In the third column, <span class="m">&minus;1 &times; &minus;4x = +4x</span>. Then need minus have for the x's: <span class="m">16x &minus; 4x = 12x</span>. (Subtract what you have. Don't add it.)</p>
+    <p>Last box: <span class="m">&minus;1 &times; 6 = &minus;6</span>, which matches the problem. No remainder.</p>
+    <p>Answer: <span class="m"><b>3x<sup>3</sup> + 5x<sup>2</sup> &minus; 4x + 6</b></span></p>
+  </div>
+
+  <h2 id="s5">5. The other way: long division</h2>
+  <p>Tuesday's notes did the same kind of problem with long division. It is the long division you know from numbers, and the steps have the same names: <b>Divide, Multiply, Subtract, Bring down. Repeat.</b> Here is the section 3 problem again.</p>
+<pre class="ld">
+              2x² - 3x + 1
+x + 3 ) 2x³ + 3x² - 8x + 5
+      -(2x³ + 6x²)
+             -3x² - 8x
+           -(-3x² - 9x)
+                     x + 5
+                   -(x + 3)
+                         2   ← remainder
+</pre>
+  <div class="work">
+    <p><b>Divide:</b> <span class="m">2x<sup>3</sup> &divide; x = 2x<sup>2</sup></span>. Write it on top.</p>
+    <p><b>Multiply:</b> <span class="m">2x<sup>2</sup>(x + 3) = 2x<sup>3</sup> + 6x<sup>2</sup></span>.</p>
+    <p><b>Subtract:</b> <span class="m">3x<sup>2</sup> &minus; 6x<sup>2</sup> = &minus;3x<sup>2</sup></span>. <b>Bring down</b> the <span class="m">&minus;8x</span>.</p>
+    <p><b>Repeat:</b> <span class="m">&minus;3x<sup>2</sup> &divide; x = &minus;3x</span>; <span class="m">&minus;3x(x + 3) = &minus;3x<sup>2</sup> &minus; 9x</span>; subtract: <span class="m">&minus;8x &minus; (&minus;9x) = x</span>; bring down the <span class="m">+5</span>.</p>
+    <p><b>Repeat:</b> <span class="m">x &divide; x = 1</span>; <span class="m">1(x + 3) = x + 3</span>; subtract: <span class="m">5 &minus; 3 = 2</span>. Nothing left to bring down, so 2 is the remainder.</p>
+    <p>Same answer as the box: <span class="m"><b>2x<sup>2</sup> &minus; 3x + 1 + <sup>2</sup>&frasl;<sub>(x + 3)</sub></b></span></p>
+  </div>
+  <div class="aid"><span class="lab">Watch the sign</span>The subtract step is where long division goes wrong. You are subtracting the <i>whole</i> line, so every sign in it flips: <span class="m">&minus;8x &minus; (&minus;9x)</span> is <span class="m">&minus;8x + 9x</span>.</div>
+  <div class="aid"><span class="lab">Try it</span>After you finish practice problem 3 with a box, do it again with long division. You should get the same answer and the same remainder.</div>
+
+  <h2 id="s6">6. Solve by factoring (when it is not equal to zero yet)</h2>
+  <p>Solve <span class="m">2x<sup>2</sup> + 3x + 4 = 9</span>.</p>
+  <div class="work">
+    <p><b>First get zero on one side.</b> Subtract 9 from both sides: <span class="m">2x<sup>2</sup> + 3x &minus; 5 = 0</span>. In Mrs. Howard's notes the equation always has 0 on one side before the factors are set equal to zero, so make yours look like that first.</p>
+    <p><b>Factor,</b> the way you did in Unit 3: <span class="m">(2x + 5)(x &minus; 1) = 0</span>. Quick check with a box or FOIL: <span class="m">2x<sup>2</sup> &minus; 2x + 5x &minus; 5</span> &#10003;</p>
+    <p><b>Set each factor equal to zero:</b> <span class="m">2x + 5 = 0</span> gives <span class="m">x = <sup>&minus;5</sup>&frasl;<sub>2</sub></span>; <span class="m">x &minus; 1 = 0</span> gives <span class="m">x = 1</span>.</p>
+    <p>Answer: <span class="m"><b>x = <sup>&minus;5</sup>&frasl;<sub>2</sub></b></span> or <span class="m"><b>x = 1</b></span></p>
+  </div>
+  <div class="aid"><span class="lab">Try it</span>Put <span class="m">x = 1</span> back into the <i>original</i> equation: <span class="m">2(1) + 3(1) + 4 = 2 + 3 + 4 = 9</span> &#10003;. If the original equation comes out true, the answer is right.</div>
+
+  <h2 id="s7">7. Check your own worksheet answers</h2>
+  <p>You never have to wonder whether a division answer is right. Multiply it back.</p>
+  <div class="box">
+    <ol>
+      <li>Multiply your answer (the top of the box) by the divisor.</li>
+      <li>If you had a remainder, add it on at the end.</li>
+      <li>You should get the polynomial you started with, term for term. If one term is off, the mistake is in that column of your box.</li>
+    </ol>
+    <p>With the section 3 example: <span class="m">(x + 3)(2x<sup>2</sup> &minus; 3x + 1) = 2x<sup>3</sup> + 3x<sup>2</sup> &minus; 8x + 3</span>, then <span class="m">+ 2</span> gives <span class="m">2x<sup>3</sup> + 3x<sup>2</sup> &minus; 8x + 5</span> &#10003;</p>
+  </div>
+  <div class="aid"><span class="lab">Try it</span>In a finished box you can do this check without any new work: add up the diagonals. Each diagonal should equal one term of the problem.</div>
+
+  <h2 id="prac">Practice (new problems, answers hidden)</h2>
+  <p>Work each one on paper first. These are the same kinds of problems as the worksheet, with different numbers.</p>
+  <div id="practice"></div>
+
+  <div class="footer">Built from Mrs. Howard's class notes of 11/30 and 12/1. Every example here is a new problem; the worksheet problems are left for you.</div>
+</div>
+
+<script>
+/* Section 2 stepper */
+(function(){
+  var STEPS=[
+    "Set up: the divisor <b>x + 6</b> goes down the left side. The first term of the problem, <b>x<sup>3</sup></b>, goes in the top-left box.",
+    "Divide: x<sup>3</sup> &divide; x = <b>x<sup>2</sup></b>. That goes on top of the first column.",
+    "Multiply down: 6 &times; x<sup>2</sup> = <b>6x<sup>2</sup></b>.",
+    "The problem needs <b>8x<sup>2</sup></b>. You have 6x<sup>2</sup>. Need minus have: 8x<sup>2</sup> &minus; 6x<sup>2</sup> = <b>2x<sup>2</sup></b>, which goes in the next top-row box. Then 2x<sup>2</sup> &divide; x = <b>2x</b> on top.",
+    "Multiply down: 6 &times; 2x = <b>12x</b>.",
+    "The problem needs <b>9x</b>. You have 12x. Need minus have: 9x &minus; 12x = <b>&minus;3x</b>. Then &minus;3x &divide; x = <b>&minus;3</b> on top.",
+    "Multiply down: 6 &times; &minus;3 = <b>&minus;18</b>. The problem ends in &minus;18. It matches, so there is no remainder. Answer (read the top): <b>x<sup>2</sup> + 2x &minus; 3</b>."
+  ];
+  var cur=0, spans=document.querySelectorAll("#demo [data-s]"), txt=document.getElementById("stepText"), no=document.getElementById("stepNo"), nextB=document.getElementById("next");
+  function draw(){
+    spans.forEach(function(s){
+      var n=+s.getAttribute("data-s");
+      s.className = n<=cur ? "" : "hid";
+      s.parentNode.classList.toggle("new", n===cur);
+    });
+    txt.innerHTML = cur===0 ? "The box is empty. The divisor <b>x + 6</b> is waiting on the left." : STEPS[cur-1];
+    no.textContent = cur===0 ? "" : "Step "+cur+" of "+STEPS.length;
+    nextB.disabled = cur>=STEPS.length; nextB.style.opacity = cur>=STEPS.length ? .45 : 1;
+  }
+  nextB.onclick=function(){ if(cur<STEPS.length){cur++;draw();} };
+  document.getElementById("reset").onclick=function(){ cur=0; draw(); };
+  draw();
+})();
+
+/* Practice */
+(function(){
+  var F=function(n,d){return "<sup>"+n+"</sup>&frasl;<sub>"+d+"</sub>";};
+  var PRACTICE=[
+    ["Divide: <span class='m'>(2x<sup>3</sup> &minus; 5x<sup>2</sup> &minus; 8x + 15) &divide; (x &minus; 3)</span>",
+     "<span class='m'>2x<sup>2</sup> + x &minus; 5</span>. The last box is &minus;3 &times; &minus;5 = +15, which matches. No remainder."],
+    ["Divide: <span class='m'>(x<sup>4</sup> + 2x<sup>3</sup> &minus; 13x<sup>2</sup> + 7x + 6) &divide; (x &minus; 2)</span>",
+     "<span class='m'>x<sup>3</sup> + 4x<sup>2</sup> &minus; 5x &minus; 3</span>. Four columns this time. Last box: &minus;2 &times; &minus;3 = +6, a match."],
+    ["Divide: <span class='m'>(3k<sup>3</sup> &minus; 14k<sup>2</sup> + 7k + 10) &divide; (k &minus; 4)</span>",
+     "<span class='m'>3k<sup>2</sup> &minus; 2k &minus; 1 + "+F("6","(k &minus; 4)")+"</span>. The last box is &minus;4 &times; &minus;1 = 4, but the problem ends in 10. Need minus have: 10 &minus; 4 = 6, the remainder."],
+    ["Divide: <span class='m'>(x<sup>3</sup> + 3x<sup>2</sup> &minus; 6x + 17) &divide; (x + 5)</span>",
+     "<span class='m'>x<sup>2</sup> &minus; 2x + 4 + "+F("&minus;3","(x + 5)")+"</span>. The last box is 5 &times; 4 = 20; the problem ends in 17. 17 &minus; 20 = &minus;3, a negative remainder."],
+    ["Divide: <span class='m'>(6x<sup>3</sup> &minus; x<sup>2</sup> &minus; 14x + 8) &divide; (3x &minus; 2)</span>",
+     "<span class='m'>2x<sup>2</sup> + x &minus; 4</span>. Divide each top-row box by <b>3x</b>: 6x<sup>3</sup> &divide; 3x = 2x<sup>2</sup>, then 3x<sup>2</sup> &divide; 3x = x, then &minus;12x &divide; 3x = &minus;4. Last box: &minus;2 &times; &minus;4 = +8, a match."],
+    ["In problem 3 the remainder was 6. Is <span class='m'>k &minus; 4</span> a factor of that polynomial? Is <span class='m'>k = 4</span> a zero?",
+     "No and no. A remainder means the divisor is <b>not a factor</b> and the number that makes it zero is <b>not a zero</b>."],
+    ["Solve by factoring: <span class='m'>3x<sup>2</sup> + 10x + 1 = &minus;2</span>",
+     "Add 2 to both sides: <span class='m'>3x<sup>2</sup> + 10x + 3 = 0</span>. Factor: <span class='m'>(3x + 1)(x + 3) = 0</span>. So <span class='m'>x = "+F("&minus;1","3")+"</span> or <span class='m'>x = &minus;3</span>."],
+    ["Solve by factoring: <span class='m'>2x<sup>2</sup> + 5x + 6 = 4</span>",
+     "Subtract 4 from both sides: <span class='m'>2x<sup>2</sup> + 5x + 2 = 0</span>. Factor: <span class='m'>(2x + 1)(x + 2) = 0</span>. So <span class='m'>x = "+F("&minus;1","2")+"</span> or <span class='m'>x = &minus;2</span>."]
+  ];
+  var box=document.getElementById("practice");
+  PRACTICE.forEach(function(p,i){
+    var d=document.createElement("div"); d.className="q";
+    d.innerHTML='<span class="n">'+(i+1)+'.</span>'+p[0]+'<br><button>Show answer</button><div class="ans">'+p[1]+'</div>';
+    d.querySelector("button").onclick=function(){ d.classList.toggle("open"); this.textContent=d.classList.contains("open")?"Hide":"Show answer"; };
+    box.appendChild(d);
+  });
+})();
+</script>
+
+<script>
+/* Guarded hub back-link (renders only with ?back=<classId>). */
+(function(){
+  try{
+    var id=new URLSearchParams(location.search).get('back');
+    if(!id) return;
+    var a=document.createElement('a');
+    a.href='../index.html#'+encodeURIComponent(id);
+    a.textContent='← Back to Study Hub';
+    a.style.cssText='display:inline-block;margin:0 0 14px;font:800 13.5px Nunito,"Segoe UI",system-ui,sans-serif;color:#5f6676;text-decoration:none';
+    var wrap=document.querySelector('.wrap')||document.body; wrap.insertBefore(a,wrap.firstChild);
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

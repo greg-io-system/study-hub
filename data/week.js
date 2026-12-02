@@ -24,6 +24,7 @@
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
   updated: "2026-12-01",
+  /* 2026-12-01 Tue evening: Algebra worksheet row (WS3.6a, graded Wed) with its help chip -- the new Dividing Polynomials worksheet help page (traced 12/1) */
   /* 2026-12-01 Tue after school: Algebra homework worksheet graded at the start of class Wed + today's long-division notes; Anatomy Mouse Party (25 pts) due Wed; WH all seven Empires decks posted, Unit 2 recovery assignment details (handwritten, due start of class Fri 12/11), OpenStax 12.3 before the Unit 3 exam; French Edpuzzle on superlatives; finals blocks from the school calendar (periods 1-4 Wed 12/16, 5-7 Thu 12/17); ask list drops the "which empire" question and the which-day finals questions */
   /* 2026-11-30 Mon after school: French QUIZ Fri 12/4 on the cinema vocab notes (Chapitre 9) + Gimkit practice Tue; English tropes chart on the Diana eulogy for Thu block day; Psych Sock Baby Project (35 pts, due Fri 12/11); ask list swaps the Baby Book question for the sock-baby start date */
   /* 2026-11-30 Mon: WH schedule post (Aztec DBQ in class Wed 12/2, quiz Fri 12/4 confirmed, open-note reading assessment + Unit 2 recovery Fri 12/11, UNIT 3 EXAM Dec 16/17 all MC no notes); Algebra QUIZ Wed 12/2 block + UNIT TEST Tue 12/8; Anatomy calendar edited (Mouse Party Tue, Brain Diagram due Fri 12/4); English last day for any work Mon 12/7 before class; ask list refreshed */
@@ -106,7 +107,14 @@ window.STUDY_WEEK = {
     {
       day: "Wed", date: "2026-12-02",
       subject: "algebra-2", subjectName: "Algebra 2",
-      what: "ALGEBRA QUIZ on the block day (Mrs. Howard: \"Block Day, December 2nd or 3rd\" -- Algebra meets Wednesday). Unit 4 Polynomials -- your class notes are in the stream under \"Unit 4 Class Notes\" (Tuesday's are there: dividing with a remainder, long division, and a full \"analyzing functions\" example). Also: finish Monday's worksheet for homework -- Mrs. Howard grades it at the BEGINNING of class.",
+      what: "Homework due: finish the \"WS3.6a dividing polys\" worksheet -- Mrs. Howard grades it at the BEGINNING of class. Stuck on one, or want to check your answers yourself? The help page shows the method on different problems.",
+      help: "Dividing polynomials: worksheet help + practice",
+      helpFile: "lessons/algebra-2-dividing-polynomials-worksheet-help.html"
+    },
+    {
+      day: "Wed", date: "2026-12-02",
+      subject: "algebra-2", subjectName: "Algebra 2",
+      what: "ALGEBRA QUIZ on the block day (Mrs. Howard: \"Block Day, December 2nd or 3rd\" -- Algebra meets Wednesday). Unit 4 Polynomials -- your class notes are in the stream under \"Unit 4 Class Notes\" (Tuesday's are there: dividing with a remainder, long division, and a full \"analyzing functions\" example). For dividing, also use the worksheet help page in the row above.",
       help: "Unit 4 prep: notes, worked examples, practice",
       helpFile: "lessons/algebra-2-unit-4-polynomials-prep.html"
     },
