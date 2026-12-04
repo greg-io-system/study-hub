@@ -23,7 +23,8 @@
    Tone rule: forward-looking help only. No "missing"/"late" items ever --
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
-  updated: "2026-12-01",
+  updated: "2026-12-03",
+  /* 2026-12-03 Thu after school: WH Aztecs DBQ (20 pts) due tonight 11:59 PM + Fri quiz is 10 questions with a Blooket review; English For Friday = first timed Q2 essay on the Spencer eulogy; Anatomy Brain Hat (30 pts, Fri 8 AM) + the Unit 5 Exam Review posted (Nervous System Exam row says so); Cocoa & Cram Tue 12/15 into ahead; ask list: the Anatomy review question narrowed to the exam format */
   /* 2026-12-01 Tue evening: Algebra worksheet row (WS3.6a, graded Wed) with its help chip -- the new Dividing Polynomials worksheet help page (traced 12/1) */
   /* 2026-12-01 Tue after school: Algebra homework worksheet graded at the start of class Wed + today's long-division notes; Anatomy Mouse Party (25 pts) due Wed; WH all seven Empires decks posted, Unit 2 recovery assignment details (handwritten, due start of class Fri 12/11), OpenStax 12.3 before the Unit 3 exam; French Edpuzzle on superlatives; finals blocks from the school calendar (periods 1-4 Wed 12/16, 5-7 Thu 12/17); ask list drops the "which empire" question and the which-day finals questions */
   /* 2026-11-30 Mon after school: French QUIZ Fri 12/4 on the cinema vocab notes (Chapitre 9) + Gimkit practice Tue; English tropes chart on the Diana eulogy for Thu block day; Psych Sock Baby Project (35 pts, due Fri 12/11); ask list swaps the Baby Book question for the sock-baby start date */
@@ -129,16 +130,28 @@ window.STUDY_WEEK = {
       what: "DUE BEFORE CLASS (block day), as a REPLY to \"For Tuesday (12/1) - Obituary to Princess Diana\": your own copy of the tropes chart on Earl Spencer's eulogy for Princess Diana. For each trope: what it is (use your copy of his Figures of Speech handout), a DIRECT quote from the eulogy, and its effect \"in order to ___\" for this audience and occasion. 14 tropes: 6 developed = C, 8 = B, 10 = A, more = extra points. Watch the eulogy video (starts at 1:30) as you read the transcript, and check the effect/affect link."
     },
     {
+      day: "Thu", date: "2026-12-03",
+      subject: "world-history", subjectName: "World History",
+      what: "\"Aztecs DBQ\" due tonight, 11:59 PM (20 points, in Classroom): your essay in your copy of \"The Fall of the Aztecs DBQ\" -- are the Aztecs to blame for the fall of their empire? Evidence from the documents, including synthesized evidence, and analysis, in an organized multi-paragraph essay. Mr. Angelopulos grades it with the \"CE History Argumentative Writing Rubric\" attached to the assignment (thesis, evidence, analysis and argumentation, organization, language and conventions) -- check your draft against it."
+    },
+    {
       day: "Fri", date: "2026-12-04",
       subject: "world-history", subjectName: "World History",
-      what: "OPEN-NOTE QUIZ on the Empires presentations, multiple choice (date confirmed in Mr. Angelopulos's 11/30 post). It comes from the information on the presentations, so bring notes on every group's slides. All seven decks are now in Classroom under \"Student Presentation Slides\": Byzantine, Islamic Caliphates, Mongol, West African Empire, Aztec (yours), Inca and Song China.",
+      what: "OPEN-NOTE QUIZ on the Empires presentations: 10 multiple-choice questions (Mr. Angelopulos's 11/30 and 12/2 posts). It comes from the information on the presentations, so bring notes on every group's slides. He posted a Blooket in Classroom (\"Blooket Quiz Review - Empire Student Presentations\") to review with. All seven decks are now in Classroom under \"Student Presentation Slides\": Byzantine, Islamic Caliphates, Mongol, West African Empire, Aztec (yours), Inca and Song China.",
       help: "Quiz prep: the posted decks + a notes plan + practice quiz",
       helpFile: "lessons/empires-open-note-quiz-prep.html"
     },
     {
       day: "Fri", date: "2026-12-04",
       subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "Lab 19 and the Brain Diagram due. In class: Glial Cell notes and diagram; Concussion TED Talk (due Mon 12/7) (Unit 5 Calendar)."
+      what: "\"Brain Hat\" due 8:00 AM (30 points, in Classroom): color and label each lobe and cortex on the hat template with its processing functions (the color for each lobe is in the \"Brain Hat Instructions\" doc), cut, tape, and wear it all day. Lab 19 due. The Brain Diagram (15 points) shows \"due Wed 12/2\" in Classroom; the Unit 5 Calendar says Fri 12/4. In class: Glial Cell notes and diagram; Concussion TED Talk (due Mon 12/7)."
+    },
+    {
+      day: "Fri", date: "2026-12-04",
+      subject: "ap-english", subjectName: "AP English",
+      what: "DUE BEFORE CLASS, as a REPLY to \"For Friday (12/4) - Earl Spencer Q2\": your first Q2 essay (rhetorical analysis), typed in a Google Doc, 40-45 minutes. Prompt: how Earl Spencer uses his eulogy for Diana as a multi-tiered criticism (the press, and separating her from the Royal Family). Aim for THREE rhetorical choices, each with what it does \"in order to\" -- for this audience and occasion. Use your tropes chart. Also learn apostrophe: his note walks through Spencer's shift from talking TO Diana (\"you\") to talking ABOUT her.",
+      help: "Terms Library (juxtaposition, hypophora ...)",
+      helpFile: "lessons/ap-lang-terms-library.html"
     },
     {
       day: "Fri", date: "2026-12-04",
@@ -185,7 +198,7 @@ window.STUDY_WEEK = {
     {
       day: "Fri", date: "2026-12-11",
       subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "NERVOUS SYSTEM EXAM (Unit 5 Calendar). Hyperdoc and Brain Dissection due the same day."
+      what: "NERVOUS SYSTEM EXAM (Unit 5 Calendar). Mrs. Kalec posted the \"Exam Review\" in Classroom Thursday 12/3 (the Unit 5 Exam Review doc: 23 things to know, from neurons and neurotransmitters to the brain, cranial nerves, glial cells, concussions and disorders) -- use it as your checklist. Hyperdoc and Brain Dissection due the same day."
     },
     {
       day: "Fri", date: "2026-12-11",
@@ -201,6 +214,7 @@ window.STUDY_WEEK = {
   ahead: [
     { date: "2026-12-16", subject: "world-history", subjectName: "World History", what: "World History UNIT 3 EXAM, Dec 16 or 17: all multiple choice, no notes. Read OpenStax 12.3 (Border States: Sogdiana, Korea, and Japan) before it" },
     { date: "2026-12-16", subject: "human-anatomy", subjectName: "Human Anatomy", what: "Anatomy FINAL EXAM (Wednesday block, Unit 5 Calendar)" },
+    { date: "2026-12-15", subjectName: "School", what: "Cocoa & Cram, Tue Dec 15, 3:15-4:15 PM (school calendar) -- the day before finals" },
     { date: "2026-12-16", subjectName: "School", what: "FINALS (school calendar): Wed Dec 16 = Blocks 1-4; Thu Dec 17 = Blocks 5-7, 8:15 AM to 1:45 PM; Fri Dec 18 = make-ups. Winter break starts Dec 21" },
     { date: "2027-04-14", subjectName: "SAT + AP", what: "School-day SAT ~Apr 14; AP World May 6, English Lang May 12, Psych May 14" }
   ],
@@ -211,7 +225,7 @@ window.STUDY_WEEK = {
     { q: "Mrs. Aschwanden posted \"Development and Learning Study Materials\". When is the Development (and Learning) test, and is it multiple choice, an AAQ, or both?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "Sock Baby Project (due Fri Dec 11): when do you start carrying the baby -- and are the 7 \"days\" one per school day?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "French: what format is Friday's cinema vocab quiz -- matching, translating, or using the phrases in sentences?", subject: "ap-french", subjectName: "Français" },
-    { q: "Nervous System Exam (Fri Dec 11): is Mrs. Kalec posting a Unit 5 Exam Review? Is the exam multiple choice, labeling, FRQs, or a mix?", subject: "human-anatomy", subjectName: "Human Anatomy" },
+    { q: "Nervous System Exam (Fri Dec 11): the Exam Review is posted -- is the exam multiple choice, labeling, FRQs, or a mix?", subject: "human-anatomy", subjectName: "Human Anatomy" },
     { q: "Anatomy final (Wed Dec 16): what does it cover -- the whole semester or mostly Unit 5 -- and is there a review sheet?", subject: "human-anatomy", subjectName: "Human Anatomy" },
     { q: "World History Unit 3 Exam (all MC, no notes): besides OpenStax 12.3, which chapters or topics does it cover? Is there a study guide?", subject: "world-history", subjectName: "World History" },
     { q: "World History Common Assessment (Fri Dec 11): what is the one reading he handed out? Could you photograph it?", subject: "world-history", subjectName: "World History" },
