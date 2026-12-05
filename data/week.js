@@ -23,7 +23,8 @@
    Tone rule: forward-looking help only. No "missing"/"late" items ever --
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
-  updated: "2026-12-03",
+  updated: "2026-12-04",
+  /* 2026-12-04 Fri after school (short sweep): English For Monday = timed Q3 on Boorstin's dissent vs. disagreement; Algebra test row notes the 12/2 + 12/4 notes and the paper Unit Review; Anatomy Concussion TED Talk is a Classroom form due Sun 12/6; ask list drops the past French quiz question, Algebra asks for a photo of the Unit Review */
   /* 2026-12-03 Thu after school: WH Aztecs DBQ (20 pts) due tonight 11:59 PM + Fri quiz is 10 questions with a Blooket review; English For Friday = first timed Q2 essay on the Spencer eulogy; Anatomy Brain Hat (30 pts, Fri 8 AM) + the Unit 5 Exam Review posted (Nervous System Exam row says so); Cocoa & Cram Tue 12/15 into ahead; ask list: the Anatomy review question narrowed to the exam format */
   /* 2026-12-01 Tue evening: Algebra worksheet row (WS3.6a, graded Wed) with its help chip -- the new Dividing Polynomials worksheet help page (traced 12/1) */
   /* 2026-12-01 Tue after school: Algebra homework worksheet graded at the start of class Wed + today's long-division notes; Anatomy Mouse Party (25 pts) due Wed; WH all seven Empires decks posted, Unit 2 recovery assignment details (handwritten, due start of class Fri 12/11), OpenStax 12.3 before the Unit 3 exam; French Edpuzzle on superlatives; finals blocks from the school calendar (periods 1-4 Wed 12/16, 5-7 Thu 12/17); ask list drops the "which empire" question and the which-day finals questions */
@@ -170,13 +171,20 @@ window.STUDY_WEEK = {
     },
     {
       day: "Mon", date: "2026-12-07",
+      subject: "ap-english", subjectName: "AP English",
+      what: "DUE BEFORE CLASS, as a REPLY to \"For Monday (12/7) - Dissent Q3\" with a Google Doc: a TIMED Q3 essay -- one hour total, no more (about 15-20 minutes to read and think, 40 to write). First define for yourself the difference between DISSENT and DISAGREEMENT (he says don't skip this). Read the four Atlantic summaries in the email (Appelbaum, Garber, Serwer, Ferguson) -- stay in the email. Then write a QUALIFIED argument on Daniel Boorstin's distinction between dissent and disagreement: how far you agree and how far you don't, without sitting in the middle. At least three voices; you explain every piece of evidence; personal stories only for intro, conclusion or transitions. Bring in what Friday's color-marking showed you was missing.",
+      help: "Terms Library (qualify, line of reasoning ...)",
+      helpFile: "lessons/ap-lang-terms-library.html"
+    },
+    {
+      day: "Mon", date: "2026-12-07",
       subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "Concussion TED Talk due (Unit 5 Calendar). Lab 21 starts (due Mon 12/14)."
+      what: "Concussion TED Talk: now in Classroom as a Google Form, due Sun 12/6 (the Unit 5 Calendar said Mon 12/7). Lab 21 starts (due Mon 12/14)."
     },
     {
       day: "Tue", date: "2026-12-08",
       subject: "algebra-2", subjectName: "Algebra 2",
-      what: "ALGEBRA UNIT TEST -- Unit 4 Polynomials (Mrs. Howard's 11/30 post; class notes in the stream under \"Unit 4 Class Notes\"). The prep page covers the notes through 11/30; anything new this week gets added.",
+      what: "ALGEBRA UNIT TEST -- Unit 4 Polynomials (Mrs. Howard's 11/30 post; class notes in the stream under \"Unit 4 Class Notes\"). New in the notes folder Friday: Wednesday's block-day notes (analyzing a factored polynomial, dividing by 2x + 3) and Friday's SYNTHETIC DIVISION notes (dividing by x - k, using a known zero to find a factor and the remaining zeros). Mrs. Howard's quiz slide said \"Work on Unit Review when you are done\" -- the Unit Review is your checklist. The prep page covers the notes through 11/30; this week's get added.",
       help: "Unit 4 prep: notes, worked examples, practice",
       helpFile: "lessons/algebra-2-unit-4-polynomials-prep.html"
     },
@@ -224,12 +232,11 @@ window.STUDY_WEEK = {
     { q: "Mrs. Aschwanden posted meeting times for the field trip to the jail. Are you going, and what day is it?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "Mrs. Aschwanden posted \"Development and Learning Study Materials\". When is the Development (and Learning) test, and is it multiple choice, an AAQ, or both?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "Sock Baby Project (due Fri Dec 11): when do you start carrying the baby -- and are the 7 \"days\" one per school day?", subject: "ap-psychology", subjectName: "AP Psychology" },
-    { q: "French: what format is Friday's cinema vocab quiz -- matching, translating, or using the phrases in sentences?", subject: "ap-french", subjectName: "Français" },
     { q: "Nervous System Exam (Fri Dec 11): the Exam Review is posted -- is the exam multiple choice, labeling, FRQs, or a mix?", subject: "human-anatomy", subjectName: "Human Anatomy" },
     { q: "Anatomy final (Wed Dec 16): what does it cover -- the whole semester or mostly Unit 5 -- and is there a review sheet?", subject: "human-anatomy", subjectName: "Human Anatomy" },
     { q: "World History Unit 3 Exam (all MC, no notes): besides OpenStax 12.3, which chapters or topics does it cover? Is there a study guide?", subject: "world-history", subjectName: "World History" },
     { q: "World History Common Assessment (Fri Dec 11): what is the one reading he handed out? Could you photograph it?", subject: "world-history", subjectName: "World History" },
-    { q: "Algebra: is there a review sheet for the Tue Dec 8 Unit 4 test?", subject: "algebra-2", subjectName: "Algebra 2" },
+    { q: "Algebra: the quiz slide says \"Work on Unit Review\" -- could you photograph the Unit Review for the Tue Dec 8 test?", subject: "algebra-2", subjectName: "Algebra 2" },
     { q: "Algebra 2 final: what units does it cover, and is there a review packet?", subject: "algebra-2", subjectName: "Algebra 2" },
     { q: "AP Psych: when is the Development test? And the final -- what does it cover?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "AP English: Mr. Evans keeps pointing to an upcoming writing (\"keep this in mind\"). When is it, and is it the final?", subject: "ap-english", subjectName: "AP English" },
