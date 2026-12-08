@@ -23,7 +23,8 @@
    Tone rule: forward-looking help only. No "missing"/"late" items ever --
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
-  updated: "2026-12-04",
+  updated: "2026-12-07",
+  /* 2026-12-07 Mon after school: window rolled to Dec 7-11 / Dec 14-18 (finals; the Anatomy final and WH Unit 3 exam move from ahead into next week); English For Tuesday (Learning to Read, two responses); Psych 3.4-3.6 quiz today + Unit 3 Progress Check Thu 11:30 PM (3 points back on the test); Anatomy Glial Cells Diagram due Wed; French Sondage due Thu, presented Fri/Mon; WH optional Aztecs DBQ Rewrite Sun 12/13; ask list drops two November WH questions, adds the French presentation day and the Psych Unit 3 test date */
   /* 2026-12-04 Fri after school (short sweep): English For Monday = timed Q3 on Boorstin's dissent vs. disagreement; Algebra test row notes the 12/2 + 12/4 notes and the paper Unit Review; Anatomy Concussion TED Talk is a Classroom form due Sun 12/6; ask list drops the past French quiz question, Algebra asks for a photo of the Unit Review */
   /* 2026-12-03 Thu after school: WH Aztecs DBQ (20 pts) due tonight 11:59 PM + Fri quiz is 10 questions with a Blooket review; English For Friday = first timed Q2 essay on the Spencer eulogy; Anatomy Brain Hat (30 pts, Fri 8 AM) + the Unit 5 Exam Review posted (Nervous System Exam row says so); Cocoa & Cram Tue 12/15 into ahead; ask list: the Anatomy review question narrowed to the exam format */
   /* 2026-12-01 Tue evening: Algebra worksheet row (WS3.6a, graded Wed) with its help chip -- the new Dividing Polynomials worksheet help page (traced 12/1) */
@@ -69,105 +70,17 @@ window.STUDY_WEEK = {
   /* 2026-10-29 Thu after school: Psych "Depth Perception Scavenger Hunt" (15 pts, Fri); English For Friday "The Creativity Crisis" */
   /* 2026-10-28 Wed after school: WH "Religions Research" (100 pts, Fri 11:59 PM) + Blooket review link */
   /* 2026-10-28 Wed: WH Unit 2 study guide posted (test details); Anatomy Unit 4 Exam Review + Chicken Limb Dissection (Thu); French Halloween vocab to study */
-  label: "Nov 30 – Dec 4",
+  label: "Dec 7 – Dec 11",
   items: [
-    {
-      day: "Mon", date: "2026-11-30",
-      subject: "ap-english", subjectName: "AP English",
-      what: "DUE BEFORE CLASS, both as a REPLY to \"For Monday (11/30)\". PART 1 (one sitting): make your own copy of the \"Turkeys in the Kitchen\" document; read Dave Barry's essay; take the 6-question multiple-choice quiz in 10 minutes; then write THREE fully developed academic paragraphs joining Barry with George Meredith (who is the butt of the joke?) and Henri Bergson twice (\"an animal which laughs\" or \"is laughed at\"; comedy as a \"momentary anesthesia of the heart\"). Precis first sentence, direct evidence from each voice, the Rogerian move, your own voice; analysis, not summary. Optional extra credit: your own satirical \"In the Kitchen\" piece. Reply with your document LINK. PART 2 (one 50-minute sitting): 10 minutes reviewing his skills list (precis, argument continuum, Rogerian, They Say / I Say, accurate verbs, evidence + explanation, line of reasoning), then a 40-minute timed Q3 on Alain de Botton's claim that humorists serve a vital role by saying what is dangerous to say directly -- defend, challenge or qualify. Typed in a Google Doc. No personal experience as evidence, no outside research, no direct quotes needed: at least three class voices around yours. PART 3: keep your reading chart / library up to date."
-    },
-    {
-      day: "Mon", date: "2026-11-30",
-      subject: "world-history", subjectName: "World History",
-      what: "Review activity in class, so everyone remembers the presentations before the rest are given Tuesday."
-    },
-    {
-      day: "Mon", date: "2026-11-30",
-      subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "Lab 17 due (Unit 5 Calendar)."
-    },
-    {
-      day: "Tue", date: "2026-12-01",
-      subject: "world-history", subjectName: "World History",
-      what: "Empires presentations continue: YOUR GROUP presents today. Mr. Angelopulos will post all the decks once every group has presented -- take notes on the ones you missed for Friday's open-note quiz."
-    },
-    {
-      day: "Tue", date: "2026-12-01",
-      subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "Lab 18 due. In class: finish Lab 19, Mouse Party (Unit 5 Calendar)."
-    },
-    {
-      day: "Tue", date: "2026-12-01",
-      subject: "ap-french", subjectName: "Français",
-      what: "Practice the \"Gimkit to Practice\" game in Classroom today (live if you can work out how) -- it's practice for Friday's cinema vocab quiz."
-    },
-    {
-      day: "Wed", date: "2026-12-02",
-      subject: "world-history", subjectName: "World History",
-      what: "Aztec DBQ, written in class (Mr. Angelopulos: \"December 2/3. Must be completed in class\"). Also posted Tuesday: the Unit 2 Test recovery assignment (due Fri Dec 11 -- see next week)."
-    },
-    {
-      day: "Wed", date: "2026-12-02",
-      subject: "algebra-2", subjectName: "Algebra 2",
-      what: "Homework due: finish the \"WS3.6a dividing polys\" worksheet -- Mrs. Howard grades it at the BEGINNING of class. Stuck on one, or want to check your answers yourself? The help page shows the method on different problems.",
-      help: "Dividing polynomials: worksheet help + practice",
-      helpFile: "lessons/algebra-2-dividing-polynomials-worksheet-help.html"
-    },
-    {
-      day: "Wed", date: "2026-12-02",
-      subject: "algebra-2", subjectName: "Algebra 2",
-      what: "ALGEBRA QUIZ on the block day (Mrs. Howard: \"Block Day, December 2nd or 3rd\" -- Algebra meets Wednesday). Unit 4 Polynomials -- your class notes are in the stream under \"Unit 4 Class Notes\" (Tuesday's are there: dividing with a remainder, long division, and a full \"analyzing functions\" example). For dividing, also use the worksheet help page in the row above.",
-      help: "Unit 4 prep: notes, worked examples, practice",
-      helpFile: "lessons/algebra-2-unit-4-polynomials-prep.html"
-    },
-    {
-      day: "Wed", date: "2026-12-02",
-      subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "\"Mouse Party\" due (25 points, in Classroom): three drugs from the Mouse Party simulation, plus the two Analysis questions at the end (tolerance and withdrawal). In class: Brain notes, Brain Hat; Brain Diagram starts (now due Fri 12/4) (Unit 5 Calendar, Wednesday block)."
-    },
-    {
-      day: "Thu", date: "2026-12-03",
-      subject: "ap-english", subjectName: "AP English",
-      what: "DUE BEFORE CLASS (block day), as a REPLY to \"For Tuesday (12/1) - Obituary to Princess Diana\": your own copy of the tropes chart on Earl Spencer's eulogy for Princess Diana. For each trope: what it is (use your copy of his Figures of Speech handout), a DIRECT quote from the eulogy, and its effect \"in order to ___\" for this audience and occasion. 14 tropes: 6 developed = C, 8 = B, 10 = A, more = extra points. Watch the eulogy video (starts at 1:30) as you read the transcript, and check the effect/affect link."
-    },
-    {
-      day: "Thu", date: "2026-12-03",
-      subject: "world-history", subjectName: "World History",
-      what: "\"Aztecs DBQ\" due tonight, 11:59 PM (20 points, in Classroom): your essay in your copy of \"The Fall of the Aztecs DBQ\" -- are the Aztecs to blame for the fall of their empire? Evidence from the documents, including synthesized evidence, and analysis, in an organized multi-paragraph essay. Mr. Angelopulos grades it with the \"CE History Argumentative Writing Rubric\" attached to the assignment (thesis, evidence, analysis and argumentation, organization, language and conventions) -- check your draft against it."
-    },
-    {
-      day: "Fri", date: "2026-12-04",
-      subject: "world-history", subjectName: "World History",
-      what: "OPEN-NOTE QUIZ on the Empires presentations: 10 multiple-choice questions (Mr. Angelopulos's 11/30 and 12/2 posts). It comes from the information on the presentations, so bring notes on every group's slides. He posted a Blooket in Classroom (\"Blooket Quiz Review - Empire Student Presentations\") to review with. All seven decks are now in Classroom under \"Student Presentation Slides\": Byzantine, Islamic Caliphates, Mongol, West African Empire, Aztec (yours), Inca and Song China.",
-      help: "Quiz prep: the posted decks + a notes plan + practice quiz",
-      helpFile: "lessons/empires-open-note-quiz-prep.html"
-    },
-    {
-      day: "Fri", date: "2026-12-04",
-      subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "\"Brain Hat\" due 8:00 AM (30 points, in Classroom): color and label each lobe and cortex on the hat template with its processing functions (the color for each lobe is in the \"Brain Hat Instructions\" doc), cut, tape, and wear it all day. Lab 19 due. The Brain Diagram (15 points) shows \"due Wed 12/2\" in Classroom; the Unit 5 Calendar says Fri 12/4. In class: Glial Cell notes and diagram; Concussion TED Talk (due Mon 12/7)."
-    },
-    {
-      day: "Fri", date: "2026-12-04",
-      subject: "ap-english", subjectName: "AP English",
-      what: "DUE BEFORE CLASS, as a REPLY to \"For Friday (12/4) - Earl Spencer Q2\": your first Q2 essay (rhetorical analysis), typed in a Google Doc, 40-45 minutes. Prompt: how Earl Spencer uses his eulogy for Diana as a multi-tiered criticism (the press, and separating her from the Royal Family). Aim for THREE rhetorical choices, each with what it does \"in order to\" -- for this audience and occasion. Use your tropes chart. Also learn apostrophe: his note walks through Spencer's shift from talking TO Diana (\"you\") to talking ABOUT her.",
-      help: "Terms Library (juxtaposition, hypophora ...)",
-      helpFile: "lessons/ap-lang-terms-library.html"
-    },
-    {
-      day: "Fri", date: "2026-12-04",
-      subject: "ap-french", subjectName: "Français",
-      what: "FRENCH QUIZ on the cinema vocabulary -- \"Notes - cinéma\" (Chapitre 9, Vocabulaire 1: film and book types, opinions, asking what a movie is about). Study the notes sheet M. Keirns handed out today (also in Classroom).",
-      help: "Cinéma vocab: flashcards + practice",
-      helpFile: "lessons/cinema-vocab-quiz-prep.html"
-    }
-  ],
-  nextLabel: "Dec 7 – Dec 11",
-  next: [
     {
       day: "Mon", date: "2026-12-07",
       subject: "ap-english", subjectName: "AP English",
       what: "LAST DAY to turn in any English work: before class today (Mr. Evans, 11/30: \"No Zero December\")."
+    },
+    {
+      day: "Mon", date: "2026-12-07",
+      subject: "ap-psychology", subjectName: "AP Psychology",
+      what: "\"3.4 and 3.6 Quiz\" due today (7 points, a Google Form in Classroom, posted 2:26 PM)."
     },
     {
       day: "Mon", date: "2026-12-07",
@@ -190,6 +103,13 @@ window.STUDY_WEEK = {
     },
     {
       day: "Tue", date: "2026-12-08",
+      subject: "ap-english", subjectName: "AP English",
+      what: "DUE BEFORE CLASS, as a REPLY to \"For Tuesday (12/8) - Learning to Read\": make your own copy of the document linked in the email, follow its directions and prompts closely, and write your TWO responses in it; attach your copy to the reply. His notes for this: EVIDENCE first (the Q2 rubric gives 4 of 6 points to evidence; take down a few stems from his evidence link). In Q2 your evidence is the terms and strategies; in Q3 it is your library. Keep your dissent / disagreement position open to more voices -- how could you have written about the role art plays in dissent?",
+      help: "Terms Library (apostrophe, qualify ...)",
+      helpFile: "lessons/ap-lang-terms-library.html"
+    },
+    {
+      day: "Tue", date: "2026-12-08",
       subject: "ap-psychology", subjectName: "AP Psychology",
       what: "AMSCO 3.5 and 3.6 due 12/8, and all late work due 12/8 -- from Mrs. Aschwanden's Development lecture agenda slides, not yet a Classroom item."
     },
@@ -201,7 +121,17 @@ window.STUDY_WEEK = {
     {
       day: "Wed", date: "2026-12-09",
       subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "Brain Dissection (Wednesday block; due Fri 12/11)."
+      what: "Brain Dissection (Wednesday block; due Fri 12/11). Also due today: \"Glial Cells Diagram\" (10 points, a Google Drawing in Classroom, posted Monday)."
+    },
+    {
+      day: "Thu", date: "2026-12-10",
+      subject: "ap-psychology", subjectName: "AP Psychology",
+      what: "AP Classroom Unit 3 Progress Check: finish it before 11:30 PM tonight for 3 points back on the test (Mrs. Aschwanden, posted Monday)."
+    },
+    {
+      day: "Thu", date: "2026-12-10",
+      subject: "ap-french", subjectName: "Français",
+      what: "\"Sondage - Presentation\" due: make a copy of \"Sondage au Superlatif - Nos Résultats\" and follow every instruction in it. M. Keirns: work on it and study the COMPARATIVE and SUPERLATIVE all week -- you present your survey results Friday or Monday. His \"Comparatif Notes\" (posted Monday) are in Classroom, with a Pear Deck review link."
     },
     {
       day: "Fri", date: "2026-12-11",
@@ -217,18 +147,51 @@ window.STUDY_WEEK = {
       day: "Fri", date: "2026-12-11",
       subject: "world-history", subjectName: "World History",
       what: "COMMON ASSESSMENT (reading comprehension), open note, from the one reading Mr. Angelopulos handed out -- don't lose it. As you read it, highlight the main argument (at the beginning and the end), the significant details and the sources used as evidence; for the primary source, think about how it fits or pushes back on the secondary source. ALSO DUE at the start of class: the Unit 2 Test recovery assignment (\"Extra Credit/Recovery Assignment\" in Classroom) -- 10 questions, HANDWRITTEN in your own words, using only the reading linked in the document; synthesis, analysis and evidence from the text, not just recall. Worth up to 50% back on your Unit 2 test. No late work."
+    },
+    {
+      day: "Sun", date: "2026-12-13",
+      subject: "world-history", subjectName: "World History",
+      what: "OPTIONAL: \"Aztecs DBQ Rewrite\" due 11:59 PM. Rewrite your Aztecs DBQ using the handout in your copy of the assignment, for up to half credit back on your original essay. No late rewrites."
+    }
+  ],
+  nextLabel: "Dec 14 – Dec 18 (finals)",
+  next: [
+    {
+      day: "Mon", date: "2026-12-14",
+      subject: "human-anatomy", subjectName: "Human Anatomy",
+      what: "Lab 21 due; grade Lab 21; review for the final (Unit 5 Calendar)."
+    },
+    {
+      day: "Mon", date: "2026-12-14",
+      subject: "ap-french", subjectName: "Français",
+      what: "Survey presentations may run today if they don't finish Friday (M. Keirns: \"presenting on Friday/Monday\")."
+    },
+    {
+      day: "Tue", date: "2026-12-15",
+      subjectName: "School",
+      what: "Anatomy: review day (Unit 5 Calendar). Cocoa & Cram after school, 3:15-4:15 PM (school calendar) -- the day before finals."
+    },
+    {
+      day: "Wed", date: "2026-12-16",
+      subject: "human-anatomy", subjectName: "Human Anatomy",
+      what: "ANATOMY FINAL EXAM (Unit 5 Calendar, Wednesday block). Finals today = Blocks 1-4 (school calendar)."
+    },
+    {
+      day: "Wed", date: "2026-12-16",
+      subject: "world-history", subjectName: "World History",
+      what: "World History UNIT 3 EXAM, Dec 16 or 17 (World History is period 3, so likely Wednesday): all multiple choice, no notes. Read OpenStax 12.3 (Border States: Sogdiana, Korea, and Japan) before it."
+    },
+    {
+      day: "Thu", date: "2026-12-17",
+      subjectName: "School",
+      what: "FINALS - Blocks 5-7, 8:15 AM to 1:45 PM (school calendar). Fri Dec 18 = make-ups, 8:15 AM to noon."
     }
   ],
   ahead: [
-    { date: "2026-12-16", subject: "world-history", subjectName: "World History", what: "World History UNIT 3 EXAM, Dec 16 or 17: all multiple choice, no notes. Read OpenStax 12.3 (Border States: Sogdiana, Korea, and Japan) before it" },
-    { date: "2026-12-16", subject: "human-anatomy", subjectName: "Human Anatomy", what: "Anatomy FINAL EXAM (Wednesday block, Unit 5 Calendar)" },
-    { date: "2026-12-15", subjectName: "School", what: "Cocoa & Cram, Tue Dec 15, 3:15-4:15 PM (school calendar) -- the day before finals" },
-    { date: "2026-12-16", subjectName: "School", what: "FINALS (school calendar): Wed Dec 16 = Blocks 1-4; Thu Dec 17 = Blocks 5-7, 8:15 AM to 1:45 PM; Fri Dec 18 = make-ups. Winter break starts Dec 21" },
+    { date: "2026-12-21", subjectName: "School", what: "Winter break starts Mon Dec 21 (school calendar)" },
     { date: "2027-04-14", subjectName: "SAT + AP", what: "School-day SAT ~Apr 14; AP World May 6, English Lang May 12, Psych May 14" }
   ],
   ask: [
-    { q: "\"Trade Routes Compare and Contrast\": which of the 8 groups are you answering, and when is it due?", subject: "world-history", subjectName: "World History" },
-    { q: "The \"State of the World 820\" question sheet (5 regions) is in Classroom. When is it due, and is it for a grade?", subject: "world-history", subjectName: "World History" },
     { q: "Mrs. Aschwanden posted meeting times for the field trip to the jail. Are you going, and what day is it?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "Mrs. Aschwanden posted \"Development and Learning Study Materials\". When is the Development (and Learning) test, and is it multiple choice, an AAQ, or both?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "Sock Baby Project (due Fri Dec 11): when do you start carrying the baby -- and are the 7 \"days\" one per school day?", subject: "ap-psychology", subjectName: "AP Psychology" },
@@ -238,8 +201,8 @@ window.STUDY_WEEK = {
     { q: "World History Common Assessment (Fri Dec 11): what is the one reading he handed out? Could you photograph it?", subject: "world-history", subjectName: "World History" },
     { q: "Algebra: the quiz slide says \"Work on Unit Review\" -- could you photograph the Unit Review for the Tue Dec 8 test?", subject: "algebra-2", subjectName: "Algebra 2" },
     { q: "Algebra 2 final: what units does it cover, and is there a review packet?", subject: "algebra-2", subjectName: "Algebra 2" },
-    { q: "AP Psych: when is the Development test? And the final -- what does it cover?", subject: "ap-psychology", subjectName: "AP Psychology" },
+    { q: "AP Psych: the Unit 3 Progress Check gives \"3 points back on the test\" -- when is the Unit 3 (Development) test? And the final -- what does it cover?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "AP English: Mr. Evans keeps pointing to an upcoming writing (\"keep this in mind\"). When is it, and is it the final?", subject: "ap-english", subjectName: "AP English" },
-    { q: "French: the superlatives Edpuzzle -- when is it due? And the final: written, oral, or both?", subject: "ap-french", subjectName: "Français" }
+    { q: "French: do you present your survey (Sondage) Friday or Monday? And the final: written, oral, or both?", subject: "ap-french", subjectName: "Français" }
   ]
 };
