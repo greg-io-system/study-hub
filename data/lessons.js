@@ -56,7 +56,7 @@ window.STUDY_HUB = {
               topic: "All of Mrs. Howard's Unit 4 notes through her 12/7 and 12/8 review: graphs, zeros, all three ways to divide, finding all zeros, describing a graph, the volume problem",
               file: "lessons/algebra-2-unit-4-polynomials-prep.html",
               date: "2026-12-08",
-              summary: "For the Wed 12/9 unit test. Vocabulary, end behavior, zeros and multiplicity, turning points and intervals, solving by factoring, the box, long division and synthetic division (missing terms too), using known zeros to find all the zeros (imaginary ones included), a full written description of a graph, and the box-volume problem. Worked examples on new numbers, then 21 practice problems with hidden answers.",
+              summary: "For the Wed 12/9 unit test. Vocabulary, end behavior, zeros and multiplicity, turning points and intervals, solving by factoring, the box, long division and synthetic division (missing terms too), using known zeros to find all the zeros (imaginary ones included), a full written description of a graph, and the box-volume problem. Worked examples on new numbers, then 22 practice problems with hidden answers.",
               tags: ["polynomials", "synthetic division", "zeros", "test prep"]
             }
           ]
