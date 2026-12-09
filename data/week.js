@@ -23,7 +23,8 @@
    Tone rule: forward-looking help only. No "missing"/"late" items ever --
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
-  updated: "2026-12-07",
+  updated: "2026-12-08",
+  /* 2026-12-08 Tue after school: Anatomy NEW Calendar -- NERVOUS SYSTEM EXAM moves Fri 12/11 -> Wed 12/16 (finals day; the separate final cell is gone), Hyperdoc due Mon 12/14, Phineas Gage case study due Tue 12/15; WH Black Death Intro Paragraph (100 pts) due tonight; English For Thursday (Douglass, two paragraphs, labeled sentence types); Psych Erikson self-reflection + a sem 1 review Quizlet; French presents Fri 12/11 (confirmed); Algebra 12-7 + 12-8 review notes; ask list: Anatomy exam/final question, Algebra test-date question, French presentation question answered */
   /* 2026-12-07 Mon after school: window rolled to Dec 7-11 / Dec 14-18 (finals; the Anatomy final and WH Unit 3 exam move from ahead into next week); English For Tuesday (Learning to Read, two responses); Psych 3.4-3.6 quiz today + Unit 3 Progress Check Thu 11:30 PM (3 points back on the test); Anatomy Glial Cells Diagram due Wed; French Sondage due Thu, presented Fri/Mon; WH optional Aztecs DBQ Rewrite Sun 12/13; ask list drops two November WH questions, adds the French presentation day and the Psych Unit 3 test date */
   /* 2026-12-04 Fri after school (short sweep): English For Monday = timed Q3 on Boorstin's dissent vs. disagreement; Algebra test row notes the 12/2 + 12/4 notes and the paper Unit Review; Anatomy Concussion TED Talk is a Classroom form due Sun 12/6; ask list drops the past French quiz question, Algebra asks for a photo of the Unit Review */
   /* 2026-12-03 Thu after school: WH Aztecs DBQ (20 pts) due tonight 11:59 PM + Fri quiz is 10 questions with a Blooket review; English For Friday = first timed Q2 essay on the Spencer eulogy; Anatomy Brain Hat (30 pts, Fri 8 AM) + the Unit 5 Exam Review posted (Nervous System Exam row says so); Cocoa & Cram Tue 12/15 into ahead; ask list: the Anatomy review question narrowed to the exam format */
@@ -97,7 +98,7 @@ window.STUDY_WEEK = {
     {
       day: "Tue", date: "2026-12-08",
       subject: "algebra-2", subjectName: "Algebra 2",
-      what: "ALGEBRA UNIT TEST -- Unit 4 Polynomials (Mrs. Howard's 11/30 post; class notes in the stream under \"Unit 4 Class Notes\"). New in the notes folder Friday: Wednesday's block-day notes (analyzing a factored polynomial, dividing by 2x + 3) and Friday's SYNTHETIC DIVISION notes (dividing by x - k, using a known zero to find a factor and the remaining zeros). Mrs. Howard's quiz slide said \"Work on Unit Review when you are done\" -- the Unit Review is your checklist. The prep page covers the notes through 11/30; this week's get added.",
+      what: "ALGEBRA UNIT TEST -- Unit 4 Polynomials (Mrs. Howard's 11/30 post; class notes in the stream under \"Unit 4 Class Notes\"). New in the notes folder Friday: Wednesday's block-day notes (analyzing a factored polynomial, dividing by 2x + 3) and Friday's SYNTHETIC DIVISION notes (dividing by x - k, using a known zero to find a factor and the remaining zeros). Mrs. Howard's quiz slide said \"Work on Unit Review when you are done\" -- the Unit Review is your checklist. The prep page covers the notes through 11/30; this week's get added. New in the notes folder: \"12-7 Notes - Volume Problem and Review\" and \"12-8 Notes - Review\" (posted Tuesday 3:45 PM).",
       help: "Unit 4 prep: notes, worked examples, practice",
       helpFile: "lessons/algebra-2-unit-4-polynomials-prep.html"
     },
@@ -115,8 +116,13 @@ window.STUDY_WEEK = {
     },
     {
       day: "Tue", date: "2026-12-08",
+      subject: "world-history", subjectName: "World History",
+      what: "\"Black Death Intro Paragraph\" due TONIGHT, 11:59 PM (100 points, in Classroom, posted 10:19 AM): your work goes in your copy of \"The Black Death: Elements of an Intro Review\"."
+    },
+    {
+      day: "Tue", date: "2026-12-08",
       subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "Disorders notes; Peripheral Nervous System Hyperdoc starts (due Fri 12/11)."
+      what: "Disorders notes; Lab 21 (due Mon 12/14) (Mrs. Kalec's NEW Calendar, posted this morning)."
     },
     {
       day: "Wed", date: "2026-12-09",
@@ -125,18 +131,30 @@ window.STUDY_WEEK = {
     },
     {
       day: "Thu", date: "2026-12-10",
+      subject: "ap-english", subjectName: "AP English",
+      what: "DUE BEFORE CLASS (block day), as a REPLY to \"For Thursday (12/10) - Learning to Read and Write\": read Frederick Douglass's \"Learning to Read and Write\" in your 50 Essays and annotate the five Questions on Rhetoric and Style into your copy (tone -- does he sound bitter?; irony in paragraph 1; how he depicts his mistress; where narration and description stand out; the purpose of paragraph 3). Then write TWO paragraphs: (1) how Douglass appeals to ethos -- name the audience, quote the passages; (2) the placement, style and tone of paragraph 6. NEW this time: vary your sentence types and label each sentence in parentheses (simple, compound, complex, compound-complex, periodic). Each paragraph: the first sentence of the precis, direct evidence, explanation, your voice.",
+      help: "Terms Library (ethos, tone ...)",
+      helpFile: "lessons/ap-lang-terms-library.html"
+    },
+    {
+      day: "Thu", date: "2026-12-10",
       subject: "ap-psychology", subjectName: "AP Psychology",
-      what: "AP Classroom Unit 3 Progress Check: finish it before 11:30 PM tonight for 3 points back on the test (Mrs. Aschwanden, posted Monday)."
+      what: "AP Classroom Unit 3 Progress Check: finish it before 11:30 PM tonight for 3 points back on the test (Mrs. Aschwanden, posted Monday). Also due: \"Eriksons Stages of Development Self Reflection\" (10 points; your Slides copy is attached in Classroom). New in Classwork under \"Study Materials\": a Quizlet class, \"Quizlets - Including full sem 1 review\"."
     },
     {
       day: "Thu", date: "2026-12-10",
       subject: "ap-french", subjectName: "Français",
-      what: "\"Sondage - Presentation\" due: make a copy of \"Sondage au Superlatif - Nos Résultats\" and follow every instruction in it. M. Keirns: work on it and study the COMPARATIVE and SUPERLATIVE all week -- you present your survey results Friday or Monday. His \"Comparatif Notes\" (posted Monday) are in Classroom, with a Pear Deck review link."
+      what: "\"Sondage - Presentation\" due: follow the instructions in \"Sondage au Superlatif - Nos Résultats\". M. Keirns (Tuesday): make a Google Form with your survey questions from last week, interview everyone in the class, and be ready to present your findings in French, using the comparative, on FRIDAY 12/11. His \"Comparatif Notes\" are in Classroom, with a Pear Deck review link."
     },
     {
       day: "Fri", date: "2026-12-11",
       subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "NERVOUS SYSTEM EXAM (Unit 5 Calendar). Mrs. Kalec posted the \"Exam Review\" in Classroom Thursday 12/3 (the Unit 5 Exam Review doc: 23 things to know, from neurons and neurotransmitters to the brain, cranial nerves, glial cells, concussions and disorders) -- use it as your checklist. Hyperdoc and Brain Dissection due the same day."
+      what: "Peripheral Nervous System Hyperdoc in class (now due Mon 12/14); Brain Dissection due. The Nervous System Exam is NO LONGER today -- Mrs. Kalec's NEW Calendar (posted Tuesday) moves it to Wed 12/16."
+    },
+    {
+      day: "Fri", date: "2026-12-11",
+      subject: "ap-french", subjectName: "Français",
+      what: "Present your survey findings in French, using the comparative (M. Keirns's Tuesday post)."
     },
     {
       day: "Fri", date: "2026-12-11",
@@ -159,22 +177,17 @@ window.STUDY_WEEK = {
     {
       day: "Mon", date: "2026-12-14",
       subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "Lab 21 due; grade Lab 21; review for the final (Unit 5 Calendar)."
-    },
-    {
-      day: "Mon", date: "2026-12-14",
-      subject: "ap-french", subjectName: "Français",
-      what: "Survey presentations may run today if they don't finish Friday (M. Keirns: \"presenting on Friday/Monday\")."
+      what: "Lab 21 and the Peripheral Nervous System Hyperdoc due; grade Lab 21; Phineas Gage Case Study (NEW Calendar)."
     },
     {
       day: "Tue", date: "2026-12-15",
-      subjectName: "School",
-      what: "Anatomy: review day (Unit 5 Calendar). Cocoa & Cram after school, 3:15-4:15 PM (school calendar) -- the day before finals."
+      subject: "human-anatomy", subjectName: "Human Anatomy",
+      what: "Review day; Phineas Gage Case Study due (NEW Calendar). After school: Cocoa & Cram, 3:15-4:15 PM (school calendar) -- the day before finals."
     },
     {
       day: "Wed", date: "2026-12-16",
       subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "ANATOMY FINAL EXAM (Unit 5 Calendar, Wednesday block). Finals today = Blocks 1-4 (school calendar)."
+      what: "NERVOUS SYSTEM EXAM (moved here from Fri 12/11 on Mrs. Kalec's NEW Calendar; finals today = Blocks 1-4). The \"Exam Review\" she posted 12/3 (the Unit 5 Exam Review doc: 23 things to know, from neurons and neurotransmitters to the brain, cranial nerves, glial cells, concussions and disorders) is your checklist."
     },
     {
       day: "Wed", date: "2026-12-16",
@@ -195,14 +208,13 @@ window.STUDY_WEEK = {
     { q: "Mrs. Aschwanden posted meeting times for the field trip to the jail. Are you going, and what day is it?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "Mrs. Aschwanden posted \"Development and Learning Study Materials\". When is the Development (and Learning) test, and is it multiple choice, an AAQ, or both?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "Sock Baby Project (due Fri Dec 11): when do you start carrying the baby -- and are the 7 \"days\" one per school day?", subject: "ap-psychology", subjectName: "AP Psychology" },
-    { q: "Nervous System Exam (Fri Dec 11): the Exam Review is posted -- is the exam multiple choice, labeling, FRQs, or a mix?", subject: "human-anatomy", subjectName: "Human Anatomy" },
-    { q: "Anatomy final (Wed Dec 16): what does it cover -- the whole semester or mostly Unit 5 -- and is there a review sheet?", subject: "human-anatomy", subjectName: "Human Anatomy" },
+    { q: "Anatomy: the NEW Calendar puts the Nervous System Exam on Wed Dec 16 -- is that also your semester final, or is there a separate final? Is it multiple choice, labeling, FRQs, or a mix?", subject: "human-anatomy", subjectName: "Human Anatomy" },
     { q: "World History Unit 3 Exam (all MC, no notes): besides OpenStax 12.3, which chapters or topics does it cover? Is there a study guide?", subject: "world-history", subjectName: "World History" },
     { q: "World History Common Assessment (Fri Dec 11): what is the one reading he handed out? Could you photograph it?", subject: "world-history", subjectName: "World History" },
-    { q: "Algebra: the quiz slide says \"Work on Unit Review\" -- could you photograph the Unit Review for the Tue Dec 8 test?", subject: "algebra-2", subjectName: "Algebra 2" },
+    { q: "Algebra: Mrs. Howard's Tuesday notes are titled \"Review\" -- is the Unit 4 test still ahead? If so, what day? And could you photograph the Unit Review?", subject: "algebra-2", subjectName: "Algebra 2" },
     { q: "Algebra 2 final: what units does it cover, and is there a review packet?", subject: "algebra-2", subjectName: "Algebra 2" },
     { q: "AP Psych: the Unit 3 Progress Check gives \"3 points back on the test\" -- when is the Unit 3 (Development) test? And the final -- what does it cover?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "AP English: Mr. Evans keeps pointing to an upcoming writing (\"keep this in mind\"). When is it, and is it the final?", subject: "ap-english", subjectName: "AP English" },
-    { q: "French: do you present your survey (Sondage) Friday or Monday? And the final: written, oral, or both?", subject: "ap-french", subjectName: "Français" }
+    { q: "French final: when is it, and is it written, oral, or both?", subject: "ap-french", subjectName: "Français" }
   ]
 };
