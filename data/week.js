@@ -24,6 +24,7 @@
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
   updated: "2026-12-08",
+  /* 2026-12-08 Tue night: Anatomy Wed 12/16 Nervous System Exam row gets its help chip (Unit 5 exam prep, traced 12/8; GH-20) */
   /* 2026-12-08 Tue evening: Algebra Unit 4 test rescheduled to Wed 12/9 (Greg); row moved, points to the 12/7 + 12/8 review notes; ask list keeps only the Unit Review photo */
   /* 2026-12-08 Tue after school: Anatomy NEW Calendar -- NERVOUS SYSTEM EXAM moves Fri 12/11 -> Wed 12/16 (finals day; the separate final cell is gone), Hyperdoc due Mon 12/14, Phineas Gage case study due Tue 12/15; WH Black Death Intro Paragraph (100 pts) due tonight; English For Thursday (Douglass, two paragraphs, labeled sentence types); Psych Erikson self-reflection + a sem 1 review Quizlet; French presents Fri 12/11 (confirmed); Algebra 12-7 + 12-8 review notes; ask list: Anatomy exam/final question, Algebra test-date question, French presentation question answered */
   /* 2026-12-07 Mon after school: window rolled to Dec 7-11 / Dec 14-18 (finals; the Anatomy final and WH Unit 3 exam move from ahead into next week); English For Tuesday (Learning to Read, two responses); Psych 3.4-3.6 quiz today + Unit 3 Progress Check Thu 11:30 PM (3 points back on the test); Anatomy Glial Cells Diagram due Wed; French Sondage due Thu, presented Fri/Mon; WH optional Aztecs DBQ Rewrite Sun 12/13; ask list drops two November WH questions, adds the French presentation day and the Psych Unit 3 test date */
@@ -188,7 +189,9 @@ window.STUDY_WEEK = {
     {
       day: "Wed", date: "2026-12-16",
       subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "NERVOUS SYSTEM EXAM (moved here from Fri 12/11 on Mrs. Kalec's NEW Calendar; finals today = Blocks 1-4). The \"Exam Review\" she posted 12/3 (the Unit 5 Exam Review doc: 23 things to know, from neurons and neurotransmitters to the brain, cranial nerves, glial cells, concussions and disorders) is your checklist."
+      what: "NERVOUS SYSTEM EXAM (moved here from Fri 12/11 on Mrs. Kalec's NEW Calendar; finals today = Blocks 1-4). The \"Exam Review\" she posted 12/3 (the Unit 5 Exam Review doc: 23 things to know, from neurons and neurotransmitters to the brain, cranial nerves, glial cells, concussions and disorders) is your checklist -- the prep page walks it bullet by bullet.",
+      help: "Unit 5 exam prep: every review bullet + practice quiz",
+      helpFile: "lessons/hap-unit-5-nervous-system-exam-prep.html"
     },
     {
       day: "Wed", date: "2026-12-16",

@@ -335,6 +335,24 @@ window.STUDY_HUB = {
       blurb: "How the body is built and how it keeps itself in balance — structures, tissues, and the feedback loops that run the show.",
       weeks: [
         {
+          range: "Dec 14 – Dec 18",
+          theme: "Unit 5 · Nervous System exam",
+          lessons: [
+            {
+              title: "Unit 5 Exam Prep — the Nervous System",
+              topic: "Every bullet on Mrs. Kalec's Unit 5 Exam Review, from neurons and neurotransmitters to the brain, glial cells and disorders",
+              file: "lessons/hap-unit-5-nervous-system-exam-prep.html",
+              date: "2026-12-08",
+              summary: "For the Nervous System Exam on Wed 12/16. Her 23 review bullets mapped to the page, then the big picture, neurons, impulses and neurotransmission, neurotransmitters and drugs, pain, reflexes, the brain, glial cells and disorders. Tap-in-order drills and a practice quiz. Where her slides stop (Lab 19, the Hyperdoc), it points you to your own work. Built only from Mrs. Kalec's slides, calendar and exam review.",
+              tags: ["exam prep", "practice quiz", "interactive"],
+              materials: [
+                { kind: "lesson", label: "Exam prep + practice quiz", file: "lessons/hap-unit-5-nervous-system-exam-prep.html" },
+                { kind: "link", label: "Mrs. Kalec's Unit 5 Exam Review", url: "https://docs.google.com/document/d/134wKzPrmOB-TGwInGFGy1V-2UAABHk7Y3OKNnMLk55I/" }
+              ]
+            }
+          ]
+        },
+        {
           range: "Nov 16 – Nov 20",
           theme: "Unit 4 · Muscular System exam",
           lessons: [
