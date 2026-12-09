@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Unit 4 Polynomials · Quiz &amp; Test Prep · Algebra 2</title>
+<title>Unit 4 Polynomials · Test Prep · Algebra 2</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -59,27 +59,35 @@ kind: class
 - algebra-2/reference/unit-4-notes-2026-11-18-end-behavior-multiplicity-capture.md
 - algebra-2/reference/unit-4-notes-2026-11-20-key-features-intervals-capture.md
 - algebra-2/reference/unit-4-notes-2026-11-30-dividing-polynomials-capture.md
-fact-trace: 2026-11-30 additions+coverage
+- algebra-2/reference/unit-4-notes-2026-12-01-dividing-polynomials-long-division-capture.md
+- algebra-2/reference/unit-4-notes-2026-12-02-block-day-zeros-quiz-capture.md
+- algebra-2/reference/unit-4-notes-2026-12-04-synthetic-division-capture.md
+- algebra-2/reference/unit-4-notes-2026-12-07-volume-problem-review-capture.md
+- algebra-2/reference/unit-4-notes-2026-12-08-review-capture.md
+fact-trace: 2026-12-08 additions+coverage
 -->
 <div class="wrap">
   <div class="eyebrow">Algebra 2 · Unit 4 Polynomials</div>
-  <h1>Quiz (Wed 12/2) &amp; Unit Test (Tue 12/8) prep</h1>
-  <p class="tagline">Everything from Mrs. Howard's Unit 4 class notes so far (11/17, 11/18, 11/20, 11/30), taught on new examples, then practice with hidden answers.</p>
+  <h1>Unit 4 Test prep (Wed 12/9)</h1>
+  <p class="tagline">Everything from Mrs. Howard's Unit 4 class notes (11/17 through her 12/7 and 12/8 review), taught on new examples, then practice with hidden answers.</p>
 
   <div class="box">
-    <b class="t">Your plan</b>
+    <b class="t">Your plan for the test</b>
     <ol>
-      <li><b>Tonight / Tue:</b> sections 1-5 (the graph features), then practice 1-4 and 12.</li>
-      <li><b>Before Wednesday's quiz:</b> section 6 (solving by factoring) + practice 5-6. Mrs. Howard hasn't said what the quiz covers, so if you know, focus there.</li>
-      <li><b>Before the 12/8 test:</b> section 7 (multiply and divide with the box) + practice 7-11, then redo anything you missed.</li>
+      <li><b>First:</b> her own review -- the <b>12-7</b> and <b>12-8</b> notes in Classroom (<b>Unit 4 Class Notes</b>) and your paper <b>Unit Review</b>. Whatever she reviewed is the best guide to the test.</li>
+      <li><b>Multiplying and dividing three ways:</b> sections 7-8 + practice 7-11, 13-15 and 22.</li>
+      <li><b>Finding all the zeros:</b> section 9 + practice 16-19.</li>
+      <li><b>Describing a graph:</b> sections 2-5 and 10 + practice 12 and 20.</li>
+      <li><b>The volume problem:</b> section 11 + practice 21.</li>
     </ol>
-    Your class notes PDFs are in the Classroom stream under <b>Unit 4 Class Notes</b> -- use them alongside this page.
+    Sections 1-6 are the basics from November -- skim them if something above doesn't make sense.
   </div>
 
   <div class="toc">
     <a href="#vocab">1 Vocabulary</a><a href="#end">2 End behavior</a><a href="#zeros">3 Zeros &amp; multiplicity</a>
     <a href="#turn">4 Turning points</a><a href="#features">5 Reading a graph</a><a href="#solve">6 Solving by factoring</a>
-    <a href="#divide">7 Multiply &amp; divide</a><a href="#practice">Practice</a>
+    <a href="#divide">7 Box &amp; long division</a><a href="#synthetic">8 Synthetic division</a><a href="#allzeros">9 Finding all zeros</a>
+    <a href="#describe">10 Describing a graph</a><a href="#volume">11 The volume problem</a><a href="#practice">Practice</a>
   </div>
 
   <h2 id="vocab">1. The vocabulary</h2>
@@ -205,16 +213,115 @@ fact-trace: 2026-11-30 additions+coverage
     <p>A remainder means <b>x + 4 is NOT a factor</b>, and <b>x = &minus;4 is NOT a solution</b>.</p>
   </div>
 
+  <h3>Long division (12/1 notes)</h3>
+  <p>The same steps as long division with numbers: <b>Divide, Multiply, Subtract, Bring down -- repeat.</b></p>
+  <div class="work">
+    <p><span class="m">(2x<sup>3</sup> + 5x<sup>2</sup> &minus; 4x + 7) ÷ (x + 3)</span></p>
+    <p><b>Divide:</b> 2x<sup>3</sup> ÷ x = <b>2x<sup>2</sup></b>. <b>Multiply:</b> 2x<sup>2</sup>(x + 3) = 2x<sup>3</sup> + 6x<sup>2</sup>. <b>Subtract:</b> 5x<sup>2</sup> &minus; 6x<sup>2</sup> = &minus;x<sup>2</sup>. <b>Bring down</b> &minus;4x → &minus;x<sup>2</sup> &minus; 4x.</p>
+    <p><b>Divide:</b> &minus;x<sup>2</sup> ÷ x = <b>&minus;x</b>. <b>Multiply:</b> &minus;x(x + 3) = &minus;x<sup>2</sup> &minus; 3x. <b>Subtract:</b> &minus;4x &minus; (&minus;3x) = &minus;x. <b>Bring down</b> +7 → &minus;x + 7.</p>
+    <p><b>Divide:</b> &minus;x ÷ x = <b>&minus;1</b>. <b>Multiply:</b> &minus;1(x + 3) = &minus;x &minus; 3. <b>Subtract:</b> 7 &minus; (&minus;3) = <b>10</b> left over.</p>
+    <p>Answer: <b>2x<sup>2</sup> &minus; x &minus; 1 + <sup>10</sup>&frasl;<sub>x + 3</sub></b> → a remainder, so x + 3 is not a factor.</p>
+  </div>
+  <div class="note"><span class="lab">Careful</span>When you subtract, subtract the <b>whole</b> line -- put it in parentheses with a minus in front, so every sign flips.</div>
+
+  <h2 id="synthetic">8. Synthetic division (12/4 notes)</h2>
+  <p>Mrs. Howard's pros and cons: <b>possibly the easiest method</b> -- but it <b>only works when you divide by x &minus; k</b>, and you <b>must put a 0 in for any missing term</b>.</p>
+  <ol>
+    <li>Find k: set the divisor to 0. For x &minus; 3, k = <b>3</b>. (For x + 3, k = &minus;3.)</li>
+    <li>Write k in the corner and the <b>coefficients only</b> in a row, highest power first.</li>
+    <li><b>Bring down</b> the first number. <b>Multiply</b> it by k, write it under the next number, <b>add</b> down. Repeat.</li>
+    <li>The bottom row is the answer's coefficients -- one power lower than you started -- and the <b>last number is the remainder</b>.</li>
+  </ol>
+  <div class="work">
+    <p><span class="m">(x<sup>3</sup> &minus; 2x<sup>2</sup> &minus; 5x + 6) ÷ (x &minus; 3)</span> → k = 3</p>
+    <table style="width:auto">
+      <tr><th>3</th><td>1</td><td>&minus;2</td><td>&minus;5</td><td>6</td></tr>
+      <tr><th></th><td>↓</td><td>3</td><td>3</td><td>&minus;6</td></tr>
+      <tr><th></th><td><b>1</b></td><td><b>1</b></td><td><b>&minus;2</b></td><td><b>0</b></td></tr>
+    </table>
+    <p>Answer: <b>x<sup>2</sup> + x &minus; 2</b>, remainder 0 → x &minus; 3 <b>is</b> a factor and x = 3 <b>is</b> a zero.</p>
+  </div>
+  <div class="work">
+    <p><b>Watch the missing term:</b> <span class="m">(x<sup>4</sup> &minus; 3x<sup>3</sup> + 5x &minus; 6) ÷ (x &minus; 2)</span> -- there is no x<sup>2</sup> term, so write it as <span class="m">x<sup>4</sup> &minus; 3x<sup>3</sup> + 0x<sup>2</sup> + 5x &minus; 6</span>.</p>
+    <table style="width:auto">
+      <tr><th>2</th><td>1</td><td>&minus;3</td><td>0</td><td>5</td><td>&minus;6</td></tr>
+      <tr><th></th><td>↓</td><td>2</td><td>&minus;2</td><td>&minus;4</td><td>2</td></tr>
+      <tr><th></th><td><b>1</b></td><td><b>&minus;1</b></td><td><b>&minus;2</b></td><td><b>1</b></td><td><b>&minus;4</b></td></tr>
+    </table>
+    <p>Answer: <b>x<sup>3</sup> &minus; x<sup>2</sup> &minus; 2x + 1 + <sup>&minus;4</sup>&frasl;<sub>x &minus; 2</sub></b>. The remainder is not zero → x &minus; 2 is NOT a factor, x = 2 is NOT a zero.</p>
+  </div>
+  <div class="aid"><span class="lab">Memory trick</span>Synthetic is just <b>"down, times, plus"</b>: bring it down, times k, plus the next number.</div>
+  <div class="note"><span class="lab">From class</span>On her review (12/7) she did one division all three ways -- synthetic, the box and long division -- and got the same answer each time. On the test, use whichever you trust; synthetic only when the divisor is x &minus; k.</div>
+
+  <h2 id="allzeros">9. Finding ALL the zeros</h2>
+  <p>The idea from her 12/4 and 12/8 notes: <b>if you know one zero, you know a factor</b> (zero x = 4 → factor x &minus; 4). Divide by it, and the polynomial gets one degree smaller. Keep going until you reach a <b>quadratic</b>, then solve that.</p>
+  <div class="work">
+    <p><b>Example:</b> <span class="m">f(x) = x<sup>4</sup> &minus; 2x<sup>3</sup> &minus; 7x<sup>2</sup> + 8x + 12</span>. The graphing calculator shows whole-number zeros at x = 2 and x = 3.</p>
+    <p>Divide by 2: &nbsp;<span class="m">2 | 1 &nbsp;&minus;2 &nbsp;&minus;7 &nbsp;8 &nbsp;12</span> → bottom row <span class="m">1 &nbsp;0 &nbsp;&minus;7 &nbsp;&minus;6 | 0</span> → <span class="m">x<sup>3</sup> + 0x<sup>2</sup> &minus; 7x &minus; 6</span></p>
+    <p>Divide that by 3: &nbsp;<span class="m">3 | 1 &nbsp;0 &nbsp;&minus;7 &nbsp;&minus;6</span> → <span class="m">1 &nbsp;3 &nbsp;2 | 0</span> → <span class="m">x<sup>2</sup> + 3x + 2</span></p>
+    <p>Factor the quadratic: <span class="m">(x + 1)(x + 2)</span> → x = &minus;1, x = &minus;2.</p>
+    <p>So <span class="m">f(x) = (x &minus; 2)(x &minus; 3)(x + 1)(x + 2)</span>, and the zeros are <b>2, 3, &minus;1, &minus;2</b>.</p>
+  </div>
+  <div class="work">
+    <p><b>When the last quadratic won't factor -- imaginary zeros:</b> <span class="m">f(x) = x<sup>4</sup> &minus; x<sup>2</sup> &minus; 12</span> (write it as <span class="m">x<sup>4</sup> + 0x<sup>3</sup> &minus; x<sup>2</sup> + 0x &minus; 12</span>). The calculator shows zeros at 2 and &minus;2.</p>
+    <p>Divide by 2 → <span class="m">1 &nbsp;2 &nbsp;3 &nbsp;6 | 0</span>; divide that by &minus;2 → <span class="m">1 &nbsp;0 &nbsp;3 | 0</span> → <span class="m">x<sup>2</sup> + 3 = 0</span></p>
+    <p><span class="m">x<sup>2</sup> = &minus;3</span> → <span class="m">x = ±&radic;&minus;3 = ±i&radic;3</span>. The zeros are <b>2, &minus;2, i&radic;3, &minus;i&radic;3</b> -- only 2 and &minus;2 show on the graph.</p>
+  </div>
+  <div class="work">
+    <p><b>Dividing by something like 2x &minus; 1 (12/2 notes) -- use the box:</b> <span class="m">(6x<sup>3</sup> + x<sup>2</sup> + 2x &minus; 2) ÷ (2x &minus; 1)</span>, then find all the zeros.</p>
+    <table style="width:auto">
+      <tr><th></th><th>3x<sup>2</sup></th><th>+2x</th><th>+2</th></tr>
+      <tr><th>2x</th><td>6x<sup>3</sup></td><td>4x<sup>2</sup></td><td>4x</td></tr>
+      <tr><th>&minus;1</th><td>&minus;3x<sup>2</sup></td><td>&minus;2x</td><td>&minus;2</td></tr>
+    </table>
+    <p>The &minus;2 matches → no remainder → 2x &minus; 1 is a factor. <span class="m">2x &minus; 1 = 0</span> → <b>x = <sup>1</sup>&frasl;<sub>2</sub></b>.</p>
+    <p>What's left, <span class="m">3x<sup>2</sup> + 2x + 2</span>, doesn't factor: the quadratic formula gives a negative under the square root, so the other two zeros are <b>imaginary</b>.</p>
+  </div>
+  <div class="note"><span class="lab">Count your zeros</span>In her notes the number of zeros matches the degree once you count repeats and imaginary ones: each quartic on 12/8 has 4 zeros, and her 12/4 cubic has "3 zeros". The same works above -- the two degree-4 examples have 4 zeros each, and the degree-3 example (dividing by 2x &minus; 1) has 3. A repeated factor such as <span class="m">(x + 1)<sup>2</sup></span> is a zero of multiplicity 2 -- it bounces.</div>
+
+  <h2 id="describe">10. Writing a full description of a graph</h2>
+  <p>Her 12/8 review asked for a written description with <b>all the key characteristics</b>: type of polynomial, <b>domain, range</b>, end behavior, turning points (relative max or min), zeros and their multiplicity, and what the multiplicity does to the graph. Plus increasing / decreasing and positive / negative intervals.</p>
+  <div class="work">
+    <p><b>Example:</b> <span class="m">f(x) = &minus;x<sup>4</sup> + 4x<sup>3</sup> &minus; 4x<sup>2</sup> = &minus;x<sup>2</sup>(x &minus; 2)<sup>2</sup></span></p>
+    <table>
+      <tr><th>Feature</th><th>Answer</th></tr>
+      <tr><td>Type</td><td>degree 4, quartic</td></tr>
+      <tr><td>End behavior</td><td>even, negative → both ends down: as x &rarr; &minus;&infin;, f(x) &rarr; &minus;&infin;; as x &rarr; &infin;, f(x) &rarr; &minus;&infin;</td></tr>
+      <tr><td>Zeros</td><td>x = 0, multiplicity 2 (bounce) · x = 2, multiplicity 2 (bounce)</td></tr>
+      <tr><td>Turning points</td><td>relative max (0, 0) · relative min (1, &minus;1) · relative max (2, 0)</td></tr>
+      <tr><td>Domain</td><td>all real numbers, (&minus;&infin;, &infin;)</td></tr>
+      <tr><td>Range</td><td>(&minus;&infin;, 0] -- both ends go down, so the range stops at the y of the highest max (here 0)</td></tr>
+      <tr><td>Increasing</td><td>(&minus;&infin;, 0) U (1, 2)</td></tr>
+      <tr><td>Decreasing</td><td>(0, 1) U (2, &infin;)</td></tr>
+      <tr><td>Positive</td><td>none</td></tr>
+      <tr><td>Negative</td><td>(&minus;&infin;, 0) U (0, 2) U (2, &infin;) -- it only touches the axis</td></tr>
+    </table>
+  </div>
+  <div class="note"><span class="lab">From class -- domain and range</span>Domain: all real numbers -- every example in her notes says D: R. Range depends on the ends: an <b>odd</b> degree goes to &minus;&infin; at one end and &infin; at the other, so its range is all real numbers. An even degree with both ends <b>down</b> has range (&minus;&infin;, <i>y of the highest max</i>] -- on 12/1 that was (&minus;&infin;, 3.124].</div>
+  <div class="note"><span class="lab">From class -- intervals</span>Mrs. Howard: <b>"x-values ONLY"</b>. Increasing / decreasing intervals start and end at the x-values of the turning points; positive / negative intervals start and end at the zeros. Read the turning points off the calculator and round the way the question says.</div>
+  <div class="note"><span class="lab">From class</span>A graph with no turning points (like x<sup>3</sup>): max none, min none, increasing (&minus;&infin;, &infin;), decreasing never.</div>
+
+  <h2 id="volume">11. The volume problem (12/7 notes)</h2>
+  <p>A box with no lid, made by cutting a square of side <b>x</b> out of each corner of a rectangle of cardboard and folding up the sides. Each side of the base loses <b>2x</b> (one square at each end), and the height is <b>x</b>. Volume = length × width × height.</p>
+  <div class="work">
+    <p><b>Example:</b> a 10 × 12 inch sheet.</p>
+    <p>a) <span class="m">V = (10 &minus; 2x)(12 &minus; 2x)x</span> (factored form)</p>
+    <p>b) Graph it on the calculator and find the relative maximum, rounded to the nearest hundredth: <b>(1.81, 96.77)</b></p>
+    <p>c) The <b>x-coordinate</b>: cutting a 1.81 × 1.81 inch square from each corner gives the biggest volume.</p>
+    <p>d) The <b>y-coordinate</b>: the biggest possible volume is 96.77 cubic inches (in<sup>3</sup>).</p>
+  </div>
+  <div class="aid"><span class="lab">Picture this</span>Cut too little and the box is flat; cut too much and the base disappears. The relative max is the sweet spot in between -- that's why only the hump between x = 0 and x = 5 matters here (at x = 5 the 10-inch side is all cut away).</div>
+
   <h2 id="practice">Practice (new numbers -- answers hidden)</h2>
-  <div id="practice"></div>
+  <div id="practice-list"></div>
   <p class="tagline">For practice 12, use this graph of <span class="m">p(x) = &minus;x<sup>3</sup> + 3x<sup>2</sup></span>:</p>
   <svg class="graph" id="g2" width="420" height="300" viewBox="0 0 420 300" role="img" aria-label="graph of p(x) = negative x cubed plus 3 x squared"></svg>
 
   <div class="note"><span class="lab">Also in your 11/30 notes</span>Two factoring problems where the x<sup>2</sup> term has a number in front (not worked in class -- a Unit 3 skill). If those come up, review your Unit 3 notes.</div>
 
-  <div class="box"><b class="t">Not on this page yet</b> -- anything Mrs. Howard teaches between 12/1 and the 12/8 test, and the format of the quiz and test. Check your class notes and ask her if there's a review sheet.</div>
+  <div class="box"><b class="t">Not on this page</b> -- your paper Unit Review (it isn't online) and the format of the test. Work the Unit Review and your quiz corrections alongside this page.</div>
 
-  <div class="footer">Built from Mrs. Howard's Unit 4 class notes (11/17, 11/18, 11/20, 11/30), in our own words, on new examples.</div>
+  <div class="footer">Built from Mrs. Howard's Unit 4 class notes (11/17 through 12/8), in our own words, on new examples.</div>
 </div>
 
 <script>
@@ -243,10 +350,30 @@ var PRACTICE = [
   ["Divide: <span class='m'>(x<sup>3</sup> &minus; 2x<sup>2</sup> &minus; 9x + 14) ÷ (x &minus; 3)</span>. Is x &minus; 3 a factor?",
    "The box makes x<sup>3</sup> &minus; 2x<sup>2</sup> &minus; 9x + 18 from top x<sup>2</sup> + x &minus; 6, so 14 &minus; 18 = &minus;4 is left: x<sup>2</sup> + x &minus; 6 &minus; <sup>4</sup>&frasl;<sub>x &minus; 3</sub> (a negative remainder is written with a minus). A remainder → x &minus; 3 is NOT a factor, x = 3 is NOT a solution."],
   ["From the graph of <span class='m'>p(x) = &minus;x<sup>3</sup> + 3x<sup>2</sup></span> below: the zeros (bounce or cross?), the turning points, increasing and decreasing intervals, positive and negative intervals, relative max and min.",
-   "Zeros: 0 (bounces -- p(x) = &minus;x<sup>2</sup>(x &minus; 3), mult 2) and 3 (crosses). Turning points (0, 0) and (2, 4). Increasing (0, 2) · decreasing (&minus;&infin;, 0) U (2, &infin;). Positive (&minus;&infin;, 0) U (0, 3) · negative (3, &infin;). Relative min (0, 0) · relative max (2, 4)."]
+   "Zeros: 0 (bounces -- p(x) = &minus;x<sup>2</sup>(x &minus; 3), mult 2) and 3 (crosses). Turning points (0, 0) and (2, 4). Increasing (0, 2) · decreasing (&minus;&infin;, 0) U (2, &infin;). Positive (&minus;&infin;, 0) U (0, 3) · negative (3, &infin;). Relative min (0, 0) · relative max (2, 4)."],
+  ["Long division: <span class='m'>(x<sup>3</sup> + 2x<sup>2</sup> &minus; 5x + 9) ÷ (x &minus; 2)</span>",
+   "x<sup>2</sup> + 4x + 3 + <sup>15</sup>&frasl;<sub>x &minus; 2</sub>. (Check it with synthetic: 2 | 1 2 &minus;5 9 → 1 4 3 | 15.) A remainder → x &minus; 2 is not a factor."],
+  ["Synthetic division: <span class='m'>(2x<sup>3</sup> &minus; 7x<sup>2</sup> + 4x + 5) ÷ (x &minus; 1)</span>. Is x = 1 a zero?",
+   "1 | 2 &minus;7 4 5 → 2 &minus;5 &minus;1 | 4 → 2x<sup>2</sup> &minus; 5x &minus; 1 + <sup>4</sup>&frasl;<sub>x &minus; 1</sub>. Remainder 4, not 0 → x = 1 is NOT a zero."],
+  ["Synthetic division (watch the missing terms): <span class='m'>(x<sup>4</sup> &minus; 10x<sup>2</sup> + 9) ÷ (x &minus; 3)</span>",
+   "Write 1 0 &minus;10 0 9. 3 | 1 0 &minus;10 0 9 → 1 3 &minus;1 &minus;3 | 0 → x<sup>3</sup> + 3x<sup>2</sup> &minus; x &minus; 3, remainder 0 → x &minus; 3 is a factor."],
+  ["x = 4 is a zero of <span class='m'>f(x) = x<sup>3</sup> &minus; 3x<sup>2</sup> &minus; 6x + 8</span>. Find all the zeros.",
+   "4 | 1 &minus;3 &minus;6 8 → 1 1 &minus;2 | 0 → x<sup>2</sup> + x &minus; 2 = (x + 2)(x &minus; 1). Zeros: 4, &minus;2, 1. f(x) = (x &minus; 4)(x + 2)(x &minus; 1)."],
+  ["x = 2 is a zero of <span class='m'>f(x) = x<sup>3</sup> &minus; x<sup>2</sup> &minus; 8x + 12</span>. Find all the zeros with their multiplicity. Bounce or cross?",
+   "2 | 1 &minus;1 &minus;8 12 → 1 1 &minus;6 | 0 → x<sup>2</sup> + x &minus; 6 = (x + 3)(x &minus; 2). So f(x) = (x &minus; 2)<sup>2</sup>(x + 3): x = 2, multiplicity 2 (bounce); x = &minus;3, multiplicity 1 (cross)."],
+  ["The calculator shows zeros at 2 and &minus;2 for <span class='m'>f(x) = x<sup>4</sup> &minus; 11x<sup>2</sup> + 28</span>. Divide down to a quadratic and find all four zeros.",
+   "Write 1 0 &minus;11 0 28. Divide by 2 → 1 2 &minus;7 &minus;14 | 0; divide that by &minus;2 → 1 0 &minus;7 | 0 → x<sup>2</sup> &minus; 7 = 0 → x<sup>2</sup> = 7 → x = ±&radic;7. Zeros: 2, &minus;2, &radic;7, &minus;&radic;7 (&radic;7 is about 2.65 -- those two show on the graph too, just not at whole numbers)."],
+  ["Divide <span class='m'>(3x<sup>3</sup> &minus; 5x<sup>2</sup> + 8x &minus; 4) ÷ (3x &minus; 2)</span> with the box. Is 3x &minus; 2 a factor? Find the real zero.",
+   "Box rows 3x | &minus;2, top x<sup>2</sup> &minus; x + 2: cells 3x<sup>3</sup>, &minus;3x<sup>2</sup>, 6x / &minus;2x<sup>2</sup>, 2x, &minus;4. The &minus;4 matches → no remainder → a factor. 3x &minus; 2 = 0 → x = <sup>2</sup>&frasl;<sub>3</sub>. x<sup>2</sup> &minus; x + 2 doesn't factor (the quadratic formula gives a negative under the root) → the other two zeros are imaginary."],
+  ["Write a full description of <span class='m'>g(x) = x<sup>3</sup> &minus; 3x<sup>2</sup> = x<sup>2</sup>(x &minus; 3)</span>: type, domain, range, end behavior, zeros + multiplicity, turning points, increasing / decreasing, positive / negative.",
+   "Cubic (degree 3). Domain and range: all real numbers. Odd, positive → as x &rarr; &minus;&infin;, g(x) &rarr; &minus;&infin;; as x &rarr; &infin;, g(x) &rarr; &infin;. Zeros: 0, mult 2 (bounce); 3, mult 1 (cross). Relative max (0, 0), relative min (2, &minus;4). Increasing (&minus;&infin;, 0) U (2, &infin;); decreasing (0, 2). Positive (3, &infin;); negative (&minus;&infin;, 0) U (0, 3)."],
+  ["An open box is made from an 8 × 15 inch sheet by cutting an x by x square from each corner. (a) Write V in factored form. (b) Find the relative max to the nearest hundredth. (c) What do its x and y mean?",
+   "(a) V = (8 &minus; 2x)(15 &minus; 2x)x. (b) (1.67, 90.74). (c) Cutting a 1.67 × 1.67 inch square from each corner gives the biggest volume, 90.74 cubic inches."],
+  ["Multiply with a box: <span class='m'>(x<sup>3</sup> &minus; 3x<sup>2</sup> + 2x &minus; 5)(x + 2)</span>",
+   "x<sup>3</sup>, &minus;3x<sup>2</sup>, 2x, &minus;5 across the top; x and +2 down the side. Cells: x<sup>4</sup>, &minus;3x<sup>3</sup>, 2x<sup>2</sup>, &minus;5x / 2x<sup>3</sup>, &minus;6x<sup>2</sup>, 4x, &minus;10. Add the diagonals → x<sup>4</sup> &minus; x<sup>3</sup> &minus; 4x<sup>2</sup> &minus; x &minus; 10."]
 ];
 (function(){
-  var box=document.getElementById("practice");
+  var box=document.getElementById("practice-list");
   PRACTICE.forEach(function(p,i){
     var d=document.createElement("div"); d.className="q";
     d.innerHTML='<span class="n">'+(i+1)+'.</span>'+p[0]+'<br><button>Show answer</button><div class="ans">'+p[1]+'</div>';

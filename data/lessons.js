@@ -52,12 +52,12 @@ window.STUDY_HUB = {
               tags: ["polynomials", "dividing", "box method", "long division", "quiz prep"]
             },
             {
-              title: "Unit 4 Polynomials — Quiz & Test Prep",
-              topic: "Everything from Mrs. Howard's Unit 4 notes so far: end behavior, zeros and multiplicity, reading a graph, solving, dividing with the box",
+              title: "Unit 4 Polynomials — Test Prep",
+              topic: "All of Mrs. Howard's Unit 4 notes through her 12/7 and 12/8 review: graphs, zeros, all three ways to divide, finding all zeros, describing a graph, the volume problem",
               file: "lessons/algebra-2-unit-4-polynomials-prep.html",
-              date: "2026-11-30",
-              summary: "For the Wed 12/2 quiz and the Tue 12/8 unit test. Vocabulary, end behavior (odd → opposite, even → same), zeros from factored form with bounce or cross, turning points, increasing/decreasing and positive/negative intervals off a graph, solving by factoring, and multiplying and dividing with the box (remainders too). Worked examples on new numbers, then 12 practice problems with hidden answers.",
-              tags: ["polynomials", "end behavior", "multiplicity", "test prep"]
+              date: "2026-12-08",
+              summary: "For the Wed 12/9 unit test. Vocabulary, end behavior, zeros and multiplicity, turning points and intervals, solving by factoring, the box, long division and synthetic division (missing terms too), using known zeros to find all the zeros (imaginary ones included), a full written description of a graph, and the box-volume problem. Worked examples on new numbers, then 21 practice problems with hidden answers.",
+              tags: ["polynomials", "synthetic division", "zeros", "test prep"]
             }
           ]
         },
