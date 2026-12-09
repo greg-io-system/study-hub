@@ -190,16 +190,24 @@ window.STUDY_HUB = {
       blurb: "The story behind the chapters — causes, people, and why it mattered, not just dates to memorize.",
       weeks: [
         {
-          range: "Nov 30 – Dec 4",
-          theme: "Empires presentations · open-note quiz",
+          range: "Dec 14 – Dec 18",
+          theme: "Unit 3 Test/Exam · all multiple choice, no notes",
           lessons: [
             {
-              title: "Empires Open-Note Quiz Prep",
-              topic: "For the open-note quiz around Dec 4, built from the posted presentation decks",
+              title: "Unit 3 Exam Prep",
+              topic: "Commerce & Culture (the trade roads), Medieval Europe, and OpenStax 12.3 (Sogdiana, Korea, Japan)",
+              file: "lessons/world-history-unit-3-exam-prep.html",
+              date: "2026-12-08",
+              summary: "For the Unit 3 Test/Exam on Dec 16/17 (all multiple choice, no notes). Mr. Angelopulos's trade-roads notes with a four-road comparison table, his Medieval Europe notes (feudalism, the Church and the Crusades, Byzantium, the High Middle Ages, the Black Death), and the 12.3 reading he named. Practice: OpenStax's own 12.3 questions plus questions on his slides. He hasn't posted a study guide, so the scope is a best reading of what he taught.",
+              tags: ["exam prep", "trade", "medieval Europe", "OpenStax 12.3"]
+            },
+            {
+              title: "Empires Prep — all seven presentations",
+              topic: "All seven Empires decks by SPICE theme, for the no-notes Unit 3 exam",
               file: "lessons/empires-open-note-quiz-prep.html",
-              date: "2026-11-29",
-              summary: "For Mr. Angelopulos's open-note quiz on the Empires presentations (\"roughly around December 4\"): a plan for open-note notes, the three decks posted so far (Byzantine, Islamic Caliphates, Mongol) by SPICE theme, a side-by-side table, what to listen for in Tuesday's talks (the other five empires' must-haves, with a notes template), and 18 practice questions. The remaining decks get added after every group has presented.",
-              tags: ["quiz prep", "empires", "SPICE"]
+              date: "2026-12-08",
+              summary: "The seven student presentations (Byzantine, Islamic Caliphates, Mongol, West African, Aztec, Inca, Song China), each by rise, reign and fall and the five SPICE themes, with \"check this\" notes where a deck missed one of his must-haves, two side-by-side tables, and 30 practice questions to do from memory.",
+              tags: ["exam prep", "empires", "SPICE"]
             }
           ]
         },

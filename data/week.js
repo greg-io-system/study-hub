@@ -24,6 +24,7 @@
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
   updated: "2026-12-08",
+  /* 2026-12-08 Tue night: WH Unit 3 exam row gets its help chip (Unit 3 exam prep + Empires Prep, both traced 12/8; GH-21, GH-22) */
   /* 2026-12-08 Tue night: Anatomy Wed 12/16 Nervous System Exam row gets its help chip (Unit 5 exam prep, traced 12/8; GH-20) */
   /* 2026-12-08 Tue evening: Algebra Unit 4 test rescheduled to Wed 12/9 (Greg); row moved, points to the 12/7 + 12/8 review notes; ask list keeps only the Unit Review photo */
   /* 2026-12-08 Tue after school: Anatomy NEW Calendar -- NERVOUS SYSTEM EXAM moves Fri 12/11 -> Wed 12/16 (finals day; the separate final cell is gone), Hyperdoc due Mon 12/14, Phineas Gage case study due Tue 12/15; WH Black Death Intro Paragraph (100 pts) due tonight; English For Thursday (Douglass, two paragraphs, labeled sentence types); Psych Erikson self-reflection + a sem 1 review Quizlet; French presents Fri 12/11 (confirmed); Algebra 12-7 + 12-8 review notes; ask list: Anatomy exam/final question, Algebra test-date question, French presentation question answered */
@@ -196,7 +197,9 @@ window.STUDY_WEEK = {
     {
       day: "Wed", date: "2026-12-16",
       subject: "world-history", subjectName: "World History",
-      what: "World History UNIT 3 EXAM, Dec 16 or 17 (World History is period 3, so likely Wednesday): all multiple choice, no notes. Read OpenStax 12.3 (Border States: Sogdiana, Korea, and Japan) before it."
+      what: "World History UNIT 3 EXAM, Dec 16 or 17 (World History is period 3, so likely Wednesday): all multiple choice, no notes. Read OpenStax 12.3 (Border States: Sogdiana, Korea, and Japan) before it. Two prep pages: the trade roads, Medieval Europe and 12.3 (the chip), and Empires Prep for all seven presentations (linked from it).",
+      help: "Unit 3 exam prep (+ Empires Prep)",
+      helpFile: "lessons/world-history-unit-3-exam-prep.html"
     },
     {
       day: "Thu", date: "2026-12-17",
