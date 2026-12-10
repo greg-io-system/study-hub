@@ -24,6 +24,7 @@
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
   updated: "2026-12-09",
+  /* 2026-12-09 Wed evening: WH End of Semester Update (via Greg) -- Sun 12/13 rewrite row adds the reflection assignment and the Unit 3 work deadline */
   /* 2026-12-09 Wed after school: WH Unit 3 Exam Study Guide posted (25 MC: ~20 comprehension, 5 synthesis; trade roads, SPICE of seven empires/regions, OpenStax 12.3) -- exam row says so; Anatomy Brain Dissection is now a Classroom item (40 pts, due Fri 12/11) + a Nervous System Quizlet for the exam; ask list drops the WH scope question (answered) and the Algebra Unit Review photo (test was today) */
   /* 2026-12-08 Tue night: WH Unit 3 exam row gets its help chip (Unit 3 exam prep + Empires Prep, both traced 12/8; GH-21, GH-22) */
   /* 2026-12-08 Tue night: Anatomy Wed 12/16 Nervous System Exam row gets its help chip (Unit 5 exam prep, traced 12/8; GH-20) */
@@ -173,7 +174,7 @@ window.STUDY_WEEK = {
     {
       day: "Sun", date: "2026-12-13",
       subject: "world-history", subjectName: "World History",
-      what: "OPTIONAL: \"Aztecs DBQ Rewrite\" due 11:59 PM. Rewrite your Aztecs DBQ using the handout in your copy of the assignment, for up to half credit back on your original essay. No late rewrites."
+      what: "OPTIONAL: \"Aztecs DBQ Rewrite\" due 11:59 PM. Rewrite your Aztecs DBQ using the handout in your copy of the assignment, for up to half credit back on your original essay. Mr. Angelopulos's End of Semester Update: do BOTH the rewrite and the reflection assignment in Google Classroom. No late rewrites. Sunday 11:59 PM is also his last day to accept any Unit 3 work."
     }
   ],
   nextLabel: "Dec 14 – Dec 18 (finals)",
