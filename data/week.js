@@ -24,6 +24,7 @@
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
   updated: "2026-12-09",
+  /* 2026-12-09 Wed night: Kelly's hub answers -- PSYCH UNIT 3 (DEVELOPMENT) TEST Fri 12/11; ALGEBRA 2 FINAL EXAM Wed 12/16 (topics not yet known); Anatomy exam is multiple choice; not going on the jail trip; Sock Baby done; WH reading kept by her. Ask list narrowed to what's still unknown */
   /* 2026-12-09 Wed evening: WH End of Semester Update (via Greg) -- Sun 12/13 rewrite row adds the reflection assignment and the Unit 3 work deadline */
   /* 2026-12-09 Wed after school: WH Unit 3 Exam Study Guide posted (25 MC: ~20 comprehension, 5 synthesis; trade roads, SPICE of seven empires/regions, OpenStax 12.3) -- exam row says so; Anatomy Brain Dissection is now a Classroom item (40 pts, due Fri 12/11) + a Nervous System Quizlet for the exam; ask list drops the WH scope question (answered) and the Algebra Unit Review photo (test was today) */
   /* 2026-12-08 Tue night: WH Unit 3 exam row gets its help chip (Unit 3 exam prep + Empires Prep, both traced 12/8; GH-21, GH-22) */
@@ -164,6 +165,11 @@ window.STUDY_WEEK = {
     {
       day: "Fri", date: "2026-12-11",
       subject: "ap-psychology", subjectName: "AP Psychology",
+      what: "AP PSYCH UNIT 3 TEST (Development) -- Friday, from your hub answer. Format: not known yet. Study from Mrs. Aschwanden's \"Development and Learning Study Materials\" (Classwork, Study Materials) and her Quizlets; finishing the AP Classroom Unit 3 Progress Check before 11:30 PM Thursday gives 3 points back on this test."
+    },
+    {
+      day: "Fri", date: "2026-12-11",
+      subject: "ap-psychology", subjectName: "AP Psychology",
       what: "Sock Baby Project due (35 points). Carry your sock baby everywhere (safe, open carrier; Mrs. Aschwanden checks daily; log any babysitting), and fill in your copy of the 47-slide Baby Project deck: reflexes, motor development, Piaget and Erikson stage by stage, toys, parenting styles and attachment -- each slide names its AMSCO pages."
     },
     {
@@ -192,7 +198,7 @@ window.STUDY_WEEK = {
     {
       day: "Wed", date: "2026-12-16",
       subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "NERVOUS SYSTEM EXAM (moved here from Fri 12/11 on Mrs. Kalec's NEW Calendar; finals today = Blocks 1-4). The \"Exam Review\" she posted 12/3 (the Unit 5 Exam Review doc: 23 things to know, from neurons and neurotransmitters to the brain, cranial nerves, glial cells, concussions and disorders) is your checklist -- the prep page walks it bullet by bullet. New in Classroom 12/9: a \"Nervous System Quizlet\" from Mrs. Kalec for practice.",
+      what: "NERVOUS SYSTEM EXAM (moved here from Fri 12/11 on Mrs. Kalec's NEW Calendar; finals today = Blocks 1-4). Multiple choice (your hub answer). The \"Exam Review\" she posted 12/3 (the Unit 5 Exam Review doc: 23 things to know, from neurons and neurotransmitters to the brain, cranial nerves, glial cells, concussions and disorders) is your checklist -- the prep page walks it bullet by bullet. New in Classroom 12/9: a \"Nervous System Quizlet\" from Mrs. Kalec for practice.",
       help: "Unit 5 exam prep: every review bullet + practice quiz",
       helpFile: "lessons/hap-unit-5-nervous-system-exam-prep.html"
     },
@@ -202,6 +208,11 @@ window.STUDY_WEEK = {
       what: "World History UNIT 3 EXAM, Dec 16 or 17 (World History is period 3, so likely Wednesday): all multiple choice, no notes. STUDY GUIDE POSTED 12/9 (\"Unit 3 Study Guide\" in Classroom): 25 multiple-choice questions, about 20 comprehension and 5 synthesis. Know: cause and effect of trade and how the trade routes compare; what trade was like on the Silk Roads, the Sea Roads and the Sand Roads; SPICE for West Africa, Aztec, Inca, Mongol, Song China, Byzantine and Medieval Europe; and OpenStax 12.3 (Border States: Sogdiana, Korea, and Japan). Two prep pages: the trade roads, Medieval Europe and 12.3 (the chip), and Empires Prep for all seven presentations (linked from it).",
       help: "Unit 3 exam prep (+ Empires Prep)",
       helpFile: "lessons/world-history-unit-3-exam-prep.html"
+    },
+    {
+      day: "Wed", date: "2026-12-16",
+      subject: "algebra-2", subjectName: "Algebra 2",
+      what: "ALGEBRA 2 FINAL EXAM -- Wednesday (your hub answer; Algebra is period 4, finals Blocks 1-4). Topics and any review packet: not known yet -- tell us when Mrs. Howard says."
     },
     {
       day: "Thu", date: "2026-12-17",
@@ -214,13 +225,10 @@ window.STUDY_WEEK = {
     { date: "2027-04-14", subjectName: "SAT + AP", what: "School-day SAT ~Apr 14; AP World May 6, English Lang May 12, Psych May 14" }
   ],
   ask: [
-    { q: "Mrs. Aschwanden posted meeting times for the field trip to the jail. Are you going, and what day is it?", subject: "ap-psychology", subjectName: "AP Psychology" },
-    { q: "Mrs. Aschwanden posted \"Development and Learning Study Materials\". When is the Development (and Learning) test, and is it multiple choice, an AAQ, or both?", subject: "ap-psychology", subjectName: "AP Psychology" },
-    { q: "Sock Baby Project (due Fri Dec 11): when do you start carrying the baby -- and are the 7 \"days\" one per school day?", subject: "ap-psychology", subjectName: "AP Psychology" },
-    { q: "Anatomy: the NEW Calendar puts the Nervous System Exam on Wed Dec 16 -- is that also your semester final, or is there a separate final? Is it multiple choice, labeling, FRQs, or a mix?", subject: "human-anatomy", subjectName: "Human Anatomy" },
-    { q: "World History Common Assessment (Fri Dec 11): what is the one reading he handed out? Could you photograph it?", subject: "world-history", subjectName: "World History" },
-    { q: "Algebra 2 final: what units does it cover, and is there a review packet?", subject: "algebra-2", subjectName: "Algebra 2" },
-    { q: "AP Psych: the Unit 3 Progress Check gives \"3 points back on the test\" -- when is the Unit 3 (Development) test? And the final -- what does it cover?", subject: "ap-psychology", subjectName: "AP Psychology" },
+    { q: "Psych test Friday: is it multiple choice, an AAQ, or both? Does it cover Learning too, or just Development?", subject: "ap-psychology", subjectName: "AP Psychology" },
+    { q: "Anatomy: is Wednesday's Nervous System Exam also your semester final, or is there a separate final?", subject: "human-anatomy", subjectName: "Human Anatomy" },
+    { q: "Algebra 2 final (Wednesday): once Mrs. Howard says, which units does it cover, and is there a review packet?", subject: "algebra-2", subjectName: "Algebra 2" },
+    { q: "AP Psych final: when is it, and what does it cover?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "AP English: Mr. Evans keeps pointing to an upcoming writing (\"keep this in mind\"). When is it, and is it the final?", subject: "ap-english", subjectName: "AP English" },
     { q: "French final: when is it, and is it written, oral, or both?", subject: "ap-french", subjectName: "Français" }
   ]
