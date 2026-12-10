@@ -24,6 +24,7 @@
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
   updated: "2026-12-09",
+  /* 2026-12-09 Wed late: Fri 12/11 Psych Unit 3 test row gets its help chip (Development test prep, traced 12/9; GH-28) */
   /* 2026-12-09 Wed night: Kelly's hub answers -- PSYCH UNIT 3 (DEVELOPMENT) TEST Fri 12/11; ALGEBRA 2 FINAL EXAM Wed 12/16 (topics not yet known); Anatomy exam is multiple choice; not going on the jail trip; Sock Baby done; WH reading kept by her. Ask list narrowed to what's still unknown */
   /* 2026-12-09 Wed evening: WH End of Semester Update (via Greg) -- Sun 12/13 rewrite row adds the reflection assignment and the Unit 3 work deadline */
   /* 2026-12-09 Wed after school: WH Unit 3 Exam Study Guide posted (25 MC: ~20 comprehension, 5 synthesis; trade roads, SPICE of seven empires/regions, OpenStax 12.3) -- exam row says so; Anatomy Brain Dissection is now a Classroom item (40 pts, due Fri 12/11) + a Nervous System Quizlet for the exam; ask list drops the WH scope question (answered) and the Algebra Unit Review photo (test was today) */
@@ -165,7 +166,9 @@ window.STUDY_WEEK = {
     {
       day: "Fri", date: "2026-12-11",
       subject: "ap-psychology", subjectName: "AP Psychology",
-      what: "AP PSYCH UNIT 3 TEST (Development) -- Friday, from your hub answer. Format: not known yet. Study from Mrs. Aschwanden's \"Development and Learning Study Materials\" (Classwork, Study Materials) and her Quizlets; finishing the AP Classroom Unit 3 Progress Check before 11:30 PM Thursday gives 3 points back on this test."
+      what: "AP PSYCH UNIT 3 TEST (Development) -- Friday, from your hub answer. Format: not known yet. Study from Mrs. Aschwanden's \"Development and Learning Study Materials\" (Classwork, Study Materials) and her Quizlets; finishing the AP Classroom Unit 3 Progress Check before 11:30 PM Thursday gives 3 points back on this test.",
+      help: "Development test prep: every checklist term + practice quiz",
+      helpFile: "lessons/development-test-prep.html"
     },
     {
       day: "Fri", date: "2026-12-11",

@@ -701,6 +701,20 @@ window.STUDY_HUB = {
       blurb: "Why people think and act the way they do — the approaches, the research methods, and the big ideas behind them.",
       weeks: [
         {
+          range: "Dec 7 – Dec 11",
+          theme: "Unit 3 · Development",
+          lessons: [
+            {
+              title: "Development Test Prep",
+              topic: "Every term on Mrs. Aschwanden's Development vocab checklist, plus a practice quiz",
+              file: "lessons/development-test-prep.html",
+              date: "2026-12-09",
+              summary: "For the Fri Dec 11 test. Built on her study guide, vocab checklist and slides: themes and research methods, prenatal and infant development, puberty to old age, sex and gender, Piaget's stages, Vygotsky, language, Bronfenbrenner, parenting styles, temperament and attachment, Erikson's eight stages, and adolescent identity. Then 20 practice questions, click to reveal.",
+              tags: ["test prep", "development", "piaget", "erikson"]
+            }
+          ]
+        },
+        {
           range: "Nov 16 – Nov 20",
           theme: "Unit 2 · Cognition",
           lessons: [
