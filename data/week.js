@@ -247,8 +247,8 @@ window.STUDY_WEEK = {
       day: "Wed", date: "2026-12-16",
       subject: "algebra-2", subjectName: "Algebra 2",
       what: "ALGEBRA 2 MULTIPLE CHOICE FINAL EXAM -- on your scheduled block day (Algebra is period 4, finals Blocks 1-4 today; Mrs. Howard's Friday post). The free-response part is Tuesday. Practice: \"Fall Final MC Alg PRACTICE TEST\" in the review materials folder -- take it like a real test, check it with its Answer Section, then use Part 2 of the prep page for the ones you missed.",
-      help: "Fall Final prep: Part 2, every MC question type",
-      helpFile: "lessons/algebra-2-fall-final-prep.html#mc"
+      help: "Fall Final prep (Part 2: every MC question type)",
+      helpFile: "lessons/algebra-2-fall-final-prep.html"
     },
     {
       day: "Thu", date: "2026-12-17",
