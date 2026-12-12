@@ -23,7 +23,8 @@
    Tone rule: forward-looking help only. No "missing"/"late" items ever --
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
-  updated: "2026-12-11",
+  updated: "2026-12-12",
+  /* 2026-12-12 Sat: Algebra FRQ final row adds Mrs. Howard's new "12-11 Notes Final Review" (Unit 4 Class Notes folder, posted Sat 12:50 PM); nothing else new in any source; ask list unchanged (no answers) */
   /* 2026-12-11 Fri evening: Algebra 2 Tue 12/15 FRQ final + Wed 12/16 MC final rows get their help chip (Fall Final prep, traced 12/11; GH-29) */
   /* 2026-12-11 Fri after school: ALGEBRA 2 FINAL is two parts -- FREE RESPONSE FINAL Tue 12/15 + MULTIPLE CHOICE FINAL on the Wed 12/16 block day, review materials folder posted; Anatomy Hyperdoc now due Sun 12/13 (Classroom) and Mrs. Kalec calls the 12/16 exam the "end-of-unit final"; WH Common Assessment form due tonight + "European International Trade & Bubonic Plague" due Sun 12/13; English For Monday (12/14) "On Morality"; finals start 8:45 AM (school calendar); ask list drops the answered Psych test, Anatomy final and Algebra final questions */
   /* 2026-12-09 Wed late: Fri 12/11 Psych Unit 3 test row gets its help chip (Development test prep, traced 12/9; GH-28) */
@@ -220,7 +221,7 @@ window.STUDY_WEEK = {
     {
       day: "Tue", date: "2026-12-15",
       subject: "algebra-2", subjectName: "Algebra 2",
-      what: "ALGEBRA 2 FREE RESPONSE FINAL EXAM -- Tuesday 12/15 (Mrs. Howard, \"Free Response and Multiple Choice Final Exam Practice\", posted Friday). Review materials are in the Drive folder linked from that assignment: \"A2: FRQ Fall Final Review\" (with a KEY) and \"Fall Final MC Alg PRACTICE TEST\". The practice assignment is worth 100 points. The prep page below walks your FRQ review sheet problem by problem with new numbers -- do your real sheet yourself and check it with the KEY.",
+      what: "ALGEBRA 2 FREE RESPONSE FINAL EXAM -- Tuesday 12/15 (Mrs. Howard, \"Free Response and Multiple Choice Final Exam Practice\", posted Friday). Review materials are in the Drive folder linked from that assignment: \"A2: FRQ Fall Final Review\" (with a KEY) and \"Fall Final MC Alg PRACTICE TEST\". The practice assignment is worth 100 points. NEW Saturday: Mrs. Howard's \"12-11 Notes Final Review\" in the stream's \"Unit 4 Class Notes\" folder -- her own final review, so work through it too. The prep page below walks your FRQ review sheet problem by problem with new numbers -- do your real sheet yourself and check it with the KEY.",
       help: "Fall Final prep: FRQ review problem by problem + MC",
       helpFile: "lessons/algebra-2-fall-final-prep.html"
     },
