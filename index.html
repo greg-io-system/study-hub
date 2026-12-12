@@ -317,7 +317,6 @@
 
     renderDaily();
     renderWeek();
-    renderAsk();
     renderHowTo();
 
     var grid=el("div","classgrid");
@@ -356,6 +355,8 @@
     app.appendChild(grid);
 
     if(!subjects.length){ app.appendChild(el("div","empty","Classes will show up here as they're added.")); }
+
+    renderAsk(); /* below the class cards (Greg 12/12: too big a gap between the week panel and the classes) */
 
     var foot=el("div","footer"); foot.innerHTML="Made for you &middot; ad-free &middot; bookmark this page";
     app.appendChild(foot);
