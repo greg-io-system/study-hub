@@ -23,7 +23,8 @@
    Tone rule: forward-looking help only. No "missing"/"late" items ever --
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
-  updated: "2026-12-09",
+  updated: "2026-12-11",
+  /* 2026-12-11 Fri after school: ALGEBRA 2 FINAL is two parts -- FREE RESPONSE FINAL Tue 12/15 + MULTIPLE CHOICE FINAL on the Wed 12/16 block day, review materials folder posted; Anatomy Hyperdoc now due Sun 12/13 (Classroom) and Mrs. Kalec calls the 12/16 exam the "end-of-unit final"; WH Common Assessment form due tonight + "European International Trade & Bubonic Plague" due Sun 12/13; English For Monday (12/14) "On Morality"; finals start 8:45 AM (school calendar); ask list drops the answered Psych test, Anatomy final and Algebra final questions */
   /* 2026-12-09 Wed late: Fri 12/11 Psych Unit 3 test row gets its help chip (Development test prep, traced 12/9; GH-28) */
   /* 2026-12-09 Wed night: Kelly's hub answers -- PSYCH UNIT 3 (DEVELOPMENT) TEST Fri 12/11; ALGEBRA 2 FINAL EXAM Wed 12/16 (topics not yet known); Anatomy exam is multiple choice; not going on the jail trip; Sock Baby done; WH reading kept by her. Ask list narrowed to what's still unknown */
   /* 2026-12-09 Wed evening: WH End of Semester Update (via Greg) -- Sun 12/13 rewrite row adds the reflection assignment and the Unit 3 work deadline */
@@ -156,7 +157,7 @@ window.STUDY_WEEK = {
     {
       day: "Fri", date: "2026-12-11",
       subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "Peripheral Nervous System Hyperdoc in class (now due Mon 12/14); Brain Dissection due (40 points, your group's copy of the Sheep Brain Dissection doc). The Nervous System Exam is NO LONGER today -- Mrs. Kalec's NEW Calendar (posted Tuesday) moves it to Wed 12/16."
+      what: "Peripheral Nervous System Hyperdoc in class (sub day; in Classroom now due SUN 12/13, 11:59 PM); Brain Dissection due (40 points, your group's copy of the Sheep Brain Dissection doc). The Nervous System Exam is NO LONGER today -- Mrs. Kalec's NEW Calendar (posted Tuesday) moves it to Wed 12/16."
     },
     {
       day: "Fri", date: "2026-12-11",
@@ -181,9 +182,24 @@ window.STUDY_WEEK = {
       what: "COMMON ASSESSMENT (reading comprehension), open note, from the one reading Mr. Angelopulos handed out -- don't lose it. As you read it, highlight the main argument (at the beginning and the end), the significant details and the sources used as evidence; for the primary source, think about how it fits or pushes back on the secondary source. ALSO DUE at the start of class: the Unit 2 Test recovery assignment (\"Extra Credit/Recovery Assignment\" in Classroom) -- 10 questions, HANDWRITTEN in your own words, using only the reading linked in the document; synthesis, analysis and evidence from the text, not just recall. Worth up to 50% back on your Unit 2 test. No late work."
     },
     {
+      day: "Fri", date: "2026-12-11",
+      subject: "world-history", subjectName: "World History",
+      what: "\"Common Assessment/Source Analysis - Medieval Europe\" due TONIGHT, 11:59 PM (10 points, a Google Form in Classroom, posted Thursday)."
+    },
+    {
       day: "Sun", date: "2026-12-13",
       subject: "world-history", subjectName: "World History",
       what: "OPTIONAL: \"Aztecs DBQ Rewrite\" due 11:59 PM. Rewrite your Aztecs DBQ using the handout in your copy of the assignment, for up to half credit back on your original essay. Mr. Angelopulos's End of Semester Update: do BOTH the rewrite and the reflection assignment in Google Classroom. No late rewrites. Sunday 11:59 PM is also his last day to accept any Unit 3 work."
+    },
+    {
+      day: "Sun", date: "2026-12-13",
+      subject: "world-history", subjectName: "World History",
+      what: "\"European International Trade & Bubonic Plague\" due 11:59 PM (10 points, posted Friday 10:13 AM): your work goes in your own copy of the Doc attached in Classroom."
+    },
+    {
+      day: "Sun", date: "2026-12-13",
+      subject: "human-anatomy", subjectName: "Human Anatomy",
+      what: "\"Peripheral Nervous System Hyperdoc\" due 11:59 PM (25 points; your copy is \"Peripheral Nervous System and Pain\" in Classroom). Classroom says Sunday; the calendar said Mon 12/14. It covers two Exam Review topics -- sympathetic vs. parasympathetic, and pain -- so it doubles as exam study."
     }
   ],
   nextLabel: "Dec 14 – Dec 18 (finals)",
@@ -191,7 +207,19 @@ window.STUDY_WEEK = {
     {
       day: "Mon", date: "2026-12-14",
       subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "Lab 21 and the Peripheral Nervous System Hyperdoc due; grade Lab 21; Phineas Gage Case Study (NEW Calendar)."
+      what: "Lab 21 due; grade Lab 21; Phineas Gage Case Study (NEW Calendar). (The Hyperdoc is due Sunday night in Classroom.)"
+    },
+    {
+      day: "Mon", date: "2026-12-14",
+      subject: "ap-english", subjectName: "AP English",
+      what: "DUE BEFORE CLASS, as a REPLY to \"For Monday (12/14) - On Morality\" with a link to your document: open the instructions document linked in the email (\"THIS DOCUMENT\"), make your own copy, and do your annotations and writing in it. Mr. Evans calls it one of the most difficult and important pieces of the course -- take the time. Start your reading from EXIGENCE: find the writer's reason to pick up the pen, then yours in relation to it. It is one of the last two readings of the semester, so start connecting it to the voices in your library.",
+      help: "Terms Library (exigence ...)",
+      helpFile: "lessons/ap-lang-terms-library.html"
+    },
+    {
+      day: "Tue", date: "2026-12-15",
+      subject: "algebra-2", subjectName: "Algebra 2",
+      what: "ALGEBRA 2 FREE RESPONSE FINAL EXAM -- Tuesday 12/15 (Mrs. Howard, \"Free Response and Multiple Choice Final Exam Practice\", posted Friday). Review materials are in the Drive folder linked from that assignment: \"A2: FRQ Fall Final Review\" (with a KEY) and \"Fall Final MC Alg PRACTICE TEST\". The practice assignment is worth 100 points."
     },
     {
       day: "Tue", date: "2026-12-15",
@@ -201,7 +229,7 @@ window.STUDY_WEEK = {
     {
       day: "Wed", date: "2026-12-16",
       subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "NERVOUS SYSTEM EXAM (moved here from Fri 12/11 on Mrs. Kalec's NEW Calendar; finals today = Blocks 1-4). Multiple choice (your hub answer). The \"Exam Review\" she posted 12/3 (the Unit 5 Exam Review doc: 23 things to know, from neurons and neurotransmitters to the brain, cranial nerves, glial cells, concussions and disorders) is your checklist -- the prep page walks it bullet by bullet. New in Classroom 12/9: a \"Nervous System Quizlet\" from Mrs. Kalec for practice.",
+      what: "NERVOUS SYSTEM EXAM (moved here from Fri 12/11 on Mrs. Kalec's NEW Calendar; finals today = Blocks 1-4). Mrs. Kalec's Friday post calls it the \"end-of-unit final\". Multiple choice (your hub answer). The \"Exam Review\" she posted 12/3 (the Unit 5 Exam Review doc: 23 things to know, from neurons and neurotransmitters to the brain, cranial nerves, glial cells, concussions and disorders) is your checklist -- the prep page walks it bullet by bullet. New in Classroom 12/9: a \"Nervous System Quizlet\" from Mrs. Kalec for practice.",
       help: "Unit 5 exam prep: every review bullet + practice quiz",
       helpFile: "lessons/hap-unit-5-nervous-system-exam-prep.html"
     },
@@ -215,12 +243,12 @@ window.STUDY_WEEK = {
     {
       day: "Wed", date: "2026-12-16",
       subject: "algebra-2", subjectName: "Algebra 2",
-      what: "ALGEBRA 2 FINAL EXAM -- Wednesday (your hub answer; Algebra is period 4, finals Blocks 1-4). Topics and any review packet: not known yet -- tell us when Mrs. Howard says."
+      what: "ALGEBRA 2 MULTIPLE CHOICE FINAL EXAM -- on your scheduled block day (Algebra is period 4, finals Blocks 1-4 today; Mrs. Howard's Friday post). The free-response part is Tuesday. Practice: \"Fall Final MC Alg PRACTICE TEST\" in the review materials folder."
     },
     {
       day: "Thu", date: "2026-12-17",
       subjectName: "School",
-      what: "FINALS - Blocks 5-7, 8:15 AM to 1:45 PM (school calendar). Fri Dec 18 = make-ups, 8:15 AM to noon."
+      what: "FINALS - Blocks 5-7, 8:45 AM to 1:45 PM (school calendar, re-read 12/11; Wednesday's finals also start 8:45, after Access 8:15-8:45). Fri Dec 18 = make-ups, 8:15 AM to noon."
     }
   ],
   ahead: [
@@ -228,9 +256,6 @@ window.STUDY_WEEK = {
     { date: "2027-04-14", subjectName: "SAT + AP", what: "School-day SAT ~Apr 14; AP World May 6, English Lang May 12, Psych May 14" }
   ],
   ask: [
-    { q: "Psych test Friday: is it multiple choice, an AAQ, or both? Does it cover Learning too, or just Development?", subject: "ap-psychology", subjectName: "AP Psychology" },
-    { q: "Anatomy: is Wednesday's Nervous System Exam also your semester final, or is there a separate final?", subject: "human-anatomy", subjectName: "Human Anatomy" },
-    { q: "Algebra 2 final (Wednesday): once Mrs. Howard says, which units does it cover, and is there a review packet?", subject: "algebra-2", subjectName: "Algebra 2" },
     { q: "AP Psych final: when is it, and what does it cover?", subject: "ap-psychology", subjectName: "AP Psychology" },
     { q: "AP English: Mr. Evans keeps pointing to an upcoming writing (\"keep this in mind\"). When is it, and is it the final?", subject: "ap-english", subjectName: "AP English" },
     { q: "French final: when is it, and is it written, oral, or both?", subject: "ap-french", subjectName: "Français" }
