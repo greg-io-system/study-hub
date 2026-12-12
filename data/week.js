@@ -24,6 +24,7 @@
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
   updated: "2026-12-11",
+  /* 2026-12-11 Fri evening: Algebra 2 Tue 12/15 FRQ final + Wed 12/16 MC final rows get their help chip (Fall Final prep, traced 12/11; GH-29) */
   /* 2026-12-11 Fri after school: ALGEBRA 2 FINAL is two parts -- FREE RESPONSE FINAL Tue 12/15 + MULTIPLE CHOICE FINAL on the Wed 12/16 block day, review materials folder posted; Anatomy Hyperdoc now due Sun 12/13 (Classroom) and Mrs. Kalec calls the 12/16 exam the "end-of-unit final"; WH Common Assessment form due tonight + "European International Trade & Bubonic Plague" due Sun 12/13; English For Monday (12/14) "On Morality"; finals start 8:45 AM (school calendar); ask list drops the answered Psych test, Anatomy final and Algebra final questions */
   /* 2026-12-09 Wed late: Fri 12/11 Psych Unit 3 test row gets its help chip (Development test prep, traced 12/9; GH-28) */
   /* 2026-12-09 Wed night: Kelly's hub answers -- PSYCH UNIT 3 (DEVELOPMENT) TEST Fri 12/11; ALGEBRA 2 FINAL EXAM Wed 12/16 (topics not yet known); Anatomy exam is multiple choice; not going on the jail trip; Sock Baby done; WH reading kept by her. Ask list narrowed to what's still unknown */
@@ -219,7 +220,9 @@ window.STUDY_WEEK = {
     {
       day: "Tue", date: "2026-12-15",
       subject: "algebra-2", subjectName: "Algebra 2",
-      what: "ALGEBRA 2 FREE RESPONSE FINAL EXAM -- Tuesday 12/15 (Mrs. Howard, \"Free Response and Multiple Choice Final Exam Practice\", posted Friday). Review materials are in the Drive folder linked from that assignment: \"A2: FRQ Fall Final Review\" (with a KEY) and \"Fall Final MC Alg PRACTICE TEST\". The practice assignment is worth 100 points."
+      what: "ALGEBRA 2 FREE RESPONSE FINAL EXAM -- Tuesday 12/15 (Mrs. Howard, \"Free Response and Multiple Choice Final Exam Practice\", posted Friday). Review materials are in the Drive folder linked from that assignment: \"A2: FRQ Fall Final Review\" (with a KEY) and \"Fall Final MC Alg PRACTICE TEST\". The practice assignment is worth 100 points. The prep page below walks your FRQ review sheet problem by problem with new numbers -- do your real sheet yourself and check it with the KEY.",
+      help: "Fall Final prep: FRQ review problem by problem + MC",
+      helpFile: "lessons/algebra-2-fall-final-prep.html"
     },
     {
       day: "Tue", date: "2026-12-15",
@@ -243,7 +246,9 @@ window.STUDY_WEEK = {
     {
       day: "Wed", date: "2026-12-16",
       subject: "algebra-2", subjectName: "Algebra 2",
-      what: "ALGEBRA 2 MULTIPLE CHOICE FINAL EXAM -- on your scheduled block day (Algebra is period 4, finals Blocks 1-4 today; Mrs. Howard's Friday post). The free-response part is Tuesday. Practice: \"Fall Final MC Alg PRACTICE TEST\" in the review materials folder."
+      what: "ALGEBRA 2 MULTIPLE CHOICE FINAL EXAM -- on your scheduled block day (Algebra is period 4, finals Blocks 1-4 today; Mrs. Howard's Friday post). The free-response part is Tuesday. Practice: \"Fall Final MC Alg PRACTICE TEST\" in the review materials folder -- take it like a real test, check it with its Answer Section, then use Part 2 of the prep page for the ones you missed.",
+      help: "Fall Final prep: Part 2, every MC question type",
+      helpFile: "lessons/algebra-2-fall-final-prep.html#mc"
     },
     {
       day: "Thu", date: "2026-12-17",

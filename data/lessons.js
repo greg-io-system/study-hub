@@ -40,6 +40,20 @@ window.STUDY_HUB = {
       blurb: "Concept-first lessons you can poke at. Drag the graphs — they show how the math actually works.",
       weeks: [
         {
+          range: "Finals · Dec 15–16",
+          theme: "Fall Final",
+          lessons: [
+            {
+              title: "Fall Final Prep — Free Response + Multiple Choice",
+              topic: "Mrs. Howard's Fall Final FRQ Review problem by problem, and every question type on the MC practice test",
+              file: "lessons/algebra-2-fall-final-prep.html",
+              date: "2026-12-11",
+              summary: "For the FREE RESPONSE FINAL (Tue 12/15) and the MULTIPLE CHOICE FINAL (your block day). Part 1 follows the \"A2: FRQ Fall Final Review\" in order: sequences, vertex-form graphs, system word problems, piecewise graphs, height models, reading a polynomial graph, the open box. Each has the steps, a worked twin on new numbers and a try-it. Part 2 has one twin per question type on the MC practice test, answers hidden.",
+              tags: ["final", "free response", "multiple choice", "review"]
+            }
+          ]
+        },
+        {
           range: "Since Nov 17",
           theme: "Unit 4 · Polynomials",
           lessons: [

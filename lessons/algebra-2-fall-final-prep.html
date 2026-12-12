@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fall Final Prep &mdash; Free Response + Multiple Choice &middot; Algebra 2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#faf6ec;--paper2:#fffdf7;--ink:#233047;--soft:#5a6b83;--line:#e4dcc8;--accent:#e8623d;--accent-soft:#fbe3d8;--blue:#2f6db5;--blue-soft:#dde9f7;--green:#2e8b57;--purple:#7b4bb7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Nunito,"Segoe UI",system-ui,sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 60px}
+h1{font-family:Fraunces,Georgia,serif;font-size:30px;margin:.2em 0 .1em}
+h2{font-family:Fraunces,Georgia,serif;font-size:22px;margin:1.8em 0 .3em;border-bottom:2px solid var(--accent);padding-bottom:4px}
+h2 .ask{display:block;font-family:Nunito,"Segoe UI",sans-serif;font-size:15px;font-weight:700;color:var(--soft);margin-top:2px}
+h2.part{border-bottom-color:var(--blue);color:var(--blue);font-size:25px}
+h3{font-size:16px;margin:1em 0 .3em;color:var(--accent)}
+.eyebrow{font-weight:800;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.tagline{color:var(--soft);margin:.3em 0 0}
+ul,ol{padding-left:22px;margin:.4em 0}li{margin:.3em 0}
+a{color:var(--accent);font-weight:700}
+.big{background:var(--accent-soft);border:1.5px solid #f2c3b0;border-radius:14px;padding:14px 18px;margin:16px 0}
+.big b{color:var(--accent)}
+.steps{background:var(--paper2);border:1.5px solid var(--line);border-radius:12px;padding:10px 16px;margin:10px 0}
+.steps b.h{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.note{color:var(--soft);font-size:14px}
+.fx{font-family:"Fraunces",Georgia,serif;font-style:italic;white-space:nowrap}
+.worked{background:var(--accent-soft);border:1.5px solid #f2c3b0;border-radius:10px;padding:11px 15px;margin:10px 0;font-size:15px;min-width:0}
+.worked .lab{font-weight:800;color:var(--accent)}
+.line{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;padding:3px 0;border-bottom:1px dotted #f2c3b0}
+.line:last-child{border-bottom:0}
+.line .why{color:var(--soft);font-size:14px}
+@media(max-width:620px){.line{grid-template-columns:1fr;gap:0}}
+.trap{background:#fff;border:1.5px dashed var(--accent);border-radius:10px;padding:10px 15px;margin:10px 0;font-size:15px}
+.trap b:first-child{color:var(--accent)}
+.aid{background:var(--blue-soft);border:1.5px solid #b9cfec;border-radius:10px;padding:10px 15px;margin:10px 0;font-size:15px}
+.aid b:first-child{color:var(--blue)}
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin:10px 0;background:var(--paper2)}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:var(--accent-soft);font-weight:800}
+table.box{width:auto;margin:8px 0}
+table.box td,table.box th{text-align:center;min-width:46px;font-family:Fraunces,Georgia,serif;font-style:italic}
+svg.grid{width:100%;max-width:340px;height:auto;background:#fff;border:1.5px solid var(--line);border-radius:10px;display:block;margin:8px auto}
+.toc{background:var(--paper2);border:1.5px solid var(--line);border-radius:12px;padding:12px 16px;margin:16px 0;font-size:15px}
+.toc ol{margin:.3em 0 0;columns:2}
+@media(max-width:620px){.toc ol{columns:1}}
+.try{background:var(--paper2);border:1.5px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+.try>b{color:var(--accent)}
+.try p{margin:.2em 0}
+details{margin-top:6px}
+summary{cursor:pointer;font-weight:800;font-size:13.5px;color:var(--accent);user-select:none}
+summary:hover{text-decoration:underline}
+.ans{background:var(--accent-soft);border:1.5px solid #f2c3b0;border-radius:10px;padding:10px 14px;margin-top:8px;font-size:15px}
+.ans p{margin:.3em 0}
+.mc{background:var(--paper2);border:1.5px solid var(--line);border-radius:12px;padding:10px 16px;margin:8px 0}
+.mc .t{font-weight:800;color:var(--blue);font-size:13px;letter-spacing:.05em;text-transform:uppercase}
+.mc p{margin:.2em 0}
+@media(max-width:620px){.worked .fx,.ans .fx,.trap .fx,.steps .fx,td .fx,.mc .fx{white-space:normal}}
+.footer{margin-top:40px;color:var(--soft);font-size:13px;text-align:center}
+</style></head>
+<body>
+<!-- SOURCES
+kind: class
+- algebra-2/reference/fall-final-frq-review-capture.md
+- algebra-2/reference/fall-final-frq-review-key-capture.md
+- algebra-2/reference/fall-final-mc-practice-test-capture.md
+fact-trace: 2026-12-11 additions+coverage
+-->
+<div class="wrap">
+  <div class="eyebrow">Algebra 2 &middot; Mrs. Howard &middot; Fall Final</div>
+  <h1>Fall Final Prep</h1>
+  <p class="tagline">Two parts. <b>Part 1</b> follows your "A2: FRQ Fall Final Review" sheet problem by problem: what to do, a <b>worked twin</b> (same type, new numbers), then a <b>try-it</b> with the answer hidden. <b>Part 2</b> walks every question type on the "Fall Final MC Alg PRACTICE TEST".</p>
+
+  <div class="big">
+    <b>FREE RESPONSE FINAL: Tuesday, December 15.</b><br>
+    <b>MULTIPLE CHOICE FINAL: your scheduled block day</b> (Algebra is period 4, so Wednesday 12/16, finals Blocks 1-4).<br>
+    Both review files are in the <b>Review Materials</b> folder linked from Mrs. Howard's "Free Response and Multiple Choice Final Exam Practice" assignment in Classroom (worth 100 points). The FRQ review says <b>"Calc OK"</b>.
+  </div>
+
+  <div class="aid"><b>How to use this page.</b> For each problem: read the steps, follow the twin line by line, do the try-it, then do the real problem on your sheet. Check your sheet against the teacher's <b>"A2: FRQ Fall Final Review KEY"</b> in the same folder. For the MC test, take it first like a real test (it says "Do not write on this test!!!!", so work on paper), then check with its Answer Section on the last page and use Part 2 for the ones you missed.</div>
+
+  <div class="toc"><b>Part 1 &middot; Free response (by sheet number)</b>
+    <ol>
+      <li><a href="#p1">Arithmetic sequence (cans)</a></li>
+      <li><a href="#p2">Geometric sequence (miles)</a></li>
+      <li><a href="#p3">Graph a vertex-form parabola</a></li>
+      <li><a href="#p4">System word problem (tickets)</a></li>
+      <li><a href="#p5">System word problem (cookies)</a></li>
+      <li><a href="#p6">Piecewise graph + domain/range</a></li>
+      <li><a href="#p7">Hot dog launcher (height model)</a></li>
+      <li><a href="#p8">Rocket: table, graph, roots, vertex</a></li>
+      <li><a href="#p9">Reading a polynomial graph</a></li>
+      <li><a href="#p10">Open box volume</a></li>
+    </ol>
+    <p style="margin:.6em 0 0"><b>Part 2 &middot; <a href="#mc">Multiple choice, every question type</a></b></p>
+  </div>
+
+  <h2 class="part">Part 1 &middot; Free Response (Tuesday)</h2>
+
+  <!-- ================= P1 ================= -->
+  <h2 id="p1">1 &middot; Arithmetic sequence<span class="ask">Unit 1. Cans in a pyramid: 3, 9, 15, ... Write an explicit rule, then find row 11.</span></h2>
+  <div class="steps"><b class="h">What to do</b>
+    <ol>
+      <li>Subtract each term from the next. Same difference every time = <b>arithmetic</b>. That difference is <b>d</b>; the first term is <b>a&#8321;</b>.</li>
+      <li>Explicit rule: <span class="fx">a<sub>n</sub> = a&#8321; + d(n &minus; 1)</span>. You can tidy it up (distribute and combine) &mdash; both forms are right.</li>
+      <li>To find a term, put its number in for n.</li>
+    </ol>
+  </div>
+  <div class="worked"><span class="lab">Worked twin:</span> rows of a block tower hold 4, 11, 18, ... blocks. Rule? Row 9?
+    <div class="line"><span>11 &minus; 4 = 7, 18 &minus; 11 = 7</span><span class="why">same difference: arithmetic, d = 7</span></div>
+    <div class="line"><span class="fx">a<sub>n</sub> = 4 + 7(n &minus; 1)</span><span class="why">a&#8321; = 4, d = 7</span></div>
+    <div class="line"><span class="fx">= 4 + 7n &minus; 7 = 7n &minus; 3</span><span class="why">tidy form (optional)</span></div>
+    <div class="line"><span><span class="fx">a&#8329; = 7(9) &minus; 3</span> = <b>60 blocks</b></span><span class="why">n = 9</span></div>
+  </div>
+  <div class="try"><b>Try it:</b> <span class="fx">5, 9, 13, ...</span> Write the explicit rule and find the 12th term.
+    <details><summary>Show answer</summary><div class="ans"><p>d = 4, <span class="fx">a<sub>n</sub> = 5 + 4(n &minus; 1) = 4n + 1</span>; <span class="fx">a&#8321;&#8322; = 4(12) + 1 = 49</span>.</p></div></details>
+  </div>
+
+  <!-- ================= P2 ================= -->
+  <h2 id="p2">2 &middot; Geometric sequence<span class="ask">Unit 1. Miles: 0.5, 1, 2, 4. Six terms, which type, explicit rule, week 8.</span></h2>
+  <div class="steps"><b class="h">What to do</b>
+    <ol>
+      <li>Subtract neighbours: not the same? Try <b>dividing</b> each term by the one before. Same answer every time = <b>geometric</b>; that number is the ratio <b>r</b>.</li>
+      <li>More terms: keep multiplying by r.</li>
+      <li>Explicit rule: <span class="fx">a<sub>n</sub> = a&#8321;(r)<sup>n &minus; 1</sup></span>.</li>
+      <li>Put the term number in for n. Do the exponent first, then multiply.</li>
+    </ol>
+  </div>
+  <div class="worked"><span class="lab">Worked twin:</span> a plant's height in cm: 3, 6, 12, 24, ...
+    <div class="line"><span>6 &minus; 3 = 3, 12 &minus; 6 = 6</span><span class="why">differences change: not arithmetic</span></div>
+    <div class="line"><span>6 &divide; 3 = 2, 12 &divide; 6 = 2, 24 &divide; 12 = 2</span><span class="why">same ratio: <b>geometric</b>, r = 2</span></div>
+    <div class="line"><span>3, 6, 12, 24, 48, 96</span><span class="why">first six terms: keep doubling</span></div>
+    <div class="line"><span class="fx">a<sub>n</sub> = 3(2)<sup>n &minus; 1</sup></span><span class="why">a&#8321; = 3, r = 2</span></div>
+    <div class="line"><span><span class="fx">a&#8327; = 3(2)<sup>6</sup> = 3(64)</span> = <b>192 cm</b></span><span class="why">n = 7, so the exponent is 6</span></div>
+  </div>
+  <div class="trap"><b>Trap:</b> the exponent is <b>n &minus; 1</b>, not n. For the 7th term the exponent is 6.</div>
+  <div class="try"><b>Try it:</b> <span class="fx">2, 6, 18, 54, ...</span> Which type? Rule? 5th term?
+    <details><summary>Show answer</summary><div class="ans"><p>Geometric, r = 3. <span class="fx">a<sub>n</sub> = 2(3)<sup>n &minus; 1</sup></span>; <span class="fx">a&#8325; = 2(3)<sup>4</sup> = 162</span>.</p></div></details>
+  </div>
+
+  <!-- ================= P3 ================= -->
+  <h2 id="p3">3 &middot; Graph a vertex-form parabola<span class="ask">Unit 1. g(x) = &minus;3(x + 4)&sup2; + 5: graph, vertex, domain and range, transformations.</span></h2>
+  <div class="steps"><b class="h">What to do</b>
+    <ol>
+      <li>Read the form <span class="fx">a(x &minus; h)&sup2; + k</span>. Vertex = <b>(h, k)</b>. Careful: <span class="fx">(x + 2)</span> means h = &minus;2.</li>
+      <li>Table: put the vertex in the middle, then 1 and 2 steps either side. The sides match (mirror).</li>
+      <li>Domain of a parabola: <b>(&minus;&infin;, &infin;)</b>. Range: a negative a opens down, so it goes from &minus;&infin; up to k; positive a opens up, from k to &infin;.</li>
+      <li>Transformations: negative a = <b>reflected over the x-axis</b>; the size of a = <b>vertical stretch by a factor of a</b>; h = left/right; k = up/down.</li>
+    </ol>
+  </div>
+  <div class="worked"><span class="lab">Worked twin:</span> <span class="fx">g(x) = &minus;2(x &minus; 3)&sup2; + 4</span>
+    <div class="line"><span>Vertex <b>(3, 4)</b></span><span class="why">(x &minus; 3) means h = +3; k = 4</span></div>
+    <div class="line"><span>x = 2 or 4: <span class="fx">&minus;2(&plusmn;1)&sup2; + 4 = 2</span>; x = 1 or 5: <span class="fx">&minus;2(&plusmn;2)&sup2; + 4 = &minus;4</span></span><span class="why">one step and two steps from the vertex</span></div>
+    <div class="line"><span>Domain (&minus;&infin;, &infin;); Range <b>(&minus;&infin;, 4]</b></span><span class="why">opens down, top is y = 4</span></div>
+    <div class="line"><span>Reflected over the x-axis; vertical stretch by a factor of 2; translated 3 units right and 4 units up</span><span class="why">a = &minus;2, h = 3, k = 4</span></div>
+  </div>
+  <div class="tbl"><table class="box"><tr><th>x</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><th>y</th><td>&minus;4</td><td>2</td><td>4</td><td>2</td><td>&minus;4</td></tr></table></div>
+  <svg class="grid" id="g3" viewBox="0 0 300 300"></svg>
+  <div class="aid"><b>Bracket or parenthesis?</b> The vertex is ON the graph, so its y-value is included: use a square bracket on that side, like <b>(&minus;&infin;, 4]</b>. Infinity always gets a parenthesis. If the KEY shows <b>)</b> at the vertex end, the <b>]</b> is still right: the vertex is on the graph.</div>
+  <div class="try"><b>Try it:</b> <span class="fx">g(x) = 2(x + 1)&sup2; &minus; 3</span>. Vertex, range, transformations?
+    <details><summary>Show answer</summary><div class="ans"><p>Vertex (&minus;1, &minus;3). Opens up, so range <b>[&minus;3, &infin;)</b>; domain (&minus;&infin;, &infin;). Vertical stretch by a factor of 2; translated 1 unit left and 3 units down (no reflection: a is positive).</p></div></details>
+  </div>
+
+  <!-- ================= P4 + P5 ================= -->
+  <h2 id="p4">4 &amp; 5 &middot; System word problems<span class="ask">Unit 2. Lift tickets + season passes; gingerbread + snowflakes. Define variables, write the system, solve algebraically, answer in a sentence.</span></h2>
+  <div class="steps" id="p5"><b class="h">What to do (elimination, the way the KEY does it)</b>
+    <ol>
+      <li><b>Define your variables</b> in words: "x = price of one ___, y = price of one ___".</li>
+      <li>One equation per group/sale: (how many) &times; x + (how many) &times; y = total.</li>
+      <li>Multiply one or both equations so one variable has the <b>same number</b> in front in both.</li>
+      <li>Subtract the equations: that variable disappears. Solve for the other one.</li>
+      <li>Put that value back into either original equation to find the second variable.</li>
+      <li>Answer in a <b>complete sentence</b> with $ signs.</li>
+    </ol>
+  </div>
+  <div class="worked"><span class="lab">Worked twin:</span> 50 adult + 20 child tickets cost $1,300. 30 adult + 40 child tickets cost $1,200. Price of each?
+    <div class="line"><span>a = price of an adult ticket, c = price of a child ticket</span><span class="why">define the variables</span></div>
+    <div class="line"><span class="fx">50a + 20c = 1300</span><span class="why">first group</span></div>
+    <div class="line"><span class="fx">30a + 40c = 1200</span><span class="why">second group</span></div>
+    <div class="line"><span>&times;2: <span class="fx">100a + 40c = 2600</span></span><span class="why">now both have 40c</span></div>
+    <div class="line"><span><span class="fx">100a + 40c = 2600</span> minus <span class="fx">(30a + 40c = 1200)</span>: <span class="fx">70a = 1400</span></span><span class="why">subtract: c drops out</span></div>
+    <div class="line"><span><b>a = 20</b></span><span class="why">divide by 70</span></div>
+    <div class="line"><span><span class="fx">50(20) + 20c = 1300</span> &rarr; <span class="fx">20c = 300</span> &rarr; <b>c = 15</b></span><span class="why">back into an original equation</span></div>
+    <div class="line"><span>"An adult ticket costs $20 and a child ticket costs $15."</span><span class="why">complete sentence</span></div>
+  </div>
+  <div class="trap"><b>Check it:</b> put both answers into the OTHER equation: 30(20) + 40(15) = 600 + 600 = 1200 &#10003;. Your answers can be decimals (prices like $1.50) &mdash; that's fine.</div>
+  <div class="try"><b>Try it:</b> 6 cocoas + 4 ciders cost $21. 3 cocoas + 5 ciders cost $15. Price of each?
+    <details><summary>Show answer</summary><div class="ans"><p>x = cocoa, y = cider. <span class="fx">6x + 4y = 21</span>, <span class="fx">3x + 5y = 15</span>. Second &times;2: <span class="fx">6x + 10y = 30</span>. Subtract from the first: <span class="fx">&minus;6y = &minus;9</span>, y = 1.5. Then <span class="fx">6x + 6 = 21</span>, x = 2.5. "A cocoa costs $2.50 and a cider costs $1.50."</p></div></details>
+  </div>
+
+  <!-- ================= P6 ================= -->
+  <h2 id="p6">6 &middot; Piecewise graph<span class="ask">Unit 2. Graph a two-piece function, then state domain and range.</span></h2>
+  <div class="steps"><b class="h">What to do</b>
+    <ol>
+      <li>Each piece is a line, but only on its own part of the x-axis.</li>
+      <li>Find the <b>endpoint</b> of each piece: put the boundary x-value into that piece's rule.</li>
+      <li><b>&lt; or &gt;</b> = <b>open circle</b> (not included). <b>&le; or &ge;</b> = <b>closed dot</b> (included).</li>
+      <li>Plot one more point on each piece and draw the line with an arrow going away from the endpoint.</li>
+      <li><b>Domain</b>: the x-values the pieces cover. If there is a gap, join the parts with <b>&cup;</b>. <b>Range</b>: read the y-values the graph actually reaches.</li>
+    </ol>
+  </div>
+  <div class="worked"><span class="lab">Worked twin:</span> <span class="fx">f(x) = &minus;2x + 1 for x &lt; 0; &nbsp;x + 3 for x &ge; 1</span>
+    <div class="line"><span>Left piece at x = 0: <span class="fx">&minus;2(0) + 1 = 1</span> &rarr; <b>open circle (0, 1)</b></span><span class="why">x &lt; 0: not included</span></div>
+    <div class="line"><span>Another point: x = &minus;2 gives 5 &rarr; (&minus;2, 5); arrow up to the left</span><span class="why">a second point for the line</span></div>
+    <div class="line"><span>Right piece at x = 1: <span class="fx">1 + 3 = 4</span> &rarr; <b>closed dot (1, 4)</b></span><span class="why">x &ge; 1: included</span></div>
+    <div class="line"><span>Another point: x = 3 gives 6 &rarr; (3, 6); arrow up to the right</span><span class="why">a second point</span></div>
+    <div class="line"><span>Domain <b>(&minus;&infin;, 0) &cup; [1, &infin;)</b></span><span class="why">nothing between 0 and 1: a gap</span></div>
+    <div class="line"><span>Range <b>(1, &infin;)</b></span><span class="why">left piece covers everything above 1; the right piece (4 and up) is already inside that</span></div>
+  </div>
+  <svg class="grid" id="g6" viewBox="0 0 300 300"></svg>
+  <div class="try"><b>Try it:</b> <span class="fx">f(x) = x + 2 for x &lt; 1; &nbsp;&minus;x + 7 for x &ge; 2</span>. Endpoints? Domain?
+    <details><summary>Show answer</summary><div class="ans"><p>Open circle at (1, 3); closed dot at (2, 5). Domain <b>(&minus;&infin;, 1) &cup; [2, &infin;)</b>. (Range: the left piece reaches everything below 3, the right piece 5 and below &mdash; together <b>(&minus;&infin;, 5]</b>.)</p></div></details>
+  </div>
+
+  <!-- ================= P7 ================= -->
+  <h2 id="p7">7 &middot; Height model: max, hitting the ground, a given height<span class="ask">Unit 3. Hot dog launcher, h(x) = &minus;16x&sup2; + 64x + 20.</span></h2>
+  <div class="steps"><b class="h">What to do</b>
+    <ol>
+      <li><b>Maximum height and when</b>: the vertex. x = <span class="fx">&minus;b / (2a)</span> gives the time; put it in to get the height. (Or the calculator's maximum.)</li>
+      <li><b>Hits the ground</b>: h(x) = 0, the <b>positive x-intercept</b>. Quadratic formula or the calculator's zero; round as asked.</li>
+      <li><b>At a given height</b>: set the equation equal to that height and solve, <b>or</b> graph y = that height and find both intersection points. Usually two times: going up and coming down.</li>
+    </ol>
+  </div>
+  <div class="worked"><span class="lab">Worked twin:</span> <span class="fx">h(x) = &minus;16x&sup2; + 32x + 48</span>
+    <div class="line"><span><span class="fx">x = &minus;32 / (2&middot;&minus;16) = 1</span>; <span class="fx">h(1) = &minus;16 + 32 + 48 = 64</span></span><span class="why">vertex (1, 64)</span></div>
+    <div class="line"><span>"Maximum height of 64 feet, 1 second after launch."</span><span class="why">answer both parts in words</span></div>
+    <div class="line"><span><span class="fx">0 = &minus;16(x&sup2; &minus; 2x &minus; 3) = &minus;16(x &minus; 3)(x + 1)</span></span><span class="why">ground means h = 0</span></div>
+    <div class="line"><span>x = 3 or x = &minus;1 &rarr; <b>3.00 seconds</b></span><span class="why">keep the positive one</span></div>
+    <div class="line"><span><span class="fx">60 = &minus;16x&sup2; + 32x + 48</span> &rarr; <span class="fx">0 = &minus;16x&sup2; + 32x &minus; 12</span></span><span class="why">height 60: move 60 over</span></div>
+    <div class="line"><span>&divide;(&minus;4): <span class="fx">4x&sup2; &minus; 8x + 3 = 0</span> &rarr; <span class="fx">(2x &minus; 1)(2x &minus; 3) = 0</span></span><span class="why">factor (or quadratic formula)</span></div>
+    <div class="line"><span><b>0.5 and 1.5 seconds</b></span><span class="why">once going up, once coming down</span></div>
+  </div>
+  <div class="try"><b>Try it:</b> <span class="fx">h(x) = &minus;16x&sup2; + 96x + 10</span>. Max height and when?
+    <details><summary>Show answer</summary><div class="ans"><p><span class="fx">x = &minus;96 / (2&middot;&minus;16) = 3</span>; <span class="fx">h(3) = &minus;144 + 288 + 10 = 154</span>. Maximum height 154 feet, 3 seconds after launch.</p></div></details>
+  </div>
+
+  <!-- ================= P8 ================= -->
+  <h2 id="p8">8 &middot; Rocket: table, graph, roots, y-intercept, vertex, a height<span class="ask">Unit 3. h(x) = &minus;3x&sup2; + 45x + 1. Parts c&ndash;e ask you to EXPLAIN what the number means.</span></h2>
+  <div class="steps"><b class="h">What to do</b>
+    <ol>
+      <li><b>Table</b>: put each x in. The values mirror around the vertex.</li>
+      <li><b>Graph</b>: scale the y-axis to fit the biggest value; label both axes with words and units.</li>
+      <li><b>Roots</b> (x-intercepts): quadratic formula or calculator zeros. The negative one is <b>not relevant</b>: you can't have negative time. The positive one is when it lands.</li>
+      <li><b>y-intercept</b> (x = 0): the <b>starting height</b>.</li>
+      <li><b>Vertex</b>: "after ___ seconds, it reaches its maximum height of ___ feet."</li>
+      <li><b>Exactly some height</b>: set equal, move everything to one side, quadratic formula. Two answers.</li>
+    </ol>
+  </div>
+  <div class="worked"><span class="lab">Worked twin:</span> <span class="fx">h(x) = &minus;2x&sup2; + 24x + 3</span>
+    <div class="tbl"><table class="box"><tr><th>x</th><td>0</td><td>2</td><td>4</td><td>6</td><td>8</td><td>10</td><td>12</td></tr><tr><th>h(x)</th><td>3</td><td>43</td><td>67</td><td>75</td><td>67</td><td>43</td><td>3</td></tr></table></div>
+    <div class="line"><span>Roots: <span class="fx">x = [&minus;24 &plusmn; &radic;(24&sup2; &minus; 4(&minus;2)(3))] / (2&middot;&minus;2)</span> &rarr; (&minus;0.12, 0) and <b>(12.12, 0)</b></span><span class="why">&minus;0.12 is not relevant: negative time</span></div>
+    <div class="line"><span>(0, 3): "the rocket was launched from 3 feet up"</span><span class="why">y-intercept = starting height</span></div>
+    <div class="line"><span>Vertex <span class="fx">x = &minus;24/(2&middot;&minus;2) = 6</span>, h(6) = 75: "after 6 seconds it reaches its maximum height of 75 feet"</span><span class="why">vertex in context</span></div>
+    <div class="line"><span>Height 50: <span class="fx">50 = &minus;2x&sup2; + 24x + 3</span> &rarr; <span class="fx">0 = &minus;2x&sup2; + 24x &minus; 47</span></span><span class="why">set equal, move 50 over</span></div>
+    <div class="line"><span>&times;(&minus;1): <span class="fx">2x&sup2; &minus; 24x + 47 = 0</span></span><span class="why">makes a positive; same answers</span></div>
+    <div class="line"><span><span class="fx">x = [24 &plusmn; &radic;(576 &minus; 376)] / 4 = (24 &plusmn; &radic;200)/4</span> &rarr; <b>2.46 s and 9.54 s</b></span><span class="why">quadratic formula: a = 2, b = &minus;24, c = 47</span></div>
+  </div>
+  <div class="try"><b>Try it:</b> for the twin, what is h(1), and what does the 3 in "+ 3" tell you?
+    <details><summary>Show answer</summary><div class="ans"><p>h(1) = &minus;2 + 24 + 3 = 25 feet after 1 second. The + 3 is the y-intercept: the height it started from.</p></div></details>
+  </div>
+
+  <!-- ================= P9 ================= -->
+  <h2 id="p9">9 &middot; Reading a polynomial graph<span class="ask">Unit 4. The gannet dive: degree, leading coefficient, end behavior, zeros + multiplicity, relative minimum, f(16), relevant domain, then the challenge equation.</span></h2>
+  <div class="steps"><b class="h">What to do</b>
+    <ol>
+      <li><b>Ends go opposite ways</b> (one down, one up) = <b>odd</b> degree. <b>Right end up</b> = <b>positive</b> leading coefficient.</li>
+      <li>End behavior: "As x &rarr; &minus;&infin;, f(x) &rarr; ___; as x &rarr; &infin;, f(x) &rarr; ___" &mdash; follow each arrow.</li>
+      <li>Zeros: where it crosses the x-axis. <b>Crosses straight through = multiplicity one (odd)</b>.</li>
+      <li>Relative minimum: the bottom of the dip. Read its point and say what it means in the story.</li>
+      <li><b>f(16)</b>: go to x = 16, read the height. Say it in words.</li>
+      <li><b>Relevant domain</b>: the times that make sense in the story, start to finish, in brackets.</li>
+      <li><b>Challenge</b>: intercept form <span class="fx">y = a(x &minus; zero)(x &minus; zero)(x &minus; zero)</span>, then plug in the y-intercept point to find a.</li>
+    </ol>
+  </div>
+  <div class="worked"><span class="lab">Worked twin:</span> a seal dives from a rock. Its height (feet) after x seconds is graphed below: zeros at &minus;4, 2 and 8, and it starts at (0, 32).
+    <svg class="grid" id="g9" viewBox="0 0 300 300"></svg>
+    <div class="line"><span>Odd degree; positive leading coefficient</span><span class="why">left end down, right end up</span></div>
+    <div class="line"><span>As x &rarr; &minus;&infin;, f(x) &rarr; &minus;&infin;; as x &rarr; &infin;, f(x) &rarr; &infin;</span><span class="why">follow the arrows</span></div>
+    <div class="line"><span>x = &minus;4, 2, 8, all multiplicity one (odd)</span><span class="why">it crosses at each one</span></div>
+    <div class="line"><span>Relative min about (5.5, &minus;42): "5.5 seconds after leaving the rock, the seal is 42 feet underwater"</span><span class="why">read the dip; negative height = below the water</span></div>
+    <div class="line"><span>f(9) &asymp; 45: "9 seconds after leaving the rock, the seal is about 45 feet above the water"</span><span class="why">evaluate from the graph</span></div>
+    <div class="line"><span>If it climbs onto a ledge about 45 feet up, relevant domain <b>[0, 9]</b></span><span class="why">from leaving the rock to reaching the ledge</span></div>
+    <div class="line"><span><span class="fx">y = a(x + 4)(x &minus; 2)(x &minus; 8)</span>; plug in (0, 32): <span class="fx">32 = a(4)(&minus;2)(&minus;8) = 64a</span></span><span class="why">zeros give the brackets; flip each sign</span></div>
+    <div class="line"><span>a = 0.5 &rarr; <b><span class="fx">y = 0.5(x + 4)(x &minus; 2)(x &minus; 8)</span></b></span><span class="why">intercept form</span></div>
+  </div>
+  <div class="trap"><b>Trap:</b> a zero at x = &minus;4 becomes the bracket <span class="fx">(x + 4)</span>. The sign flips.</div>
+  <div class="try"><b>Try it:</b> zeros at &minus;3, 1 and 5, and it passes through (0, 30). Intercept form?
+    <details><summary>Show answer</summary><div class="ans"><p><span class="fx">y = a(x + 3)(x &minus; 1)(x &minus; 5)</span>; <span class="fx">30 = a(3)(&minus;1)(&minus;5) = 15a</span>, a = 2. <span class="fx">y = 2(x + 3)(x &minus; 1)(x &minus; 5)</span>.</p></div></details>
+  </div>
+
+  <!-- ================= P10 ================= -->
+  <h2 id="p10">10 &middot; Open box volume<span class="ask">Unit 4. Cut x-by-x squares from the corners of 6-by-6 paper and fold up. Factored form, standard form, read the max, a volume of 9, practical domain.</span></h2>
+  <div class="steps"><b class="h">What to do</b>
+    <ol>
+      <li>Height = x. Each side of the base loses x at <b>both</b> ends: length = side &minus; 2x.</li>
+      <li><b>Factored form</b>: V = (side &minus; 2x)(side &minus; 2x)(x).</li>
+      <li><b>Standard form</b>: multiply it out (FOIL the two brackets, then times x). Highest power first.</li>
+      <li><b>Max</b>: read the top of the hump: (height, volume).</li>
+      <li><b>A given volume</b>: draw across at that V; read both x-values. Then put them in the function to see how close they are.</li>
+      <li><b>Practical domain</b>: x can't be negative, and you can't cut more than half the side: [0, half the side].</li>
+    </ol>
+  </div>
+  <div class="worked"><span class="lab">Worked twin:</span> 8-by-8 inch paper.
+    <div class="line"><span><span class="fx">V = (8 &minus; 2x)(8 &minus; 2x)(x)</span> or <span class="fx">(8 &minus; 2x)&sup2;(x)</span></span><span class="why">factored form</span></div>
+    <div class="line"><span><span class="fx">(8 &minus; 2x)&sup2; = 64 &minus; 32x + 4x&sup2;</span></span><span class="why">FOIL</span></div>
+    <div class="line"><span><b><span class="fx">V = 4x&sup3; &minus; 32x&sup2; + 64x</span></b></span><span class="why">times x, highest power first</span></div>
+    <div class="line"><span>Max about (1.3, 38): "a height of about 1.3 inches gives the maximum volume, about 38 in&sup3;"</span><span class="why">top of the hump on the graph</span></div>
+    <div class="line"><span>V = 20: graph reads x &asymp; 0.4 or x &asymp; 2.6</span><span class="why">two heights give the same volume</span></div>
+    <div class="line"><span>V(0.4) = 20.736 (0.736 over); V(2.6) = 20.384 (0.384 over)</span><span class="why">check: put them in the function</span></div>
+    <div class="line"><span>Practical domain <b>[0, 4]</b></span><span class="why">can't cut more than half of 8</span></div>
+  </div>
+  <svg class="grid" id="g10" viewBox="0 0 300 300"></svg>
+  <div class="aid"><b>Why the "friend" is right on your sheet:</b> multiply out your own factored form and compare it with the V(x) the problem gives you. If they don't match, the problem's version was wrong.</div>
+  <div class="try"><b>Try it:</b> 10-by-10 paper. Factored form and practical domain?
+    <details><summary>Show answer</summary><div class="ans"><p><span class="fx">V = (10 &minus; 2x)&sup2;(x)</span>; practical domain [0, 5].</p></div></details>
+  </div>
+
+  <!-- ================= MC ================= -->
+  <h2 class="part" id="mc">Part 2 &middot; Multiple Choice (block day)</h2>
+  <p class="tagline">One twin per question type on the practice test, in the same order. Work it on paper, then open the answer.</p>
+
+  <div class="mc"><span class="t">Q1 &middot; Rule from transformations</span>
+    <p>f(x) = x&sup2;; vertical stretch by 2, reflection over the x-axis, then 3 units right. Rule and vertex?</p>
+    <details><summary>Answer</summary><div class="ans"><p><span class="fx">g(x) = &minus;2(x &minus; 3)&sup2;</span>, vertex (3, 0). Reflection = the minus in front; right 3 = (x &minus; 3).</p></div></details></div>
+
+  <div class="mc"><span class="t">Q2 &middot; Perfect square</span>
+    <p><span class="fx">x&sup2; &minus; 10x + 25 = 0</span></p>
+    <details><summary>Answer</summary><div class="ans"><p><span class="fx">(x &minus; 5)&sup2; = 0</span>, so x = 5 (one answer).</p></div></details></div>
+
+  <div class="mc"><span class="t">Q3 &middot; Square-root method</span>
+    <p><span class="fx">3(x &minus; 1)&sup2; + 5 = &minus;7</span></p>
+    <details><summary>Answer</summary><div class="ans"><p>&minus;5: <span class="fx">3(x &minus; 1)&sup2; = &minus;12</span>; &divide;3: <span class="fx">(x &minus; 1)&sup2; = &minus;4</span>. A square can't be negative: <b>no real solution</b>.</p></div></details></div>
+
+  <div class="mc"><span class="t">Q4 &middot; Imaginary answers</span>
+    <p><span class="fx">x&sup2; + 16 = 0</span></p>
+    <details><summary>Answer</summary><div class="ans"><p><span class="fx">x&sup2; = &minus;16</span>, <span class="fx">x = &plusmn;&radic;&minus;16 = &plusmn;4i</span>. Don't forget the &plusmn;.</p></div></details></div>
+
+  <div class="mc"><span class="t">Q5 &middot; Cubic: move everything to one side, factor by grouping</span>
+    <p><span class="fx">x&sup3; + 3x&sup2; &minus; 4x = 12</span></p>
+    <details><summary>Answer</summary><div class="ans"><p><span class="fx">x&sup3; + 3x&sup2; &minus; 4x &minus; 12 = 0</span> &rarr; <span class="fx">x&sup2;(x + 3) &minus; 4(x + 3) = 0</span> &rarr; <span class="fx">(x + 3)(x&sup2; &minus; 4) = 0</span> &rarr; x = &minus;3, 2, &minus;2. Three answers for a cubic.</p></div></details></div>
+
+  <div class="mc"><span class="t">Q6 &middot; Add/subtract complex numbers</span>
+    <p><span class="fx">&minus;5 &minus; (3 &minus; 8i) + 2i</span></p>
+    <details><summary>Answer</summary><div class="ans"><p>Distribute the minus: <span class="fx">&minus;5 &minus; 3 + 8i + 2i = &minus;8 + 10i</span>.</p></div></details></div>
+
+  <div class="mc"><span class="t">Q7 &middot; Multiply complex numbers</span>
+    <p><span class="fx">(2 + 3i)(4 &minus; i)</span></p>
+    <details><summary>Answer</summary><div class="ans"><p>FOIL: <span class="fx">8 &minus; 2i + 12i &minus; 3i&sup2;</span>. i&sup2; = &minus;1, so &minus;3i&sup2; = +3: <span class="fx">11 + 10i</span>.</p></div></details></div>
+
+  <div class="mc"><span class="t">Q8 &middot; Standard form, degree, leading coefficient</span>
+    <p><span class="fx">p(x) = 5x &minus; 3x&sup3; + 2</span></p>
+    <details><summary>Answer</summary><div class="ans"><p><span class="fx">&minus;3x&sup3; + 5x + 2</span>; degree 3 (cubic); leading coefficient &minus;3 (the number on the highest power, with its sign).</p></div></details></div>
+
+  <div class="mc"><span class="t">Q9 &middot; Evaluate at a negative number</span>
+    <p><span class="fx">f(x) = 2x&sup3; &minus; x&sup2; + 3</span>; find f(&minus;2).</p>
+    <details><summary>Answer</summary><div class="ans"><p><span class="fx">2(&minus;8) &minus; (4) + 3 = &minus;16 &minus; 4 + 3 = &minus;17</span>. Brackets around the &minus;2: (&minus;2)&sup3; = &minus;8, (&minus;2)&sup2; = +4.</p></div></details></div>
+
+  <div class="mc"><span class="t">Q10 &middot; End behavior from the rule</span>
+    <p><span class="fx">g(x) = &minus;2x&#8308; + 5x&sup2; &minus; 1</span></p>
+    <details><summary>Answer</summary><div class="ans"><p>Even degree: both ends the same way. Negative leading coefficient: both down. g(x) &rarr; &minus;&infin; as x &rarr; &minus;&infin; and g(x) &rarr; &minus;&infin; as x &rarr; &infin;.</p></div></details></div>
+
+  <div class="mc"><span class="t">Q11 &middot; Subtract polynomials</span>
+    <p><span class="fx">(4x&sup2; &minus; 3x + 5) &minus; (&minus;2x&sup2; + x &minus; 1)</span></p>
+    <details><summary>Answer</summary><div class="ans"><p>Flip every sign in the second bracket: <span class="fx">4x&sup2; &minus; 3x + 5 + 2x&sup2; &minus; x + 1 = 6x&sup2; &minus; 4x + 6</span>.</p></div></details></div>
+
+  <div class="mc"><span class="t">Q12 &middot; Multiply polynomials</span>
+    <p><span class="fx">(x&sup2; &minus; 3x + 4)(x + 2)</span></p>
+    <details><summary>Answer</summary><div class="ans"><p>Each term times x, then times 2: <span class="fx">x&sup3; &minus; 3x&sup2; + 4x + 2x&sup2; &minus; 6x + 8 = x&sup3; &minus; x&sup2; &minus; 2x + 8</span>.</p></div></details></div>
+
+  <div class="mc"><span class="t">Q13 &middot; Divide</span>
+    <p><span class="fx">(2x&sup2; + 7x + 3) &divide; (x + 3)</span></p>
+    <details><summary>Answer</summary><div class="ans"><p>Long division, three moves, repeated:</p>
+      <p>1. Divide the first terms: <span class="fx">2x&sup2; &divide; x = 2x</span>. Write 2x on top.</p>
+      <p>2. Multiply back: <span class="fx">2x(x + 3) = 2x&sup2; + 6x</span>. Subtract it: <span class="fx">(2x&sup2; + 7x) &minus; (2x&sup2; + 6x) = x</span>; bring down the +3: <span class="fx">x + 3</span>.</p>
+      <p>3. Again: <span class="fx">x &divide; x = 1</span>, write +1 on top; <span class="fx">1(x + 3) = x + 3</span>; subtract: 0.</p>
+      <p>Answer <span class="fx">2x + 1</span>, no remainder. Check by multiplying back: <span class="fx">(x + 3)(2x + 1) = 2x&sup2; + 7x + 3</span> &#10003;.</p>
+      <p><b>Test tip:</b> multiplying each choice back is a fast check.</p></div></details></div>
+
+  <div class="mc"><span class="t">Q14 &middot; Factor completely</span>
+    <p><span class="fx">x&sup3; &minus; x&sup2; &minus; 12x</span></p>
+    <details><summary>Answer</summary><div class="ans"><p>Take out x first: <span class="fx">x(x&sup2; &minus; x &minus; 12) = x(x &minus; 4)(x + 3)</span>. "Completely" means no bracket left that still factors.</p></div></details></div>
+
+  <div class="mc"><span class="t">Q15 &middot; All zeros of a cubic</span>
+    <p><span class="fx">h(x) = x&sup3; &minus; 2x&sup2; &minus; 5x + 6</span></p>
+    <details><summary>Answer</summary><div class="ans"><p>x = 1 works (1 &minus; 2 &minus; 5 + 6 = 0), so divide by (x &minus; 1): <span class="fx">x&sup2; &minus; x &minus; 6 = (x &minus; 3)(x + 2)</span>. Zeros: 1, 3, &minus;2.</p><p><b>Test tip:</b> put each choice in and see which give 0.</p></div></details></div>
+
+  <div class="mc"><span class="t">Q16 &middot; Terms from a rule</span>
+    <p><span class="fx">a<sub>n</sub> = 4n &minus; 7</span>, first six terms.</p>
+    <details><summary>Answer</summary><div class="ans"><p>n = 1 to 6: &minus;3, 1, 5, 9, 13, 17. Start at n = 1, not 0.</p></div></details></div>
+
+  <div class="mc"><span class="t">Q17 &middot; Pattern, next term, nth-term rule</span>
+    <p>2, 10, 50, ...</p>
+    <details><summary>Answer</summary><div class="ans"><p>Geometric, r = 5. Next terms 250, 1250 (a&#8325; = 1250). <span class="fx">a<sub>n</sub> = 2(5)<sup>n &minus; 1</sup></span>.</p></div></details></div>
+
+  <div class="mc"><span class="t">Q18 &middot; Absolute value transformation</span>
+    <p>f(x) = |x|; reflection in the x-axis, then 2 units left.</p>
+    <details><summary>Answer</summary><div class="ans"><p><span class="fx">g(x) = &minus;|x + 2|</span>. Left/right goes INSIDE the bars (left = +); up/down goes outside.</p></div></details></div>
+
+  <div class="mc"><span class="t">Q19 &middot; Solve a system</span>
+    <p><span class="fx">2x + y = 5</span>; <span class="fx">x &minus; y = 1</span></p>
+    <details><summary>Answer</summary><div class="ans"><p>Add them: 3x = 6, x = 2; then y = 1. (2, 1).</p><p><b>Test tip:</b> you can also test each choice in BOTH equations.</p></div></details></div>
+
+  <div class="mc"><span class="t">Q20 &middot; Two lines, set equal</span>
+    <p><span class="fx">y = 3x &minus; 1</span>; <span class="fx">y = x + 5</span></p>
+    <details><summary>Answer</summary><div class="ans"><p><span class="fx">3x &minus; 1 = x + 5</span> &rarr; 2x = 6, x = 3; y = 8. (3, 8).</p></div></details></div>
+
+  <p class="footer">Original walkthrough of the Algebra 2 Fall Final FRQ Review and MC Practice Test. Every example uses new numbers; do your real sheet yourself and check it with the teacher's KEY.</p>
+</div>
+<script>
+(function(){
+  function plot(id,fs,xmin,xmax,ymin,ymax,xstep,ystep,pts,ticksX,ticksY){
+    var s=document.getElementById(id);if(!s)return;
+    var W=300,H=300,X=function(x){return (x-xmin)/(xmax-xmin)*W},Y=function(y){return H-(y-ymin)/(ymax-ymin)*H};
+    var g='';
+    for(var x=Math.ceil(xmin/xstep)*xstep;x<=xmax;x+=xstep)g+='<line x1="'+X(x)+'" y1="0" x2="'+X(x)+'" y2="'+H+'" stroke="#eee"/>';
+    for(var y=Math.ceil(ymin/ystep)*ystep;y<=ymax;y+=ystep)g+='<line x1="0" y1="'+Y(y)+'" x2="'+W+'" y2="'+Y(y)+'" stroke="#f3f3f3"/>';
+    g+='<line x1="'+X(0)+'" y1="0" x2="'+X(0)+'" y2="'+H+'" stroke="#666" stroke-width="1.5"/><line x1="0" y1="'+Y(0)+'" x2="'+W+'" y2="'+Y(0)+'" stroke="#666" stroke-width="1.5"/>';
+    (ticksX||[]).forEach(function(t){g+='<text x="'+(X(t)-4)+'" y="'+(Y(0)+13)+'" font-size="10" fill="#888" font-family="Nunito,sans-serif">'+t+'</text>'});
+    (ticksY||[]).forEach(function(t){g+='<text x="'+(X(0)+4)+'" y="'+(Y(t)+4)+'" font-size="10" fill="#888" font-family="Nunito,sans-serif">'+t+'</text>'});
+    fs.forEach(function(F){var d='';for(var i=0;i<=300;i++){var xx=F.a+(F.b-F.a)*i/300,yy=F.f(xx);if(yy>ymax+2||yy<ymin-2){d+='';continue}d+=(d&&d.slice(-1)!=='|'?'L':'M')+X(xx).toFixed(1)+' '+Y(yy).toFixed(1)}g+='<path d="'+d+'" fill="none" stroke="#e8623d" stroke-width="2.5"/>'});
+    pts.forEach(function(p){var open=p[6];g+='<circle cx="'+X(p[0])+'" cy="'+Y(p[1])+'" r="5" fill="'+(open?'#fff':p[3])+'" stroke="'+p[3]+'" stroke-width="2"/><text x="'+(X(p[0])+(p[4]||7))+'" y="'+(Y(p[1])+(p[5]||-7))+'" font-size="12" font-weight="700" font-family="Nunito,sans-serif" fill="'+p[3]+'">'+p[2]+'</text>'});
+    s.innerHTML=g;
+  }
+  var G='#2e8b57',B='#2f6db5',O='#e8623d',P='#7b4bb7';
+  plot('g3',[{a:-1,b:7,f:function(x){return -2*(x-3)*(x-3)+4}}],-1,7,-7,6,1,1,[[3,4,'vertex (3, 4)',O,8,-6],[2,2,'(2, 2)',B,-46,0],[4,2,'(4, 2)',B,8,0],[1,-4,'(1, −4)',G,-50,0],[5,-4,'(5, −4)',G,8,0]],[2,4,6],null);
+  plot('g6',[{a:-3,b:0,f:function(x){return -2*x+1}},{a:1,b:4,f:function(x){return x+3}}],-3,4,-1,8,1,1,[[0,1,'open (0, 1)',P,-74,18,true],[-2,5,'(−2, 5)',B,8,0],[1,4,'closed (1, 4)',P,8,16],[3,6,'(3, 6)',B,8,14]],[-2,2,4],null);
+  plot('g9',[{a:-5,b:9.6,f:function(x){return 0.5*(x+4)*(x-2)*(x-8)}}],-6,10,-60,120,2,20,[[-4,0,'(−4, 0)',B,-12,-9],[0,32,'(0, 32)',G,6,-8],[2,0,'(2, 0)',B,6,-8],[8,0,'(8, 0)',B,-44,-8],[5.46,-41.6,'rel. min',O,6,16],[9,45.5,'(9, 45)',P,-56,0]],[-4,2,8],[40,80]);
+  plot('g10',[{a:0,b:5,f:function(x){return 4*x*x*x-32*x*x+64*x}}],-0.3,5,-5,45,1,5,[[1.333,37.9,'max ≈ (1.3, 38)',O,6,-6],[4,0,'(4, 0)',B,-14,-9]],[1,2,3,4],[10,20,30,40]);
+})();
+/* Guarded hub back-link (portability rule: renders ONLY with ?back=<classId>) */
+(function(){
+  try{
+    var id=new URLSearchParams(location.search).get('back');
+    if(!id) return;
+    var a=document.createElement('a');
+    a.href='../index.html#'+encodeURIComponent(id);
+    a.textContent='← Back to Study Hub';
+    a.style.cssText='display:inline-block;margin:0 0 14px;font:800 13.5px Nunito,"Segoe UI",system-ui,sans-serif;color:#5a6b83;text-decoration:none';
+    var wrap=document.querySelector('.wrap')||document.body; wrap.insertBefore(a,wrap.firstChild);
+  }catch(e){}
+})();
+</script>
+</body></html>
