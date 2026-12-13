@@ -44,6 +44,14 @@ window.STUDY_HUB = {
           theme: "Fall Final",
           lessons: [
             {
+              title: "Fall Final — Full Solutions (FRQ Review + MC Practice Test)",
+              topic: "Your real review questions, with the correct answers and every step of the work",
+              file: "lessons/algebra-2-fall-final-solutions.html",
+              date: "2026-12-13",
+              summary: "The actual \"Fall Final FRQ Review (Calc OK)\" questions, #1–#10 and the Challenge, worked step by step to the teacher's KEY answers, then all 20 questions of the \"Fall Final MC Alg PRACTICE TEST\" with the answer and the work. Your PAPER sheet differs from the folder version in #4 (the dollar totals) and #9g (the wording), so both versions are worked. Try each part first, then open the solution and compare step by step.",
+              tags: ["final", "free response", "multiple choice", "solutions"]
+            },
+            {
               title: "Fall Final Prep — Free Response + Multiple Choice",
               topic: "Mrs. Howard's Fall Final FRQ Review problem by problem, and every question type on the MC practice test",
               file: "lessons/algebra-2-fall-final-prep.html",

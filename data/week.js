@@ -24,6 +24,7 @@
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
   updated: "2026-12-13",
+  /* 2026-12-13 Sun later: Algebra Tue 12/15 + Wed 12/16 final rows' help chips now go to the new Fall Final FULL SOLUTIONS page (real questions, KEY answers + work, both paper and folder versions; traced 12/13, Greg: full work/correct answers); the new-numbers prep page is named in the row text */
   /* 2026-12-13 Sun: nothing new in any source; window rolled to Dec 13-18 (finals) / Dec 21-25 (winter break) -- tonight's three Sunday rows stay at the top until they pass; Algebra FRQ final row warns that Kelly's paper review sheet #4 has different totals from the digital review, so the KEY won't match (paper photos from Greg); ask list unchanged (no answers) */
   /* 2026-12-12 Sat later: Fall Final prep re-published with the 12-11 Final Review additions (traced 12/12); Wed 12/16 MC final row gets its time, 4th Block Final 1:50-3:15 PM */
   /* 2026-12-12 Sat: Algebra FRQ final row adds Mrs. Howard's new "12-11 Notes Final Review" (Unit 4 Class Notes folder, posted Sat 12:50 PM); nothing else new in any source; ask list unchanged (no answers) */
@@ -115,9 +116,9 @@ window.STUDY_WEEK = {
     {
       day: "Tue", date: "2026-12-15",
       subject: "algebra-2", subjectName: "Algebra 2",
-      what: "ALGEBRA 2 FREE RESPONSE FINAL EXAM -- Tuesday 12/15 (Mrs. Howard, \"Free Response and Multiple Choice Final Exam Practice\", posted Friday). Review materials are in the Drive folder linked from that assignment: \"A2: FRQ Fall Final Review\" (with a KEY) and \"Fall Final MC Alg PRACTICE TEST\". The practice assignment is worth 100 points. NEW Saturday: Mrs. Howard's \"12-11 Notes Final Review\" in the stream's \"Unit 4 Class Notes\" folder -- her own final review, so work through it too. The prep page below walks your FRQ review sheet problem by problem with new numbers -- do your real sheet yourself and check it with the KEY. HEADS UP: your PAPER copy of the FRQ review has different totals in #4 (Echo Mountain: $21,696.90 and $36,747.15) from the digital review in the folder ($23,550 and $44,175), so the KEY's #4 answer will not match your paper -- check your #4 by putting your two prices back into both of your equations.",
-      help: "Fall Final prep: FRQ review problem by problem + MC",
-      helpFile: "lessons/algebra-2-fall-final-prep.html"
+      what: "ALGEBRA 2 FREE RESPONSE FINAL EXAM -- Tuesday 12/15 (Mrs. Howard, \"Free Response and Multiple Choice Final Exam Practice\", posted Friday). Review materials are in the Drive folder linked from that assignment: \"A2: FRQ Fall Final Review\" (with a KEY) and \"Fall Final MC Alg PRACTICE TEST\". The practice assignment is worth 100 points. NEW Saturday: Mrs. Howard's \"12-11 Notes Final Review\" in the stream's \"Unit 4 Class Notes\" folder -- her own final review, so work through it too. NEW Sunday: the FULL SOLUTIONS page below -- your real FRQ review questions with the correct answers and every step. Your PAPER copy has different totals in #4 (Echo Mountain: $21,696.90 and $36,747.15) from the folder version ($23,550 and $44,175), and different wording in #9g; the page works both versions. For extra practice with new numbers, the Algebra subject on the hub also has \"Fall Final Prep\".",
+      help: "Fall Final: full solutions (FRQ + MC)",
+      helpFile: "lessons/algebra-2-fall-final-solutions.html"
     },
     {
       day: "Tue", date: "2026-12-15",
@@ -141,9 +142,9 @@ window.STUDY_WEEK = {
     {
       day: "Wed", date: "2026-12-16",
       subject: "algebra-2", subjectName: "Algebra 2",
-      what: "ALGEBRA 2 MULTIPLE CHOICE FINAL EXAM -- on your scheduled block day: Algebra is period 4, so the 4th Block Final, 1:50-3:15 PM (the finals schedule in Mrs. Howard's 12-11 Final Review notes). The free-response part is Tuesday. Practice: \"Fall Final MC Alg PRACTICE TEST\" in the review materials folder -- take it like a real test, check it with its Answer Section, then use Part 2 of the prep page for the ones you missed.",
-      help: "Fall Final prep (Part 2: every MC question type)",
-      helpFile: "lessons/algebra-2-fall-final-prep.html"
+      what: "ALGEBRA 2 MULTIPLE CHOICE FINAL EXAM -- on your scheduled block day: Algebra is period 4, so the 4th Block Final, 1:50-3:15 PM (the finals schedule in Mrs. Howard's 12-11 Final Review notes). The free-response part is Tuesday. Practice: \"Fall Final MC Alg PRACTICE TEST\" in the review materials folder -- take it like a real test, check it with its Answer Section, then check your work on each question with the full solutions below (Part 2: all 20 practice-test questions, answer and work). More practice with new numbers: \"Fall Final Prep\" in the Algebra subject.",
+      help: "Fall Final: full solutions (Part 2: MC 1-20)",
+      helpFile: "lessons/algebra-2-fall-final-solutions.html"
     },
     {
       day: "Thu", date: "2026-12-17",
