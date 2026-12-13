@@ -23,7 +23,8 @@
    Tone rule: forward-looking help only. No "missing"/"late" items ever --
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
-  updated: "2026-12-12",
+  updated: "2026-12-13",
+  /* 2026-12-13 Sun: nothing new in any source; window rolled to Dec 13-18 (finals) / Dec 21-25 (winter break) -- tonight's three Sunday rows stay at the top until they pass; Algebra FRQ final row warns that Kelly's paper review sheet #4 has different totals from the digital review, so the KEY won't match (paper photos from Greg); ask list unchanged (no answers) */
   /* 2026-12-12 Sat later: Fall Final prep re-published with the 12-11 Final Review additions (traced 12/12); Wed 12/16 MC final row gets its time, 4th Block Final 1:50-3:15 PM */
   /* 2026-12-12 Sat: Algebra FRQ final row adds Mrs. Howard's new "12-11 Notes Final Review" (Unit 4 Class Notes folder, posted Sat 12:50 PM); nothing else new in any source; ask list unchanged (no answers) */
   /* 2026-12-11 Fri evening: Algebra 2 Tue 12/15 FRQ final + Wed 12/16 MC final rows get their help chip (Fall Final prep, traced 12/11; GH-29) */
@@ -82,113 +83,8 @@ window.STUDY_WEEK = {
   /* 2026-10-29 Thu after school: Psych "Depth Perception Scavenger Hunt" (15 pts, Fri); English For Friday "The Creativity Crisis" */
   /* 2026-10-28 Wed after school: WH "Religions Research" (100 pts, Fri 11:59 PM) + Blooket review link */
   /* 2026-10-28 Wed: WH Unit 2 study guide posted (test details); Anatomy Unit 4 Exam Review + Chicken Limb Dissection (Thu); French Halloween vocab to study */
-  label: "Dec 7 – Dec 11",
+  label: "Dec 13 – Dec 18 (finals)",
   items: [
-    {
-      day: "Mon", date: "2026-12-07",
-      subject: "ap-english", subjectName: "AP English",
-      what: "LAST DAY to turn in any English work: before class today (Mr. Evans, 11/30: \"No Zero December\")."
-    },
-    {
-      day: "Mon", date: "2026-12-07",
-      subject: "ap-psychology", subjectName: "AP Psychology",
-      what: "\"3.4 and 3.6 Quiz\" due today (7 points, a Google Form in Classroom, posted 2:26 PM)."
-    },
-    {
-      day: "Mon", date: "2026-12-07",
-      subject: "ap-english", subjectName: "AP English",
-      what: "DUE BEFORE CLASS, as a REPLY to \"For Monday (12/7) - Dissent Q3\" with a Google Doc: a TIMED Q3 essay -- one hour total, no more (about 15-20 minutes to read and think, 40 to write). First define for yourself the difference between DISSENT and DISAGREEMENT (he says don't skip this). Read the four Atlantic summaries in the email (Appelbaum, Garber, Serwer, Ferguson) -- stay in the email. Then write a QUALIFIED argument on Daniel Boorstin's distinction between dissent and disagreement: how far you agree and how far you don't, without sitting in the middle. At least three voices; you explain every piece of evidence; personal stories only for intro, conclusion or transitions. Bring in what Friday's color-marking showed you was missing.",
-      help: "Terms Library (qualify, line of reasoning ...)",
-      helpFile: "lessons/ap-lang-terms-library.html"
-    },
-    {
-      day: "Mon", date: "2026-12-07",
-      subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "Concussion TED Talk: now in Classroom as a Google Form, due Sun 12/6 (the Unit 5 Calendar said Mon 12/7). Lab 21 starts (due Mon 12/14)."
-    },
-    {
-      day: "Tue", date: "2026-12-08",
-      subject: "ap-english", subjectName: "AP English",
-      what: "DUE BEFORE CLASS, as a REPLY to \"For Tuesday (12/8) - Learning to Read\": make your own copy of the document linked in the email, follow its directions and prompts closely, and write your TWO responses in it; attach your copy to the reply. His notes for this: EVIDENCE first (the Q2 rubric gives 4 of 6 points to evidence; take down a few stems from his evidence link). In Q2 your evidence is the terms and strategies; in Q3 it is your library. Keep your dissent / disagreement position open to more voices -- how could you have written about the role art plays in dissent?",
-      help: "Terms Library (apostrophe, qualify ...)",
-      helpFile: "lessons/ap-lang-terms-library.html"
-    },
-    {
-      day: "Tue", date: "2026-12-08",
-      subject: "ap-psychology", subjectName: "AP Psychology",
-      what: "AMSCO 3.5 and 3.6 due 12/8, and all late work due 12/8 -- from Mrs. Aschwanden's Development lecture agenda slides, not yet a Classroom item."
-    },
-    {
-      day: "Tue", date: "2026-12-08",
-      subject: "world-history", subjectName: "World History",
-      what: "\"Black Death Intro Paragraph\" due TONIGHT, 11:59 PM (100 points, in Classroom, posted 10:19 AM): your work goes in your copy of \"The Black Death: Elements of an Intro Review\"."
-    },
-    {
-      day: "Tue", date: "2026-12-08",
-      subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "Disorders notes; Lab 21 (due Mon 12/14) (Mrs. Kalec's NEW Calendar, posted this morning)."
-    },
-    {
-      day: "Wed", date: "2026-12-09",
-      subject: "algebra-2", subjectName: "Algebra 2",
-      what: "ALGEBRA UNIT TEST -- Unit 4 Polynomials, RESCHEDULED to today (was Tue 12/8). Class notes are in the stream under \"Unit 4 Class Notes\" -- the newest are \"12-7 Notes - Volume Problem and Review\" and \"12-8 Notes - Review\": Mrs. Howard's own review, so work through those first. Also in the folder: the 12/1 long-division notes, the 12/2 block-day notes (analyzing a factored polynomial, dividing by 2x + 3) and the 12/4 SYNTHETIC DIVISION notes (dividing by x - k, using a known zero to find a factor and the remaining zeros). The Unit Review handout is your checklist. The prep page below covers the notes through 11/30 (characteristics, end behavior, multiplicity, intervals, the box method); for long division, use the worksheet help page.",
-      help: "Unit 4 prep: notes, worked examples, practice",
-      helpFile: "lessons/algebra-2-unit-4-polynomials-prep.html"
-    },
-    {
-      day: "Wed", date: "2026-12-09",
-      subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "Brain Dissection (Wednesday block): now a Classroom assignment, \"Brain Dissection\" (40 points, due Fri 12/11) -- make a copy of the \"Sheep Brain Dissection\" doc and share it with your group. Also due today: \"Glial Cells Diagram\" (10 points, a Google Drawing in Classroom, posted Monday)."
-    },
-    {
-      day: "Thu", date: "2026-12-10",
-      subject: "ap-english", subjectName: "AP English",
-      what: "DUE BEFORE CLASS (block day), as a REPLY to \"For Thursday (12/10) - Learning to Read and Write\": read Frederick Douglass's \"Learning to Read and Write\" in your 50 Essays and annotate the five Questions on Rhetoric and Style into your copy (tone -- does he sound bitter?; irony in paragraph 1; how he depicts his mistress; where narration and description stand out; the purpose of paragraph 3). Then write TWO paragraphs: (1) how Douglass appeals to ethos -- name the audience, quote the passages; (2) the placement, style and tone of paragraph 6. NEW this time: vary your sentence types and label each sentence in parentheses (simple, compound, complex, compound-complex, periodic). Each paragraph: the first sentence of the precis, direct evidence, explanation, your voice.",
-      help: "Terms Library (ethos, tone ...)",
-      helpFile: "lessons/ap-lang-terms-library.html"
-    },
-    {
-      day: "Thu", date: "2026-12-10",
-      subject: "ap-psychology", subjectName: "AP Psychology",
-      what: "AP Classroom Unit 3 Progress Check: finish it before 11:30 PM tonight for 3 points back on the test (Mrs. Aschwanden, posted Monday). Also due: \"Eriksons Stages of Development Self Reflection\" (10 points; your Slides copy is attached in Classroom). New in Classwork under \"Study Materials\": a Quizlet class, \"Quizlets - Including full sem 1 review\"."
-    },
-    {
-      day: "Thu", date: "2026-12-10",
-      subject: "ap-french", subjectName: "Français",
-      what: "\"Sondage - Presentation\" due: follow the instructions in \"Sondage au Superlatif - Nos Résultats\". M. Keirns (Tuesday): make a Google Form with your survey questions from last week, interview everyone in the class, and be ready to present your findings in French, using the comparative, on FRIDAY 12/11. His \"Comparatif Notes\" are in Classroom, with a Pear Deck review link."
-    },
-    {
-      day: "Fri", date: "2026-12-11",
-      subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "Peripheral Nervous System Hyperdoc in class (sub day; in Classroom now due SUN 12/13, 11:59 PM); Brain Dissection due (40 points, your group's copy of the Sheep Brain Dissection doc). The Nervous System Exam is NO LONGER today -- Mrs. Kalec's NEW Calendar (posted Tuesday) moves it to Wed 12/16."
-    },
-    {
-      day: "Fri", date: "2026-12-11",
-      subject: "ap-french", subjectName: "Français",
-      what: "Present your survey findings in French, using the comparative (M. Keirns's Tuesday post)."
-    },
-    {
-      day: "Fri", date: "2026-12-11",
-      subject: "ap-psychology", subjectName: "AP Psychology",
-      what: "AP PSYCH UNIT 3 TEST (Development) -- Friday, from your hub answer. Format: not known yet. Study from Mrs. Aschwanden's \"Development and Learning Study Materials\" (Classwork, Study Materials) and her Quizlets; finishing the AP Classroom Unit 3 Progress Check before 11:30 PM Thursday gives 3 points back on this test.",
-      help: "Development test prep: every checklist term + practice quiz",
-      helpFile: "lessons/development-test-prep.html"
-    },
-    {
-      day: "Fri", date: "2026-12-11",
-      subject: "ap-psychology", subjectName: "AP Psychology",
-      what: "Sock Baby Project due (35 points). Carry your sock baby everywhere (safe, open carrier; Mrs. Aschwanden checks daily; log any babysitting), and fill in your copy of the 47-slide Baby Project deck: reflexes, motor development, Piaget and Erikson stage by stage, toys, parenting styles and attachment -- each slide names its AMSCO pages."
-    },
-    {
-      day: "Fri", date: "2026-12-11",
-      subject: "world-history", subjectName: "World History",
-      what: "COMMON ASSESSMENT (reading comprehension), open note, from the one reading Mr. Angelopulos handed out -- don't lose it. As you read it, highlight the main argument (at the beginning and the end), the significant details and the sources used as evidence; for the primary source, think about how it fits or pushes back on the secondary source. ALSO DUE at the start of class: the Unit 2 Test recovery assignment (\"Extra Credit/Recovery Assignment\" in Classroom) -- 10 questions, HANDWRITTEN in your own words, using only the reading linked in the document; synthesis, analysis and evidence from the text, not just recall. Worth up to 50% back on your Unit 2 test. No late work."
-    },
-    {
-      day: "Fri", date: "2026-12-11",
-      subject: "world-history", subjectName: "World History",
-      what: "\"Common Assessment/Source Analysis - Medieval Europe\" due TONIGHT, 11:59 PM (10 points, a Google Form in Classroom, posted Thursday)."
-    },
     {
       day: "Sun", date: "2026-12-13",
       subject: "world-history", subjectName: "World History",
@@ -203,10 +99,7 @@ window.STUDY_WEEK = {
       day: "Sun", date: "2026-12-13",
       subject: "human-anatomy", subjectName: "Human Anatomy",
       what: "\"Peripheral Nervous System Hyperdoc\" due 11:59 PM (25 points; your copy is \"Peripheral Nervous System and Pain\" in Classroom). Classroom says Sunday; the calendar said Mon 12/14. It covers two Exam Review topics -- sympathetic vs. parasympathetic, and pain -- so it doubles as exam study."
-    }
-  ],
-  nextLabel: "Dec 14 – Dec 18 (finals)",
-  next: [
+    },
     {
       day: "Mon", date: "2026-12-14",
       subject: "human-anatomy", subjectName: "Human Anatomy",
@@ -222,7 +115,7 @@ window.STUDY_WEEK = {
     {
       day: "Tue", date: "2026-12-15",
       subject: "algebra-2", subjectName: "Algebra 2",
-      what: "ALGEBRA 2 FREE RESPONSE FINAL EXAM -- Tuesday 12/15 (Mrs. Howard, \"Free Response and Multiple Choice Final Exam Practice\", posted Friday). Review materials are in the Drive folder linked from that assignment: \"A2: FRQ Fall Final Review\" (with a KEY) and \"Fall Final MC Alg PRACTICE TEST\". The practice assignment is worth 100 points. NEW Saturday: Mrs. Howard's \"12-11 Notes Final Review\" in the stream's \"Unit 4 Class Notes\" folder -- her own final review, so work through it too. The prep page below walks your FRQ review sheet problem by problem with new numbers -- do your real sheet yourself and check it with the KEY.",
+      what: "ALGEBRA 2 FREE RESPONSE FINAL EXAM -- Tuesday 12/15 (Mrs. Howard, \"Free Response and Multiple Choice Final Exam Practice\", posted Friday). Review materials are in the Drive folder linked from that assignment: \"A2: FRQ Fall Final Review\" (with a KEY) and \"Fall Final MC Alg PRACTICE TEST\". The practice assignment is worth 100 points. NEW Saturday: Mrs. Howard's \"12-11 Notes Final Review\" in the stream's \"Unit 4 Class Notes\" folder -- her own final review, so work through it too. The prep page below walks your FRQ review sheet problem by problem with new numbers -- do your real sheet yourself and check it with the KEY. HEADS UP: your PAPER copy of the FRQ review has different totals in #4 (Echo Mountain: $21,696.90 and $36,747.15) from the digital review in the folder ($23,550 and $44,175), so the KEY's #4 answer will not match your paper -- check your #4 by putting your two prices back into both of your equations.",
       help: "Fall Final prep: FRQ review problem by problem + MC",
       helpFile: "lessons/algebra-2-fall-final-prep.html"
     },
@@ -258,8 +151,15 @@ window.STUDY_WEEK = {
       what: "FINALS - Blocks 5-7, 8:45 AM to 1:45 PM (school calendar, re-read 12/11; Wednesday's finals also start 8:45, after Access 8:15-8:45). Fri Dec 18 = make-ups, 8:15 AM to noon."
     }
   ],
+  nextLabel: "Dec 21 – Dec 25 (winter break)",
+  next: [
+    {
+      day: "Mon", date: "2026-12-21",
+      subjectName: "School",
+      what: "No school -- winter break starts (school calendar)."
+    }
+  ],
   ahead: [
-    { date: "2026-12-21", subjectName: "School", what: "Winter break starts Mon Dec 21 (school calendar)" },
     { date: "2027-04-14", subjectName: "SAT + AP", what: "School-day SAT ~Apr 14; AP World May 6, English Lang May 12, Psych May 14" }
   ],
   ask: [
