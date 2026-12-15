@@ -23,7 +23,8 @@
    Tone rule: forward-looking help only. No "missing"/"late" items ever --
    that list stays in Greg's week-view, not here. */
 window.STUDY_WEEK = {
-  updated: "2026-12-13",
+  updated: "2026-12-14",
+  /* 2026-12-14 Mon after school: Anatomy Phineas Gage "Case Study" is a Classroom item due TONIGHT 11:59 PM (20 pts; the calendar said Tue) + a "Nervous System Study App" for the exam; English For Tuesday (12/15) = Plato's Allegory of the Cave (read, annotate, paragraphs on "Plato created the Allegory of the Cave in order to argue ___"); WH "Causation: Black Death Reading" posted with the Unit 3 study guide + Blooket in Week 17, and Mr. Angelopulos posted the Wed/Thu finals schedule; ask list: English question now quotes Monday's "Final 2 Days" */
   /* 2026-12-13 Sun later: Algebra Tue 12/15 + Wed 12/16 final rows' help chips now go to the new Fall Final FULL SOLUTIONS page (real questions, KEY answers + work, both paper and folder versions; traced 12/13, Greg: full work/correct answers); the new-numbers prep page is named in the row text */
   /* 2026-12-13 Sun: nothing new in any source; window rolled to Dec 13-18 (finals) / Dec 21-25 (winter break) -- tonight's three Sunday rows stay at the top until they pass; Algebra FRQ final row warns that Kelly's paper review sheet #4 has different totals from the digital review, so the KEY won't match (paper photos from Greg); ask list unchanged (no answers) */
   /* 2026-12-12 Sat later: Fall Final prep re-published with the 12-11 Final Review additions (traced 12/12); Wed 12/16 MC final row gets its time, 4th Block Final 1:50-3:15 PM */
@@ -104,7 +105,7 @@ window.STUDY_WEEK = {
     {
       day: "Mon", date: "2026-12-14",
       subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "Lab 21 due; grade Lab 21; Phineas Gage Case Study (NEW Calendar). (The Hyperdoc is due Sunday night in Classroom.)"
+      what: "\"Case Study\" DUE TONIGHT 11:59 PM in Classroom (20 points, posted 8:05 AM): your own copy of \"The Curious Case of Phineas Gage\" is attached. (The NEW Calendar said Tuesday; Classroom says tonight.) Also today: grade Lab 21. NEW for the exam: Mrs. Kalec posted a \"Nervous System Study App\" (10:17 AM, Unit 5 in Classwork)."
     },
     {
       day: "Mon", date: "2026-12-14",
@@ -123,19 +124,26 @@ window.STUDY_WEEK = {
     {
       day: "Tue", date: "2026-12-15",
       subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "Review day; Phineas Gage Case Study due (NEW Calendar). After school: Cocoa & Cram, 3:15-4:15 PM (school calendar) -- the day before finals."
+      what: "Review day for Wednesday's exam (NEW Calendar). After school: Cocoa & Cram, 3:15-4:15 PM (school calendar) -- the day before finals."
+    },
+    {
+      day: "Tue", date: "2026-12-15",
+      subject: "ap-english", subjectName: "AP English",
+      what: "DUE BEFORE CLASS, as a REPLY to \"For Tuesday (12/15) - The Allegory of the Cave\" with a link to your document. First, a consideration: Didion closes \"On Morality\" with \"And I suspect we are already there\" -- where was \"there\" in 1965, and where are we in 2026? Then read Plato's Allegory of the Cave as an ARGUMENT (not the conventional-wisdom \"hidden reality\" reading): open the instructions document linked in the email (\"THIS DOCUMENT\"), make your own copy, annotate in it, and write the paragraphs that complete: \"Plato created the Allegory of the Cave in order to argue ___.\" Read all context and instructions carefully.",
+      help: "Terms Library",
+      helpFile: "lessons/ap-lang-terms-library.html"
     },
     {
       day: "Wed", date: "2026-12-16",
       subject: "human-anatomy", subjectName: "Human Anatomy",
-      what: "NERVOUS SYSTEM EXAM (moved here from Fri 12/11 on Mrs. Kalec's NEW Calendar; finals today = Blocks 1-4). Mrs. Kalec's Friday post calls it the \"end-of-unit final\". Multiple choice (your hub answer). The \"Exam Review\" she posted 12/3 (the Unit 5 Exam Review doc: 23 things to know, from neurons and neurotransmitters to the brain, cranial nerves, glial cells, concussions and disorders) is your checklist -- the prep page walks it bullet by bullet. New in Classroom 12/9: a \"Nervous System Quizlet\" from Mrs. Kalec for practice.",
+      what: "NERVOUS SYSTEM EXAM (moved here from Fri 12/11 on Mrs. Kalec's NEW Calendar; finals today = Blocks 1-4). Mrs. Kalec's Friday post calls it the \"end-of-unit final\". Multiple choice (your hub answer). The \"Exam Review\" she posted 12/3 (the Unit 5 Exam Review doc: 23 things to know, from neurons and neurotransmitters to the brain, cranial nerves, glial cells, concussions and disorders) is your checklist -- the prep page walks it bullet by bullet. New in Classroom 12/9: a \"Nervous System Quizlet\" from Mrs. Kalec for practice; NEW Mon 12/14: a \"Nervous System Study App\". Anatomy is 1st block: 8:45-10:10 AM (finals schedule).",
       help: "Unit 5 exam prep: every review bullet + practice quiz",
       helpFile: "lessons/hap-unit-5-nervous-system-exam-prep.html"
     },
     {
       day: "Wed", date: "2026-12-16",
       subject: "world-history", subjectName: "World History",
-      what: "World History UNIT 3 EXAM, Dec 16 or 17 (World History is period 3, so likely Wednesday): all multiple choice, no notes. STUDY GUIDE POSTED 12/9 (\"Unit 3 Study Guide\" in Classroom): 25 multiple-choice questions, about 20 comprehension and 5 synthesis. Know: cause and effect of trade and how the trade routes compare; what trade was like on the Silk Roads, the Sea Roads and the Sand Roads; SPICE for West Africa, Aztec, Inca, Mongol, Song China, Byzantine and Medieval Europe; and OpenStax 12.3 (Border States: Sogdiana, Korea, and Japan). Two prep pages: the trade roads, Medieval Europe and 12.3 (the chip), and Empires Prep for all seven presentations (linked from it).",
+      what: "World History UNIT 3 EXAM, Dec 16 or 17 (World History is period 3, so likely Wednesday): all multiple choice, no notes. STUDY GUIDE POSTED 12/9 (\"Unit 3 Study Guide\" in Classroom): 25 multiple-choice questions, about 20 comprehension and 5 synthesis. Know: cause and effect of trade and how the trade routes compare; what trade was like on the Silk Roads, the Sea Roads and the Sand Roads; SPICE for West Africa, Aztec, Inca, Mongol, Song China, Byzantine and Medieval Europe; and OpenStax 12.3 (Border States: Sogdiana, Korea, and Japan). Two prep pages: the trade roads, Medieval Europe and 12.3 (the chip), and Empires Prep for all seven presentations (linked from it). NEW Mon 12/14: \"Causation: Black Death Reading\" (a Doc, \"Trade Networks and The Black Death Reading\") posted in Week 17 beside the study guide and the Blooket review -- read it before the exam. If Wednesday: 3rd Block Final, 12:20-1:45 PM (finals schedule Mr. Angelopulos posted Monday).",
       help: "Unit 3 exam prep (+ Empires Prep)",
       helpFile: "lessons/world-history-unit-3-exam-prep.html"
     },
@@ -165,7 +173,7 @@ window.STUDY_WEEK = {
   ],
   ask: [
     { q: "AP Psych final: when is it, and what does it cover?", subject: "ap-psychology", subjectName: "AP Psychology" },
-    { q: "AP English: Mr. Evans keeps pointing to an upcoming writing (\"keep this in mind\"). When is it, and is it the final?", subject: "ap-english", subjectName: "AP English" },
+    { q: "AP English: Monday's email says \"Final 2 Days\". Is there an English final on Thu 12/17 (6th block, 10:15-11:40), and what is it -- a timed essay, MC, or the last two assignments?", subject: "ap-english", subjectName: "AP English" },
     { q: "French final: when is it, and is it written, oral, or both?", subject: "ap-french", subjectName: "Français" }
   ]
 };
