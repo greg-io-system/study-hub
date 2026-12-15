@@ -220,7 +220,7 @@ window.STUDY_HUB = {
               topic: "Commerce & Culture (the trade roads), Medieval Europe, and OpenStax 12.3 (Sogdiana, Korea, Japan)",
               file: "lessons/world-history-unit-3-exam-prep.html",
               date: "2026-12-08",
-              summary: "For the Unit 3 Test/Exam on Dec 16/17 (all multiple choice, no notes). Mr. Angelopulos's trade-roads notes with a four-road comparison table, his Medieval Europe notes (feudalism, the Church and the Crusades, Byzantium, the High Middle Ages, the Black Death), and the 12.3 reading he named. Practice: OpenStax's own 12.3 questions plus questions on his slides. He hasn't posted a study guide, so the scope is a best reading of what he taught.",
+              summary: "For the Unit 3 Test/Exam on Dec 16/17 (all multiple choice, no notes). Mr. Angelopulos's trade-roads notes with a four-road comparison table, his Medieval Europe notes (feudalism, the Church and the Crusades, Byzantium, the High Middle Ages, the Black Death), and the 12.3 reading he named. Practice: OpenStax's own 12.3 questions plus questions on his slides. Follows his Unit 3 Exam Study Guide line by line. New Dec 15: his Black Death reading (how trade spread the plague), with its own practice questions (Part D).",
               tags: ["exam prep", "trade", "medieval Europe", "OpenStax 12.3"]
             },
             {
