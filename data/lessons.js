@@ -373,7 +373,7 @@ window.STUDY_HUB = {
               topic: "Every bullet on Mrs. Kalec's Unit 5 Exam Review, from neurons and neurotransmitters to the brain, glial cells and disorders",
               file: "lessons/hap-unit-5-nervous-system-exam-prep.html",
               date: "2026-12-08",
-              summary: "For the Nervous System Exam on Wed 12/16. Her 23 review bullets mapped to the page, then the big picture, neurons, impulses and neurotransmission, neurotransmitters and drugs, pain, reflexes, the brain, glial cells and disorders. Tap-in-order drills and a practice quiz. Where her slides stop (Lab 19, the Hyperdoc), it points you to your own work. Built only from Mrs. Kalec's slides, calendar and exam review.",
+              summary: "For the Nervous System Exam on Wed 12/16. Her 23 review bullets mapped to the page, then the big picture, neurons, impulses and neurotransmission, neurotransmitters and drugs, pain, reflexes, the brain, glial cells and disorders. Tap-in-order drills and a practice quiz. New Dec 15, from her Hyperdoc's sources: sympathetic vs. parasympathetic, how the body interprets pain, and all 12 cranial nerves with their jobs. For Lab 19 and concussion symptoms, it points you to your own work. Built only from Mrs. Kalec's own and assigned materials.",
               tags: ["exam prep", "practice quiz", "interactive"],
               materials: [
                 { kind: "lesson", label: "Exam prep + practice quiz", file: "lessons/hap-unit-5-nervous-system-exam-prep.html" },
